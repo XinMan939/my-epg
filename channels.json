@@ -12,7 +12,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 216
+    "programmeCount": 250
   },
   {
     "id": "CCTV2.cn",
@@ -25,7 +25,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 238
+    "programmeCount": 268
   },
   {
     "id": "CCTV3.cn",
@@ -38,7 +38,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 133
+    "programmeCount": 151
   },
   {
     "id": "CCTV4Asia.cn",
@@ -68,7 +68,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 136
+    "programmeCount": 167
   },
   {
     "id": "CCTV5Plus.cn",
@@ -81,7 +81,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 114
+    "programmeCount": 131
   },
   {
     "id": "CCTV6.cn",
@@ -107,7 +107,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 227
+    "programmeCount": 233
   },
   {
     "id": "CCTV8.cn",
@@ -120,7 +120,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 221
+    "programmeCount": 265
   },
   {
     "id": "CCTV9.cn",
@@ -133,7 +133,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 190
+    "programmeCount": 194
   },
   {
     "id": "CCTV10.cn",
@@ -146,7 +146,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 222
+    "programmeCount": 252
   },
   {
     "id": "CCTV11.cn",
@@ -159,7 +159,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 110
+    "programmeCount": 124
   },
   {
     "id": "CCTV12.cn",
@@ -173,7 +173,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 183
+    "programmeCount": 213
   },
   {
     "id": "CCTV13.cn",
@@ -212,7 +212,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 107
+    "programmeCount": 120
   },
   {
     "id": "CCTV16.cn",
@@ -225,7 +225,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 157
+    "programmeCount": 182
   },
   {
     "id": "CCTV17.cn",
@@ -239,7 +239,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 92
+    "programmeCount": 236
   },
   {
     "id": "CCTV4K.cn",
@@ -251,7 +251,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 189
+    "programmeCount": 421
   },
   {
     "id": "CCTV8K.cn",
@@ -263,7 +263,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 797
+    "programmeCount": 1835
   },
   {
     "id": "CCTV4Europe.cn",
@@ -278,7 +278,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 285
+    "programmeCount": 293
   },
   {
     "id": "CCTV4America.cn",
@@ -293,7 +293,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 293
+    "programmeCount": 305
   },
   {
     "id": "HunanTV.cn",
@@ -304,7 +304,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 250
+    "programmeCount": 248
   },
   {
     "id": "ZhejiangSatelliteTV.cn",
@@ -315,7 +315,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 250
+    "programmeCount": 217
   },
   {
     "id": "JiangsuSatelliteTV.cn",
@@ -338,7 +338,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 298
+    "programmeCount": 308
   },
   {
     "id": "BeijingSatelliteTV.cn",
@@ -350,7 +350,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 244
+    "programmeCount": 189
   },
   {
     "id": "AnhuiSatelliteTV.cn",
@@ -361,7 +361,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 234
+    "programmeCount": 230
   },
   {
     "id": "ShandongSatelliteTV.cn",
@@ -372,7 +372,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 238
+    "programmeCount": 239
   },
   {
     "id": "GuangdongSatelliteTV.cn",
@@ -383,7 +383,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 230
+    "programmeCount": 200
   },
   {
     "id": "ShenzhenSatelliteTV.cn",
@@ -394,7 +394,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 186
+    "programmeCount": 195
   },
   {
     "id": "TianjinSatelliteTV.cn",
@@ -405,7 +405,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 207
+    "programmeCount": 222
   },
   {
     "id": "ChongqingSatelliteTV.cn",
@@ -416,7 +416,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 245
+    "programmeCount": 225
   },
   {
     "id": "SichuanSatelliteTV.cn",
@@ -427,7 +427,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 229
+    "programmeCount": 230
   },
   {
     "id": "HubeiSatelliteTV.cn",
@@ -438,7 +438,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 322
+    "programmeCount": 321
   },
   {
     "id": "HenanTVSatellite.cn",
@@ -460,7 +460,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 183
+    "programmeCount": 157
   },
   {
     "id": "ShanxiSatelliteTV.cn",
@@ -471,7 +471,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 209
+    "programmeCount": 198
   },
   {
     "id": "ShaanxiSatelliteTV.cn",
@@ -482,7 +482,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 181
+    "programmeCount": 162
   },
   {
     "id": "LiaoningSatelliteTV.cn",
@@ -493,7 +493,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 267
+    "programmeCount": 223
   },
   {
     "id": "JilinSatelliteTV.cn",
@@ -515,7 +515,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 220
+    "programmeCount": 216
   },
   {
     "id": "JiangxiSatelliteTV.cn",
@@ -526,7 +526,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 229
+    "programmeCount": 245
   },
   {
     "id": "FujianSatelliteTV.cn",
@@ -538,7 +538,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 233
+    "programmeCount": 219
   },
   {
     "id": "GuangxiSatelliteTV.cn",
@@ -549,7 +549,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 223
+    "programmeCount": 225
   },
   {
     "id": "YunnanSatelliteTV.cn",
@@ -560,7 +560,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 198
+    "programmeCount": 216
   },
   {
     "id": "GuizhouSatelliteTV.cn",
@@ -571,7 +571,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 231
+    "programmeCount": 197
   },
   {
     "id": "GansuSatelliteTV.cn",
@@ -582,7 +582,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 295
+    "programmeCount": 246
   },
   {
     "id": "QinghaiSatelliteTV.cn",
@@ -593,7 +593,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 229
+    "programmeCount": 217
   },
   {
     "id": "NingxiaSatelliteChannel.cn",
@@ -604,7 +604,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 278
+    "programmeCount": 258
   },
   {
     "id": "XinjiangSatelliteTV.cn",
@@ -615,7 +615,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 203
+    "programmeCount": 169
   },
   {
     "id": "TibetSatelliteTV.cn",
@@ -626,7 +626,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 277
+    "programmeCount": 282
   },
   {
     "id": "NeiMongolSatelliteTV.cn",
@@ -637,7 +637,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 95
+    "programmeCount": 214
   },
   {
     "id": "HainanSatelliteTV.cn",
@@ -660,7 +660,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 199
+    "programmeCount": 189
   },
   {
     "id": "YanbianSatelliteTV.cn",
@@ -671,7 +671,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 147
+    "programmeCount": 194
   },
   {
     "id": "BingtuanSatelliteTV.cn",
@@ -680,7 +680,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 231
+    "programmeCount": 204
   },
   {
     "id": "KangbaSatelliteTV.cn",
@@ -709,7 +709,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 274
+    "programmeCount": 288
   },
   {
     "id": "GBASatelliteTV.cn",
@@ -721,7 +721,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 92
+    "programmeCount": 116
   },
   {
     "id": "SanshaSatelliteTV.cn",
@@ -753,7 +753,7 @@
     ],
     "logo": "http://oss.cztv.com/ucc/20200123/ad3c07c7910e475a8631e4cff5a9431c.png",
     "hasEpg": true,
-    "programmeCount": 78
+    "programmeCount": 79
   },
   {
     "id": "HunanEconomyChannel.cn",
@@ -854,7 +854,7 @@
     ],
     "logo": "http://oss.cztv.com/ucc/20200123/312d8aea2f2a4f678b084d2bd8dbcb05.png",
     "hasEpg": true,
-    "programmeCount": 159
+    "programmeCount": 166
   },
   {
     "id": "JiangsuCityChannel.cn",
@@ -876,7 +876,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 24
+    "programmeCount": 23
   },
   {
     "id": "JiangsuMovieChannel.cn",
@@ -911,7 +911,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 318
+    "programmeCount": 321
   },
   {
     "id": "Pearl.hk",
@@ -960,7 +960,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 238
+    "programmeCount": 254
   },
   {
     "id": "ViuTV.hk",
@@ -972,7 +972,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 232
+    "programmeCount": 235
   },
   {
     "id": "ViuTVsix.hk",
@@ -984,7 +984,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 234
+    "programmeCount": 239
   },
   {
     "id": "RTHKTV31.hk",
@@ -996,7 +996,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 311
+    "programmeCount": 309
   },
   {
     "id": "RTHKTV32.hk",
@@ -1020,7 +1020,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 229
+    "programmeCount": 232
   },
   {
     "id": "RTHKTV34.hk",
@@ -1070,7 +1070,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2025/01/29/20250129153829170771_55",
     "hasEpg": true,
-    "programmeCount": 336
+    "programmeCount": 335
   },
   {
     "id": "PhoenixInfoNewsChannel.hk",
@@ -1105,7 +1105,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 342
+    "programmeCount": 341
   },
   {
     "id": "MacauLotus.hk",
@@ -1165,7 +1165,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917031155788805_32.png",
     "hasEpg": true,
-    "programmeCount": 174
+    "programmeCount": 175
   },
   {
     "id": "FTV.tw",
@@ -1191,7 +1191,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2025/09/19/20250919165120743160_73.png",
     "hasEpg": true,
-    "programmeCount": 250
+    "programmeCount": 252
   },
   {
     "id": "TVBS.tw",
@@ -1446,7 +1446,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 111
+    "programmeCount": 105
   },
   {
     "id": "CNDFilmOldStoryChannel.cn",
@@ -1468,7 +1468,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 170
+    "programmeCount": 169
   },
   {
     "id": "CCTVWorldGeography.cn",
@@ -1510,7 +1510,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 372
+    "programmeCount": 381
   },
   {
     "id": "CGTNFrench.cn",
@@ -1570,7 +1570,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 437
+    "programmeCount": 424
   },
   {
     "id": "GoldenEagleCartoon.cn",
@@ -1579,7 +1579,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 252
+    "programmeCount": 277
   },
   {
     "id": "哈哈炫动.cn",
@@ -1597,7 +1597,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 1061
+    "programmeCount": 1301
   },
   {
     "id": "LiyuanTV.cn",
@@ -1664,7 +1664,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 97
+    "programmeCount": 88
   },
   {
     "id": "GameChannel.cn",
@@ -1682,7 +1682,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 122
+    "programmeCount": 121
   },
   {
     "id": "乐游.cn",
@@ -1691,7 +1691,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 484
+    "programmeCount": 474
   },
   {
     "id": "AnimationShowChannel.cn",
@@ -1727,7 +1727,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 73
+    "programmeCount": 72
   },
   {
     "id": "金色学堂.cn",
@@ -1763,7 +1763,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 184
+    "programmeCount": 186
   },
   {
     "id": "CHCFansMovieChannel.cn",
@@ -1772,7 +1772,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 109
+    "programmeCount": 110
   },
   {
     "id": "EntertainmentNews.hk",
@@ -1806,7 +1806,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 345
+    "programmeCount": 350
   },
   {
     "id": "nowBusinessNewsChannel.hk",
@@ -1818,7 +1818,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2025/01/29/20250129070159584201_42",
     "hasEpg": true,
-    "programmeCount": 334
+    "programmeCount": 336
   },
   {
     "id": "PopC.hk",
@@ -1827,7 +1827,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 120
+    "programmeCount": 119
   },
   {
     "id": "nowDirect.hk",
@@ -1838,7 +1838,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 81
+    "programmeCount": 82
   },
   {
     "id": "ROCKAction.sg",
@@ -1869,7 +1869,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 772
+    "programmeCount": 816
   },
   {
     "id": "黄金华剧台.hk",
@@ -1900,7 +1900,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 838
+    "programmeCount": 823
   },
   {
     "id": "TVBSEntertainmentChannel.tw",
@@ -1955,7 +1955,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917032728478839_83.jpg",
     "hasEpg": true,
-    "programmeCount": 116
+    "programmeCount": 118
   },
   {
     "id": "ETTVDrama.tw",
@@ -1977,7 +1977,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917032827405129_96.jpg",
     "hasEpg": true,
-    "programmeCount": 70
+    "programmeCount": 69
   },
   {
     "id": "EraNews.tw",
@@ -2199,7 +2199,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 102
+    "programmeCount": 99
   },
   {
     "id": "FTVVariety.tw",
@@ -2210,7 +2210,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 86
+    "programmeCount": 89
   },
   {
     "id": "FTVTravel.tw",
@@ -2221,7 +2221,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 223
+    "programmeCount": 212
   },
   {
     "id": "PTSTaigi.tw",
@@ -2254,7 +2254,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917035053435180_29.jpg",
     "hasEpg": true,
-    "programmeCount": 180
+    "programmeCount": 178
   },
   {
     "id": "TTVFinance.tw",
@@ -2276,7 +2276,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917031655265261_11.png",
     "hasEpg": true,
-    "programmeCount": 173
+    "programmeCount": 174
   },
   {
     "id": "VideolandDrama.tw",
@@ -2309,7 +2309,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917032743418857_37.png",
     "hasEpg": true,
-    "programmeCount": 94
+    "programmeCount": 93
   },
   {
     "id": "VideolandSports.tw",
@@ -2331,7 +2331,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917032931686009_60.png",
     "hasEpg": true,
-    "programmeCount": 164
+    "programmeCount": 165
   },
   {
     "id": "纬来精采.tw",
@@ -2342,7 +2342,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2025/09/19/20250919171330796273_29.png",
     "hasEpg": true,
-    "programmeCount": 157
+    "programmeCount": 156
   },
   {
     "id": "八大综艺.tw",
@@ -2364,7 +2364,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 152
+    "programmeCount": 154
   },
   {
     "id": "龙华经典.tw",
@@ -2375,7 +2375,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2025/09/19/20250919173330371551_43.png",
     "hasEpg": true,
-    "programmeCount": 78
+    "programmeCount": 79
   },
   {
     "id": "龙华偶像.tw",
@@ -2386,7 +2386,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2025/09/19/20250919171708780431_98.png",
     "hasEpg": true,
-    "programmeCount": 103
+    "programmeCount": 107
   },
   {
     "id": "龙华戏剧.tw",
@@ -2419,7 +2419,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917032712744454_75.jpg",
     "hasEpg": true,
-    "programmeCount": 135
+    "programmeCount": 136
   },
   {
     "id": "AMC.tw",
@@ -2428,7 +2428,7 @@
     "aliases": [],
     "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917032914589936_26.jpg",
     "hasEpg": true,
-    "programmeCount": 108
+    "programmeCount": 109
   },
   {
     "id": "HollywoodMovieChannel.tw",
@@ -2450,7 +2450,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917035253544256_62.jpg",
     "hasEpg": true,
-    "programmeCount": 89
+    "programmeCount": 90
   },
   {
     "id": "龙华电影.tw",
@@ -2461,7 +2461,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2025/09/19/20250919173121682426_53.png",
     "hasEpg": true,
-    "programmeCount": 77
+    "programmeCount": 76
   },
   {
     "id": "龙华洋片.tw",
@@ -2483,7 +2483,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2025/09/19/20250919173437679814_51.png",
     "hasEpg": true,
-    "programmeCount": 110
+    "programmeCount": 109
   },
   {
     "id": "靖天映画.tw",
@@ -2538,7 +2538,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2024/06/12/20240612113519904800_19.png",
     "hasEpg": true,
-    "programmeCount": 39
+    "programmeCount": 37
   },
   {
     "id": "CMusic.tw",
@@ -2558,7 +2558,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2024/06/12/20240612110728162254_39.png",
     "hasEpg": true,
-    "programmeCount": 177
+    "programmeCount": 173
   },
   {
     "id": "CinemaWorld.my",
@@ -2578,7 +2578,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2024/06/12/20240612113540523500_57.png",
     "hasEpg": true,
-    "programmeCount": 124
+    "programmeCount": 122
   },
   {
     "id": "金光布袋戏.tw",
@@ -2589,7 +2589,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2024/06/12/20240612111604544110_65.png",
     "hasEpg": true,
-    "programmeCount": 54
+    "programmeCount": 56
   },
   {
     "id": "AXN.tw",
@@ -2609,7 +2609,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 89
+    "programmeCount": 92
   },
   {
     "id": "DAZN1.uk",
@@ -2620,7 +2620,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917033019444810_34.jpg",
     "hasEpg": true,
-    "programmeCount": 103
+    "programmeCount": 102
   },
   {
     "id": "DAZN2.uk",
@@ -2631,7 +2631,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917033034750310_47.jpg",
     "hasEpg": true,
-    "programmeCount": 101
+    "programmeCount": 102
   },
   {
     "id": "Discovery.tw",
@@ -2640,7 +2640,7 @@
     "aliases": [],
     "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917031417182203_69.jpg",
     "hasEpg": true,
-    "programmeCount": 171
+    "programmeCount": 173
   },
   {
     "id": "DW德国之声.tw",
@@ -2695,7 +2695,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 67
+    "programmeCount": 83
   },
   {
     "id": "博斯网球.tw",
@@ -2706,7 +2706,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917052057930545_19.jpg",
     "hasEpg": true,
-    "programmeCount": 79
+    "programmeCount": 72
   },
   {
     "id": "博斯无限Ⅰ.tw",
@@ -2728,7 +2728,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917052219385831_92.jpg",
     "hasEpg": true,
-    "programmeCount": 92
+    "programmeCount": 91
   },
   {
     "id": "博斯运动Ⅰ.tw",
@@ -2739,7 +2739,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917052204800349_50.jpg",
     "hasEpg": true,
-    "programmeCount": 87
+    "programmeCount": 90
   },
   {
     "id": "博斯运动Ⅱ.tw",
@@ -2761,7 +2761,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917052124091814_23.jpg",
     "hasEpg": true,
-    "programmeCount": 57
+    "programmeCount": 54
   },
   {
     "id": "博斯高球Ⅱ.tw",
@@ -2785,7 +2785,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 123
+    "programmeCount": 97
   },
   {
     "id": "DaAi2.tw",
@@ -2818,7 +2818,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 231
+    "programmeCount": 233
   },
   {
     "id": "AsiaTravelTV.tw",
@@ -2840,7 +2840,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2025/09/19/20250919170258664451_83.png",
     "hasEpg": true,
-    "programmeCount": 57
+    "programmeCount": 58
   },
   {
     "id": "靖天卡通.tw",
@@ -2862,7 +2862,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 109
+    "programmeCount": 106
   },
   {
     "id": "HBO强档巨献.tw",
@@ -2873,7 +2873,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917035339263398_57.jpg",
     "hasEpg": true,
-    "programmeCount": 105
+    "programmeCount": 104
   },
   {
     "id": "HBO原创巨献.tw",
@@ -2884,7 +2884,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917035405130629_50.jpg",
     "hasEpg": true,
-    "programmeCount": 119
+    "programmeCount": 117
   },
   {
     "id": "HBO温馨家庭.tw",
@@ -2906,7 +2906,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 128
+    "programmeCount": 126
   },
   {
     "id": "爱尔达体育Ⅱ.tw",
@@ -2928,7 +2928,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 89
+    "programmeCount": 93
   },
   {
     "id": "爱尔达影剧.tw",
@@ -2950,7 +2950,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 86
+    "programmeCount": 89
   },
   {
     "id": "爱尔达娱乐.tw",
@@ -2961,7 +2961,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2024/06/12/20240612110257902484_18.png",
     "hasEpg": true,
-    "programmeCount": 120
+    "programmeCount": 112
   },
   {
     "id": "爱尔达生活旅游.tw",
@@ -2972,7 +2972,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2024/06/12/20240612111416131786_59.png",
     "hasEpg": true,
-    "programmeCount": 107
+    "programmeCount": 106
   },
   {
     "id": "湖南电影.cn",
@@ -2999,7 +2999,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 120
+    "programmeCount": 140
   },
   {
     "id": "广东体育.cn",
@@ -3017,7 +3017,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 38
+    "programmeCount": 86
   },
   {
     "id": "广东民生.cn",
@@ -3047,7 +3047,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 301
+    "programmeCount": 328
   },
   {
     "id": "AsianFood.tw",
@@ -3074,7 +3074,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917035151658357_64.jpg",
     "hasEpg": true,
-    "programmeCount": 362
+    "programmeCount": 363
   },
   {
     "id": "我的欧洲电影.tw",
@@ -3087,7 +3087,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2025/09/19/20250919173504365160_58.png",
     "hasEpg": true,
-    "programmeCount": 100
+    "programmeCount": 98
   },
   {
     "id": "汕头经济.cn",
@@ -3111,7 +3111,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 26
+    "programmeCount": 31
   },
   {
     "id": "HBO电影.tw",
@@ -3123,7 +3123,7 @@
     ],
     "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917035324057947_34.jpg",
     "hasEpg": true,
-    "programmeCount": 204
+    "programmeCount": 203
   },
   {
     "id": "CCTV中学生.cn",
@@ -3172,7 +3172,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 105
+    "programmeCount": 113
   },
   {
     "id": "MacauInfo.hk",
@@ -3184,7 +3184,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 335
+    "programmeCount": 336
   },
   {
     "id": "MacauVariety.hk",
@@ -3208,6 +3208,6 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 324
+    "programmeCount": 325
   }
 ]
