@@ -765,7 +765,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 20
+    "programmeCount": 40
   },
   {
     "id": "HunanEntertainmentChannel.cn",
@@ -776,7 +776,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 12
+    "programmeCount": 22
   },
   {
     "id": "HunanDramaChannel.cn",
@@ -787,7 +787,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 14
+    "programmeCount": 28
   },
   {
     "id": "HunanCityChannel.cn",
@@ -865,7 +865,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 1
+    "programmeCount": 22
   },
   {
     "id": "JiangsuVarietyChannel.cn",
@@ -876,7 +876,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 1
+    "programmeCount": 12
   },
   {
     "id": "JiangsuMovieChannel.cn",
@@ -898,7 +898,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 1
+    "programmeCount": 42
   },
   {
     "id": "Jade.hk",
@@ -972,7 +972,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 254
+    "programmeCount": 245
   },
   {
     "id": "ViuTVsix.hk",
@@ -1057,7 +1057,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 284
+    "programmeCount": 285
   },
   {
     "id": "PhoenixChineseChannel.hk",
@@ -1579,7 +1579,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 100
+    "programmeCount": 200
   },
   {
     "id": "哈哈炫动.cn",
@@ -1655,7 +1655,7 @@
     ],
     "logo": "https://www.tvsou.com/media/f/3758760354d6/zm48-24",
     "hasEpg": true,
-    "programmeCount": 34
+    "programmeCount": 64
   },
   {
     "id": "魅力足球.cn",
@@ -1727,7 +1727,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 34
+    "programmeCount": 67
   },
   {
     "id": "金色学堂.cn",
@@ -1806,7 +1806,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 391
+    "programmeCount": 377
   },
   {
     "id": "nowBusinessNewsChannel.hk",
@@ -1838,7 +1838,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 86
+    "programmeCount": 84
   },
   {
     "id": "ROCKAction.sg",
@@ -2609,7 +2609,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 98
+    "programmeCount": 94
   },
   {
     "id": "DAZN1.uk",
@@ -2785,7 +2785,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 70
+    "programmeCount": 140
   },
   {
     "id": "DaAi2.tw",
@@ -2981,7 +2981,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 11
+    "programmeCount": 20
   },
   {
     "id": "GoldenEagleDocumentary.cn",
@@ -2990,7 +2990,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 32
+    "programmeCount": 62
   },
   {
     "id": "快乐垂钓.cn",
@@ -3017,7 +3017,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 40
+    "programmeCount": 78
   },
   {
     "id": "广东民生.cn",
@@ -3026,7 +3026,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 36
+    "programmeCount": 68
   },
   {
     "id": "广州新闻.cn",
@@ -3111,7 +3111,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 19
+    "programmeCount": 35
   },
   {
     "id": "HBO电影.tw",

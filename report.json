@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:56:38.626Z",
+  "generatedAt": "2026-12-16T23:55:50.885Z",
   "days": 7,
   "dayList": [
     "20261217",
@@ -15,8 +15,8 @@
   "channelsEmpty": 13,
   "channelsFull": 220,
   "channelsPartial": 55,
-  "programmesTotal": 55233,
-  "programmesWithDesc": 33821,
+  "programmesTotal": 55680,
+  "programmesWithDesc": 34125,
   "descCoverage": 61,
   "dateRange": [
     "20261217",
@@ -30,8 +30,8 @@
     "fengshows": 1,
     "mod": 22,
     "litv": 12,
-    "nowplayer": 4,
     "tdm": 6,
+    "nowplayer": 4,
     "tvsou": 2,
     "elta": 4
   },
@@ -3461,91 +3461,91 @@
       "id": "HunanEconomyChannel.cn",
       "sourceKey": "e1:1323",
       "sourceName": "湖南经视",
-      "count": 20
+      "count": 40
     },
     {
       "id": "HunanEntertainmentChannel.cn",
       "sourceKey": "e1:1317",
       "sourceName": "湖南娱乐",
-      "count": 12
+      "count": 22
     },
     {
       "id": "HunanDramaChannel.cn",
       "sourceKey": "e1:1318",
       "sourceName": "湖南电视剧",
-      "count": 14
+      "count": 28
     },
     {
       "id": "JiangsuCityChannel.cn",
       "sourceKey": "e1:344",
       "sourceName": "江苏城市",
-      "count": 1
+      "count": 22
     },
     {
       "id": "JiangsuVarietyChannel.cn",
       "sourceKey": "e1:351",
       "sourceName": "江苏综艺",
-      "count": 1
+      "count": 12
     },
     {
       "id": "JiangsuPublicNewsChannel.cn",
       "sourceKey": "e1:349",
       "sourceName": "江苏新闻",
-      "count": 1
+      "count": 42
     },
     {
       "id": "GoldenEagleCartoon.cn",
       "sourceKey": "e1:69",
       "sourceName": "金鹰卡通",
-      "count": 100
+      "count": 200
     },
     {
       "id": "GreatSportsChannel.cn",
       "sourceKey": "e1:1287",
       "sourceName": "五星体育频道",
-      "count": 34
+      "count": 64
     },
     {
       "id": "LaughterTheater.cn",
       "sourceKey": "e1:1277",
       "sourceName": "欢笑剧场",
-      "count": 34
+      "count": 67
     },
     {
       "id": "DaAi1.tw",
       "sourceKey": "e2:1450",
       "sourceName": "大爱一台",
-      "count": 70
+      "count": 140
     },
     {
       "id": "湖南电影.cn",
       "sourceKey": "e1:1320",
       "sourceName": "湖南电影",
-      "count": 11
+      "count": 20
     },
     {
       "id": "GoldenEagleDocumentary.cn",
       "sourceKey": "e1:1324",
       "sourceName": "金鹰纪实",
-      "count": 32
+      "count": 62
     },
     {
       "id": "GuangdongNewsChannel.cn",
       "sourceKey": "e1:1439",
       "sourceName": "广东新闻",
-      "count": 40
+      "count": 78
     },
     {
       "id": "广东民生.cn",
       "sourceKey": "e1:1996",
       "sourceName": "广东民生",
-      "count": 36
+      "count": 68
     },
     {
       "id": "广东珠江.cn",
       "sourceKey": "e1:1759",
       "sourceName": "珠江频道",
-      "count": 19
+      "count": 35
     }
   ],
   "dayFillStats": [
@@ -3558,14 +3558,6 @@
       ]
     },
     {
-      "id": "CCTV5.cn",
-      "before": 5,
-      "after": 7,
-      "sources": [
-        "tvmao:CCTV-CCTV5+52"
-      ]
-    },
-    {
       "id": "CCTV1.cn",
       "before": 5,
       "after": 7,
@@ -3574,11 +3566,11 @@
       ]
     },
     {
-      "id": "CCTV2.cn",
+      "id": "CCTV5.cn",
       "before": 5,
       "after": 7,
       "sources": [
-        "tvmao:CCTV-CCTV2+77"
+        "tvmao:CCTV-CCTV5+52"
       ]
     },
     {
@@ -3587,6 +3579,14 @@
       "after": 7,
       "sources": [
         "tvmao:CCTV-CCTV3+42"
+      ]
+    },
+    {
+      "id": "CCTV2.cn",
+      "before": 5,
+      "after": 7,
+      "sources": [
+        "tvmao:CCTV-CCTV2+77"
       ]
     },
     {
@@ -3606,14 +3606,6 @@
       ]
     },
     {
-      "id": "CCTV9.cn",
-      "before": 5,
-      "after": 7,
-      "sources": [
-        "tvmao:CCTV-CCTV9+61"
-      ]
-    },
-    {
       "id": "CCTV7.cn",
       "before": 4,
       "after": 7,
@@ -3622,27 +3614,19 @@
       ]
     },
     {
+      "id": "CCTV9.cn",
+      "before": 5,
+      "after": 7,
+      "sources": [
+        "tvmao:CCTV-CCTV9+61"
+      ]
+    },
+    {
       "id": "CCTV10.cn",
       "before": 5,
       "after": 7,
       "sources": [
         "tvmao:CCTV-CCTV10+75"
-      ]
-    },
-    {
-      "id": "CCTV12.cn",
-      "before": 5,
-      "after": 7,
-      "sources": [
-        "tvmao:CCTV-CCTV12+64"
-      ]
-    },
-    {
-      "id": "CCTV8.cn",
-      "before": 5,
-      "after": 7,
-      "sources": [
-        "tvmao:CCTV-CCTV8+70"
       ]
     },
     {
@@ -3662,11 +3646,19 @@
       ]
     },
     {
-      "id": "CCTV14.cn",
+      "id": "CCTV12.cn",
       "before": 5,
       "after": 7,
       "sources": [
-        "tvmao:CCTV-CCTV15+43"
+        "tvmao:CCTV-CCTV12+64"
+      ]
+    },
+    {
+      "id": "CCTV8.cn",
+      "before": 5,
+      "after": 7,
+      "sources": [
+        "tvmao:CCTV-CCTV8+70"
       ]
     },
     {
@@ -3675,6 +3667,14 @@
       "after": 7,
       "sources": [
         "tvmao:CCTV-CCTV13+41"
+      ]
+    },
+    {
+      "id": "CCTV14.cn",
+      "before": 5,
+      "after": 7,
+      "sources": [
+        "tvmao:CCTV-CCTV15+43"
       ]
     },
     {
@@ -3718,19 +3718,19 @@
       ]
     },
     {
-      "id": "AnhuiSatelliteTV.cn",
-      "before": 4,
-      "after": 7,
-      "sources": [
-        "tvmao:AHTV1+95"
-      ]
-    },
-    {
       "id": "BeijingSatelliteTV.cn",
       "before": 4,
       "after": 7,
       "sources": [
         "tvmao:BTV1+98"
+      ]
+    },
+    {
+      "id": "AnhuiSatelliteTV.cn",
+      "before": 4,
+      "after": 7,
+      "sources": [
+        "tvmao:AHTV1+95"
       ]
     },
     {
@@ -3758,6 +3758,14 @@
       ]
     },
     {
+      "id": "ShenzhenSatelliteTV.cn",
+      "before": 4,
+      "after": 7,
+      "sources": [
+        "tvmao:SZTV1+82"
+      ]
+    },
+    {
       "id": "TianjinSatelliteTV.cn",
       "before": 4,
       "after": 7,
@@ -3771,14 +3779,6 @@
       "after": 7,
       "sources": [
         "tvmao:CCQTV1+116"
-      ]
-    },
-    {
-      "id": "ShenzhenSatelliteTV.cn",
-      "before": 4,
-      "after": 7,
-      "sources": [
-        "tvmao:SZTV1+82"
       ]
     },
     {
@@ -3798,11 +3798,11 @@
       ]
     },
     {
-      "id": "ShaanxiSatelliteTV.cn",
+      "id": "HebeiSatelliteTV.cn",
       "before": 4,
       "after": 7,
       "sources": [
-        "tvmao:SHXITV1+90"
+        "tvmao:HEBEI1+90"
       ]
     },
     {
@@ -3814,11 +3814,11 @@
       ]
     },
     {
-      "id": "HebeiSatelliteTV.cn",
+      "id": "ShaanxiSatelliteTV.cn",
       "before": 4,
       "after": 7,
       "sources": [
-        "tvmao:HEBEI1+90"
+        "tvmao:SHXITV1+90"
       ]
     },
     {
@@ -3830,14 +3830,6 @@
       ]
     },
     {
-      "id": "JilinSatelliteTV.cn",
-      "before": 5,
-      "after": 7,
-      "sources": [
-        "tvmao:JILIN1+75"
-      ]
-    },
-    {
       "id": "GuangxiSatelliteTV.cn",
       "before": 4,
       "after": 7,
@@ -3846,11 +3838,11 @@
       ]
     },
     {
-      "id": "YunnanSatelliteTV.cn",
-      "before": 4,
+      "id": "JilinSatelliteTV.cn",
+      "before": 5,
       "after": 7,
       "sources": [
-        "tvmao:YNTV1+82"
+        "tvmao:JILIN1+75"
       ]
     },
     {
@@ -3862,19 +3854,27 @@
       ]
     },
     {
+      "id": "JiangxiSatelliteTV.cn",
+      "before": 4,
+      "after": 7,
+      "sources": [
+        "tvmao:JXTV1+111"
+      ]
+    },
+    {
+      "id": "YunnanSatelliteTV.cn",
+      "before": 4,
+      "after": 7,
+      "sources": [
+        "tvmao:YNTV1+82"
+      ]
+    },
+    {
       "id": "FujianSatelliteTV.cn",
       "before": 4,
       "after": 7,
       "sources": [
         "tvmao:FJTV2+109"
-      ]
-    },
-    {
-      "id": "GuizhouSatelliteTV.cn",
-      "before": 4,
-      "after": 7,
-      "sources": [
-        "tvmao:GUIZOUTV1+121"
       ]
     },
     {
@@ -3886,11 +3886,11 @@
       ]
     },
     {
-      "id": "JiangxiSatelliteTV.cn",
+      "id": "GuizhouSatelliteTV.cn",
       "before": 4,
       "after": 7,
       "sources": [
-        "tvmao:JXTV1+111"
+        "tvmao:GUIZOUTV1+121"
       ]
     },
     {
@@ -3902,19 +3902,19 @@
       ]
     },
     {
-      "id": "NingxiaSatelliteChannel.cn",
-      "before": 4,
-      "after": 7,
-      "sources": [
-        "tvmao:NXTV2+117"
-      ]
-    },
-    {
       "id": "TibetSatelliteTV.cn",
       "before": 5,
       "after": 7,
       "sources": [
         "tvmao:XIZANGTV2+65"
+      ]
+    },
+    {
+      "id": "NingxiaSatelliteChannel.cn",
+      "before": 4,
+      "after": 7,
+      "sources": [
+        "tvmao:NXTV2+117"
       ]
     },
     {
@@ -3950,6 +3950,14 @@
       ]
     },
     {
+      "id": "KangbaSatelliteTV.cn",
+      "before": 4,
+      "after": 7,
+      "sources": [
+        "tvmao:KAMBA-TV+132"
+      ]
+    },
+    {
       "id": "YanbianSatelliteTV.cn",
       "before": 5,
       "after": 7,
@@ -3963,14 +3971,6 @@
       "after": 7,
       "sources": [
         "tvmao:HHWS+60"
-      ]
-    },
-    {
-      "id": "KangbaSatelliteTV.cn",
-      "before": 4,
-      "after": 7,
-      "sources": [
-        "tvmao:KAMBA-TV+132"
       ]
     },
     {
@@ -4011,6 +4011,14 @@
       "after": 7,
       "sources": [
         "nowplayer:548+49"
+      ]
+    },
+    {
+      "id": "CNDFilmDiscoveryChannel.cn",
+      "before": 0,
+      "after": 7,
+      "sources": [
+        "tvmao:CCTVPAYFEE-CCTVFXZL+350"
       ]
     },
     {
@@ -4062,14 +4070,6 @@
       ]
     },
     {
-      "id": "nowBusinessNewsChannel.hk",
-      "before": 4,
-      "after": 7,
-      "sources": [
-        "nowplayer:333+183"
-      ]
-    },
-    {
       "id": "DW德国之声.tw",
       "before": 2,
       "after": 7,
@@ -4078,19 +4078,19 @@
       ]
     },
     {
+      "id": "nowBusinessNewsChannel.hk",
+      "before": 4,
+      "after": 7,
+      "sources": [
+        "nowplayer:333+183"
+      ]
+    },
+    {
       "id": "博斯魅力.tw",
       "before": 5,
       "after": 7,
       "sources": [
         "mod:207+24"
-      ]
-    },
-    {
-      "id": "CNDFilmDiscoveryChannel.cn",
-      "before": 0,
-      "after": 7,
-      "sources": [
-        "tvmao:CCTVPAYFEE-CCTVFXZL+350"
       ]
     },
     {
@@ -4119,29 +4119,29 @@
     }
   ],
   "descStats": {
-    "realCoverage": 61.2,
-    "realCount": 33821,
-    "totalCount": 55233,
-    "echoCount": 454,
-    "titles": 1047,
-    "filled": 18584,
+    "realCoverage": 61.3,
+    "realCount": 34125,
+    "totalCount": 55680,
+    "echoCount": 476,
+    "titles": 946,
+    "filled": 18563,
     "z51": {
       "channels": 152,
-      "filled": 14889,
+      "filled": 15050,
       "packs": [
         {
           "key": "e1",
           "ok": true,
-          "channels": 272,
-          "programmes": 15879,
-          "descs": 11180
+          "channels": 276,
+          "programmes": 15976,
+          "descs": 11229
         },
         {
           "key": "e2",
           "ok": true,
           "channels": 221,
-          "programmes": 12852,
-          "descs": 7810
+          "programmes": 12878,
+          "descs": 7824
         }
       ],
       "detail": [
@@ -4151,8 +4151,8 @@
           "status": "ok",
           "mine": 108,
           "key": "e1:1",
-          "inter": 32,
-          "rate": 0.2962962962962963
+          "inter": 41,
+          "rate": 0.37962962962962965
         },
         {
           "id": "CCTV2.cn",
@@ -4160,8 +4160,8 @@
           "status": "ok",
           "mine": 72,
           "key": "e1:2",
-          "inter": 32,
-          "rate": 0.4444444444444444
+          "inter": 29,
+          "rate": 0.4027777777777778
         },
         {
           "id": "CCTV3.cn",
@@ -4174,12 +4174,12 @@
         },
         {
           "id": "CCTV4Asia.cn",
-          "name": "CCTV4AME",
+          "name": "CCTV4",
           "status": "ok",
           "mine": 22,
-          "key": "e1:23",
-          "inter": 13,
-          "rate": 0.5909090909090909
+          "key": "e1:4",
+          "inter": 12,
+          "rate": 0.5454545454545454
         },
         {
           "id": "CCTV5.cn",
@@ -4205,8 +4205,8 @@
           "status": "ok",
           "mine": 101,
           "key": "e1:7",
-          "inter": 30,
-          "rate": 0.297029702970297
+          "inter": 26,
+          "rate": 0.25742574257425743
         },
         {
           "id": "CCTV7.cn",
@@ -4214,8 +4214,8 @@
           "status": "ok",
           "mine": 75,
           "key": "e1:8",
-          "inter": 31,
-          "rate": 0.41333333333333333
+          "inter": 28,
+          "rate": 0.37333333333333335
         },
         {
           "id": "CCTV8.cn",
@@ -4223,8 +4223,8 @@
           "status": "ok",
           "mine": 201,
           "key": "e1:9",
-          "inter": 38,
-          "rate": 0.1890547263681592
+          "inter": 54,
+          "rate": 0.26865671641791045
         },
         {
           "id": "CCTV9.cn",
@@ -4250,8 +4250,8 @@
           "status": "ok",
           "mine": 98,
           "key": "e1:12",
-          "inter": 26,
-          "rate": 0.2653061224489796
+          "inter": 33,
+          "rate": 0.336734693877551
         },
         {
           "id": "CCTV12.cn",
@@ -4268,8 +4268,8 @@
           "status": "ok",
           "mine": 23,
           "key": "e1:14",
-          "inter": 16,
-          "rate": 0.6956521739130435
+          "inter": 17,
+          "rate": 0.7391304347826086
         },
         {
           "id": "CCTV14.cn",
@@ -4286,8 +4286,8 @@
           "status": "ok",
           "mine": 46,
           "key": "e1:16",
-          "inter": 21,
-          "rate": 0.45652173913043476
+          "inter": 19,
+          "rate": 0.41304347826086957
         },
         {
           "id": "CCTV16.cn",
@@ -4304,8 +4304,8 @@
           "status": "ok",
           "mine": 54,
           "key": "e1:17",
-          "inter": 19,
-          "rate": 0.35185185185185186
+          "inter": 32,
+          "rate": 0.5925925925925926
         },
         {
           "id": "CCTV4K.cn",
@@ -4313,8 +4313,8 @@
           "status": "weak",
           "mine": 73,
           "key": "e1:106",
-          "inter": 7,
-          "rate": 0.0958904109589041
+          "inter": 8,
+          "rate": 0.1095890410958904
         },
         {
           "id": "CCTV8K.cn",
@@ -4322,8 +4322,8 @@
           "status": "weak",
           "mine": 192,
           "key": "e1:106",
-          "inter": 4,
-          "rate": 0.020833333333333332
+          "inter": 3,
+          "rate": 0.015625
         },
         {
           "id": "CCTV4Europe.cn",
@@ -4331,8 +4331,8 @@
           "status": "ok",
           "mine": 74,
           "key": "e1:22",
-          "inter": 20,
-          "rate": 0.2702702702702703
+          "inter": 28,
+          "rate": 0.3783783783783784
         },
         {
           "id": "CCTV4America.cn",
@@ -4340,8 +4340,8 @@
           "status": "ok",
           "mine": 67,
           "key": "e1:23",
-          "inter": 23,
-          "rate": 0.34328358208955223
+          "inter": 25,
+          "rate": 0.373134328358209
         },
         {
           "id": "HunanTV.cn",
@@ -4358,8 +4358,8 @@
           "status": "ok",
           "mine": 59,
           "key": "e1:28",
-          "inter": 20,
-          "rate": 0.3389830508474576
+          "inter": 21,
+          "rate": 0.3559322033898305
         },
         {
           "id": "JiangsuSatelliteTV.cn",
@@ -4367,8 +4367,8 @@
           "status": "ok",
           "mine": 45,
           "key": "e1:29",
-          "inter": 21,
-          "rate": 0.4666666666666667
+          "inter": 22,
+          "rate": 0.4888888888888889
         },
         {
           "id": "DragonTV.cn",
@@ -4376,8 +4376,8 @@
           "status": "ok",
           "mine": 33,
           "key": "e1:31",
-          "inter": 20,
-          "rate": 0.6060606060606061
+          "inter": 17,
+          "rate": 0.5151515151515151
         },
         {
           "id": "BeijingSatelliteTV.cn",
@@ -4385,8 +4385,8 @@
           "status": "ok",
           "mine": 52,
           "key": "e1:30",
-          "inter": 20,
-          "rate": 0.38461538461538464
+          "inter": 19,
+          "rate": 0.36538461538461536
         },
         {
           "id": "AnhuiSatelliteTV.cn",
@@ -4403,8 +4403,8 @@
           "status": "ok",
           "mine": 44,
           "key": "e1:38",
-          "inter": 19,
-          "rate": 0.4318181818181818
+          "inter": 20,
+          "rate": 0.45454545454545453
         },
         {
           "id": "GuangdongSatelliteTV.cn",
@@ -4412,8 +4412,8 @@
           "status": "ok",
           "mine": 50,
           "key": "e1:33",
-          "inter": 10,
-          "rate": 0.2
+          "inter": 12,
+          "rate": 0.24
         },
         {
           "id": "ShenzhenSatelliteTV.cn",
@@ -4421,8 +4421,8 @@
           "status": "ok",
           "mine": 51,
           "key": "e1:34",
-          "inter": 14,
-          "rate": 0.27450980392156865
+          "inter": 12,
+          "rate": 0.23529411764705882
         },
         {
           "id": "TianjinSatelliteTV.cn",
@@ -4430,8 +4430,8 @@
           "status": "ok",
           "mine": 32,
           "key": "e1:39",
-          "inter": 12,
-          "rate": 0.375
+          "inter": 11,
+          "rate": 0.34375
         },
         {
           "id": "ChongqingSatelliteTV.cn",
@@ -4439,8 +4439,8 @@
           "status": "ok",
           "mine": 40,
           "key": "e1:40",
-          "inter": 18,
-          "rate": 0.45
+          "inter": 15,
+          "rate": 0.375
         },
         {
           "id": "SichuanSatelliteTV.cn",
@@ -4448,8 +4448,8 @@
           "status": "ok",
           "mine": 39,
           "key": "e1:56",
-          "inter": 16,
-          "rate": 0.41025641025641024
+          "inter": 14,
+          "rate": 0.358974358974359
         },
         {
           "id": "HubeiSatelliteTV.cn",
@@ -4475,8 +4475,8 @@
           "status": "ok",
           "mine": 31,
           "key": "e1:45",
-          "inter": 15,
-          "rate": 0.4838709677419355
+          "inter": 16,
+          "rate": 0.5161290322580645
         },
         {
           "id": "ShanxiSatelliteTV.cn",
@@ -4484,8 +4484,8 @@
           "status": "ok",
           "mine": 42,
           "key": "e1:54",
-          "inter": 13,
-          "rate": 0.30952380952380953
+          "inter": 14,
+          "rate": 0.3333333333333333
         },
         {
           "id": "ShaanxiSatelliteTV.cn",
@@ -4493,8 +4493,8 @@
           "status": "ok",
           "mine": 31,
           "key": "e1:55",
-          "inter": 12,
-          "rate": 0.3870967741935484
+          "inter": 9,
+          "rate": 0.2903225806451613
         },
         {
           "id": "LiaoningSatelliteTV.cn",
@@ -4511,8 +4511,8 @@
           "status": "ok",
           "mine": 32,
           "key": "e1:51",
-          "inter": 15,
-          "rate": 0.46875
+          "inter": 14,
+          "rate": 0.4375
         },
         {
           "id": "HeilongjiangSatelliteTV.cn",
@@ -4520,8 +4520,8 @@
           "status": "ok",
           "mine": 41,
           "key": "e1:46",
-          "inter": 20,
-          "rate": 0.4878048780487805
+          "inter": 23,
+          "rate": 0.5609756097560976
         },
         {
           "id": "JiangxiSatelliteTV.cn",
@@ -4529,8 +4529,8 @@
           "status": "ok",
           "mine": 43,
           "key": "e1:50",
-          "inter": 19,
-          "rate": 0.4418604651162791
+          "inter": 20,
+          "rate": 0.46511627906976744
         },
         {
           "id": "FujianSatelliteTV.cn",
@@ -4538,8 +4538,8 @@
           "status": "ok",
           "mine": 49,
           "key": "e1:41",
-          "inter": 21,
-          "rate": 0.42857142857142855
+          "inter": 24,
+          "rate": 0.4897959183673469
         },
         {
           "id": "GuangxiSatelliteTV.cn",
@@ -4547,8 +4547,8 @@
           "status": "ok",
           "mine": 50,
           "key": "e1:43",
-          "inter": 20,
-          "rate": 0.4
+          "inter": 24,
+          "rate": 0.48
         },
         {
           "id": "YunnanSatelliteTV.cn",
@@ -4565,8 +4565,8 @@
           "status": "ok",
           "mine": 53,
           "key": "e1:44",
-          "inter": 14,
-          "rate": 0.2641509433962264
+          "inter": 13,
+          "rate": 0.24528301886792453
         },
         {
           "id": "GansuSatelliteTV.cn",
@@ -4592,8 +4592,8 @@
           "status": "ok",
           "mine": 45,
           "key": "e1:53",
-          "inter": 18,
-          "rate": 0.4
+          "inter": 16,
+          "rate": 0.35555555555555557
         },
         {
           "id": "XinjiangSatelliteTV.cn",
@@ -4601,8 +4601,8 @@
           "status": "ok",
           "mine": 32,
           "key": "e1:57",
-          "inter": 13,
-          "rate": 0.40625
+          "inter": 12,
+          "rate": 0.375
         },
         {
           "id": "TibetSatelliteTV.cn",
@@ -4616,11 +4616,11 @@
         {
           "id": "NeiMongolSatelliteTV.cn",
           "name": "内蒙古卫视",
-          "status": "weak",
+          "status": "ok",
           "mine": 12,
           "key": "e1:52",
-          "inter": 4,
-          "rate": 0.3333333333333333
+          "inter": 5,
+          "rate": 0.4166666666666667
         },
         {
           "id": "HainanSatelliteTV.cn",
@@ -4637,8 +4637,8 @@
           "status": "ok",
           "mine": 56,
           "key": "e1:68",
-          "inter": 18,
-          "rate": 0.32142857142857145
+          "inter": 24,
+          "rate": 0.42857142857142855
         },
         {
           "id": "YanbianSatelliteTV.cn",
@@ -4655,8 +4655,8 @@
           "status": "ok",
           "mine": 31,
           "key": "e1:61",
-          "inter": 13,
-          "rate": 0.41935483870967744
+          "inter": 14,
+          "rate": 0.45161290322580644
         },
         {
           "id": "KangbaSatelliteTV.cn",
@@ -4679,17 +4679,20 @@
         {
           "id": "HaixiaSatelliteTV.cn",
           "name": "海峡卫视",
-          "status": "weak",
+          "status": "ok",
           "mine": 88,
           "key": "e1:21",
-          "inter": 11,
-          "rate": 0.125
+          "inter": 22,
+          "rate": 0.25
         },
         {
           "id": "GBASatelliteTV.cn",
           "name": "大湾区卫视",
-          "status": "none",
-          "mine": 24
+          "status": "ok",
+          "mine": 24,
+          "key": "e1:1995",
+          "inter": 21,
+          "rate": 0.875
         },
         {
           "id": "SanshaSatelliteTV.cn",
@@ -4754,20 +4757,29 @@
         {
           "id": "JiangsuCityChannel.cn",
           "name": "江苏城市",
-          "status": "none",
-          "mine": 1
+          "status": "ok",
+          "mine": 14,
+          "key": "e1:344",
+          "inter": 14,
+          "rate": 1
         },
         {
           "id": "JiangsuVarietyChannel.cn",
           "name": "江苏综艺",
-          "status": "none",
-          "mine": 1
+          "status": "ok",
+          "mine": 7,
+          "key": "e1:351",
+          "inter": 7,
+          "rate": 1
         },
         {
           "id": "JiangsuPublicNewsChannel.cn",
-          "name": "江苏公共新闻",
-          "status": "none",
-          "mine": 1
+          "name": "江苏新闻",
+          "status": "ok",
+          "mine": 16,
+          "key": "e1:349",
+          "inter": 16,
+          "rate": 1
         },
         {
           "id": "Jade.hk",
@@ -4775,8 +4787,8 @@
           "status": "ok",
           "mine": 140,
           "key": "e2:120",
-          "inter": 44,
-          "rate": 0.3142857142857143
+          "inter": 50,
+          "rate": 0.35714285714285715
         },
         {
           "id": "Pearl.hk",
@@ -4784,8 +4796,8 @@
           "status": "ok",
           "mine": 59,
           "key": "e2:121",
-          "inter": 19,
-          "rate": 0.3220338983050847
+          "inter": 20,
+          "rate": 0.3389830508474576
         },
         {
           "id": "TVBNewsChannel.hk",
@@ -4793,8 +4805,8 @@
           "status": "ok",
           "mine": 122,
           "key": "e2:123",
-          "inter": 48,
-          "rate": 0.39344262295081966
+          "inter": 51,
+          "rate": 0.4180327868852459
         },
         {
           "id": "GoldenJade.hk",
@@ -4808,17 +4820,17 @@
           "status": "ok",
           "mine": 82,
           "key": "e2:190",
-          "inter": 33,
-          "rate": 0.4024390243902439
+          "inter": 45,
+          "rate": 0.5487804878048781
         },
         {
           "id": "ViuTV.hk",
           "name": "ViuTV",
           "status": "weak",
-          "mine": 167,
+          "mine": 161,
           "key": "e2:187",
           "inter": 6,
-          "rate": 0.03592814371257485
+          "rate": 0.037267080745341616
         },
         {
           "id": "ViuTVsix.hk",
@@ -4841,11 +4853,11 @@
         {
           "id": "RTHKTV33.hk",
           "name": "CCTV1",
-          "status": "ok",
+          "status": "weak",
           "mine": 58,
           "key": "e1:1",
-          "inter": 9,
-          "rate": 0.15517241379310345
+          "inter": 8,
+          "rate": 0.13793103448275862
         },
         {
           "id": "RTHKTV34.hk",
@@ -4863,7 +4875,7 @@
           "id": "HOYTV.hk",
           "name": "HOY TV",
           "status": "none",
-          "mine": 63
+          "mine": 64
         },
         {
           "id": "PhoenixChineseChannel.hk",
@@ -4871,8 +4883,8 @@
           "status": "ok",
           "mine": 80,
           "key": "e1:141",
-          "inter": 15,
-          "rate": 0.1875
+          "inter": 18,
+          "rate": 0.225
         },
         {
           "id": "PhoenixInfoNewsChannel.hk",
@@ -4925,8 +4937,8 @@
           "status": "ok",
           "mine": 45,
           "key": "e2:1453",
-          "inter": 16,
-          "rate": 0.35555555555555557
+          "inter": 18,
+          "rate": 0.4
         },
         {
           "id": "FTV.tw",
@@ -5033,8 +5045,8 @@
           "status": "ok",
           "mine": 23,
           "key": "e2:1453",
-          "inter": 6,
-          "rate": 0.2608695652173913
+          "inter": 7,
+          "rate": 0.30434782608695654
         },
         {
           "id": "TTVNews.tw",
@@ -5057,8 +5069,8 @@
           "status": "ok",
           "mine": 14,
           "key": "e1:1652",
-          "inter": 8,
-          "rate": 0.5714285714285714
+          "inter": 9,
+          "rate": 0.6428571428571429
         },
         {
           "id": "CCTVTheFirstTheater.cn",
@@ -5075,17 +5087,17 @@
           "status": "ok",
           "mine": 27,
           "key": "e1:1677",
-          "inter": 23,
-          "rate": 0.8518518518518519
+          "inter": 22,
+          "rate": 0.8148148148148148
         },
         {
           "id": "CCTVStormTheater.cn",
           "name": "风云剧场",
-          "status": "weak",
+          "status": "ok",
           "mine": 7,
           "key": "e1:1648",
-          "inter": 4,
-          "rate": 0.5714285714285714
+          "inter": 5,
+          "rate": 0.7142857142857143
         },
         {
           "id": "CCTVStormMusic.cn",
@@ -5093,8 +5105,8 @@
           "status": "ok",
           "mine": 48,
           "key": "e1:1646",
-          "inter": 22,
-          "rate": 0.4583333333333333
+          "inter": 24,
+          "rate": 0.5
         },
         {
           "id": "CCTVStormFootball.cn",
@@ -5102,8 +5114,8 @@
           "status": "ok",
           "mine": 43,
           "key": "e1:1424",
-          "inter": 19,
-          "rate": 0.4418604651162791
+          "inter": 18,
+          "rate": 0.4186046511627907
         },
         {
           "id": "CCTVBilliards.cn",
@@ -5111,8 +5123,8 @@
           "status": "ok",
           "mine": 70,
           "key": "e1:1673",
-          "inter": 29,
-          "rate": 0.4142857142857143
+          "inter": 23,
+          "rate": 0.32857142857142857
         },
         {
           "id": "CCTVGolfTennis.cn",
@@ -5120,8 +5132,8 @@
           "status": "ok",
           "mine": 96,
           "key": "e1:1657",
-          "inter": 29,
-          "rate": 0.3020833333333333
+          "inter": 32,
+          "rate": 0.3333333333333333
         },
         {
           "id": "CCTVNostalgiaTheater.cn",
@@ -5138,8 +5150,8 @@
           "status": "ok",
           "mine": 66,
           "key": "e1:1683",
-          "inter": 30,
-          "rate": 0.45454545454545453
+          "inter": 31,
+          "rate": 0.4696969696969697
         },
         {
           "id": "CCTVWomensFashion.cn",
@@ -5156,8 +5168,8 @@
           "status": "ok",
           "mine": 19,
           "key": "e1:1649",
-          "inter": 17,
-          "rate": 0.8947368421052632
+          "inter": 15,
+          "rate": 0.7894736842105263
         },
         {
           "id": "CCTVHealth.cn",
@@ -5165,8 +5177,8 @@
           "status": "weak",
           "mine": 41,
           "key": "e1:11",
-          "inter": 4,
-          "rate": 0.0975609756097561
+          "inter": 3,
+          "rate": 0.07317073170731707
         },
         {
           "id": "CCTVTVGuide.cn",
@@ -5183,8 +5195,8 @@
           "status": "ok",
           "mine": 34,
           "key": "e1:20",
-          "inter": 14,
-          "rate": 0.4117647058823529
+          "inter": 15,
+          "rate": 0.4411764705882353
         },
         {
           "id": "CGTNFrench.cn",
@@ -5237,16 +5249,16 @@
           "status": "ok",
           "mine": 32,
           "key": "e1:67",
-          "inter": 16,
-          "rate": 0.5
+          "inter": 20,
+          "rate": 0.625
         },
         {
           "id": "GoldenEagleCartoon.cn",
           "name": "金鹰卡通",
           "status": "ok",
-          "mine": 11,
+          "mine": 15,
           "key": "e1:69",
-          "inter": 11,
+          "inter": 15,
           "rate": 1
         },
         {
@@ -5260,12 +5272,12 @@
         },
         {
           "id": "JiaJiaCartoon.cn",
-          "name": "卡酷动画",
+          "name": "金鹰卡通",
           "status": "weak",
           "mine": 35,
-          "key": "e1:67",
-          "inter": 3,
-          "rate": 0.08571428571428572
+          "key": "e1:69",
+          "inter": 5,
+          "rate": 0.14285714285714285
         },
         {
           "id": "LiyuanTV.cn",
@@ -5273,8 +5285,8 @@
           "status": "ok",
           "mine": 28,
           "key": "e1:1645",
-          "inter": 11,
-          "rate": 0.39285714285714285
+          "inter": 12,
+          "rate": 0.42857142857142855
         },
         {
           "id": "求索动物.cn",
@@ -5298,9 +5310,9 @@
           "id": "GreatSportsChannel.cn",
           "name": "五星体育频道",
           "status": "ok",
-          "mine": 28,
+          "mine": 46,
           "key": "e1:1287",
-          "inter": 28,
+          "inter": 46,
           "rate": 1
         },
         {
@@ -5309,8 +5321,8 @@
           "status": "ok",
           "mine": 48,
           "key": "e1:1857",
-          "inter": 22,
-          "rate": 0.4583333333333333
+          "inter": 24,
+          "rate": 0.5
         },
         {
           "id": "GameChannel.cn",
@@ -5318,8 +5330,8 @@
           "status": "ok",
           "mine": 35,
           "key": "e1:1283",
-          "inter": 23,
-          "rate": 0.6571428571428571
+          "inter": 22,
+          "rate": 0.6285714285714286
         },
         {
           "id": "劲爆体育.cn",
@@ -5333,8 +5345,8 @@
           "status": "ok",
           "mine": 137,
           "key": "e1:1276",
-          "inter": 80,
-          "rate": 0.583941605839416
+          "inter": 82,
+          "rate": 0.5985401459854015
         },
         {
           "id": "AnimationShowChannel.cn",
@@ -5367,9 +5379,9 @@
           "id": "LaughterTheater.cn",
           "name": "欢笑剧场",
           "status": "ok",
-          "mine": 17,
+          "mine": 20,
           "key": "e1:1277",
-          "inter": 17,
+          "inter": 20,
           "rate": 1
         },
         {
@@ -5378,8 +5390,8 @@
           "status": "ok",
           "mine": 140,
           "key": "e1:1274",
-          "inter": 59,
-          "rate": 0.42142857142857143
+          "inter": 61,
+          "rate": 0.4357142857142857
         },
         {
           "id": "LifestyleChannel.cn",
@@ -5387,8 +5399,8 @@
           "status": "ok",
           "mine": 78,
           "key": "e1:1281",
-          "inter": 22,
-          "rate": 0.28205128205128205
+          "inter": 20,
+          "rate": 0.2564102564102564
         },
         {
           "id": "CHCAction.cn",
@@ -5396,8 +5408,8 @@
           "status": "ok",
           "mine": 93,
           "key": "e1:1643",
-          "inter": 30,
-          "rate": 0.3225806451612903
+          "inter": 31,
+          "rate": 0.3333333333333333
         },
         {
           "id": "CHCHomeTheater.cn",
@@ -5414,8 +5426,8 @@
           "status": "ok",
           "mine": 75,
           "key": "e1:1639",
-          "inter": 23,
-          "rate": 0.30666666666666664
+          "inter": 24,
+          "rate": 0.32
         },
         {
           "id": "EntertainmentNews.hk",
@@ -5433,13 +5445,16 @@
           "id": "nowNews.hk",
           "name": "NOW新闻",
           "status": "none",
-          "mine": 65
+          "mine": 62
         },
         {
           "id": "nowBusinessNewsChannel.hk",
-          "name": "Now财经",
-          "status": "none",
-          "mine": 104
+          "name": "ViuTV",
+          "status": "weak",
+          "mine": 104,
+          "key": "e2:187",
+          "inter": 2,
+          "rate": 0.019230769230769232
         },
         {
           "id": "PopC.hk",
@@ -5480,11 +5495,11 @@
         {
           "id": "MeiAhMovieChannel.hk",
           "name": "美亚高清电影台",
-          "status": "weak",
+          "status": "ok",
           "mine": 98,
           "key": "e2:132",
-          "inter": 11,
-          "rate": 0.11224489795918367
+          "inter": 22,
+          "rate": 0.22448979591836735
         },
         {
           "id": "ZooMoo.sg",
@@ -5495,11 +5510,11 @@
         {
           "id": "TVBSEntertainmentChannel.tw",
           "name": "TVBS精采台",
-          "status": "weak",
+          "status": "ok",
           "mine": 17,
           "key": "e2:1772",
-          "inter": 3,
-          "rate": 0.17647058823529413
+          "inter": 5,
+          "rate": 0.29411764705882354
         },
         {
           "id": "TVBS精采.tw",
@@ -5507,8 +5522,8 @@
           "status": "ok",
           "mine": 25,
           "key": "e2:1772",
-          "inter": 11,
-          "rate": 0.44
+          "inter": 15,
+          "rate": 0.6
         },
         {
           "id": "ETTVFinancial.tw",
@@ -5516,8 +5531,8 @@
           "status": "weak",
           "mine": 72,
           "key": "e2:1497",
-          "inter": 3,
-          "rate": 0.041666666666666664
+          "inter": 2,
+          "rate": 0.027777777777777776
         },
         {
           "id": "EBCSuper.tw",
@@ -5531,11 +5546,11 @@
         {
           "id": "EBCMovie.tw",
           "name": "东森电影台",
-          "status": "weak",
+          "status": "ok",
           "mine": 88,
           "key": "e2:1502",
-          "inter": 9,
-          "rate": 0.10227272727272728
+          "inter": 14,
+          "rate": 0.1590909090909091
         },
         {
           "id": "ETTVDrama.tw",
@@ -5552,8 +5567,8 @@
           "status": "ok",
           "mine": 43,
           "key": "e2:1506",
-          "inter": 14,
-          "rate": 0.32558139534883723
+          "inter": 19,
+          "rate": 0.4418604651162791
         },
         {
           "id": "EraNews.tw",
@@ -5594,8 +5609,8 @@
           "status": "ok",
           "mine": 24,
           "key": "e2:1827",
-          "inter": 12,
-          "rate": 0.5
+          "inter": 13,
+          "rate": 0.5416666666666666
         },
         {
           "id": "GlobalNews.tw",
@@ -5639,8 +5654,8 @@
           "status": "ok",
           "mine": 18,
           "key": "e2:1637",
-          "inter": 10,
-          "rate": 0.5555555555555556
+          "inter": 9,
+          "rate": 0.5
         },
         {
           "id": "三立戏剧.tw",
@@ -5657,8 +5672,8 @@
           "status": "ok",
           "mine": 31,
           "key": "e2:1470",
-          "inter": 5,
-          "rate": 0.16129032258064516
+          "inter": 6,
+          "rate": 0.1935483870967742
         },
         {
           "id": "CTVClassic.tw",
@@ -5666,8 +5681,8 @@
           "status": "ok",
           "mine": 23,
           "key": "e2:1797",
-          "inter": 12,
-          "rate": 0.5217391304347826
+          "inter": 14,
+          "rate": 0.6086956521739131
         },
         {
           "id": "中视菁采.tw",
@@ -5692,10 +5707,10 @@
         },
         {
           "id": "FTVOne.tw",
-          "name": "民视第一台",
+          "name": "民视",
           "status": "weak",
           "mine": 32,
-          "key": "e2:1767",
+          "key": "e2:1769",
           "inter": 4,
           "rate": 0.125
         },
@@ -5732,8 +5747,8 @@
           "status": "ok",
           "mine": 70,
           "key": "e2:214",
-          "inter": 19,
-          "rate": 0.2714285714285714
+          "inter": 21,
+          "rate": 0.3
         },
         {
           "id": "公视戏剧.tw",
@@ -5765,8 +5780,8 @@
           "status": "ok",
           "mine": 26,
           "key": "e2:1466",
-          "inter": 10,
-          "rate": 0.38461538461538464
+          "inter": 9,
+          "rate": 0.34615384615384615
         },
         {
           "id": "VideolandDrama.tw",
@@ -5786,11 +5801,11 @@
         {
           "id": "VideolandMovie.tw",
           "name": "纬来电影台",
-          "status": "weak",
+          "status": "ok",
           "mine": 76,
           "key": "e2:1503",
-          "inter": 9,
-          "rate": 0.11842105263157894
+          "inter": 15,
+          "rate": 0.19736842105263158
         },
         {
           "id": "VideolandSports.tw",
@@ -5813,8 +5828,8 @@
           "status": "ok",
           "mine": 28,
           "key": "e2:1820",
-          "inter": 11,
-          "rate": 0.39285714285714285
+          "inter": 12,
+          "rate": 0.42857142857142855
         },
         {
           "id": "八大综艺.tw",
@@ -5834,8 +5849,8 @@
           "status": "ok",
           "mine": 60,
           "key": "e2:1764",
-          "inter": 12,
-          "rate": 0.2
+          "inter": 20,
+          "rate": 0.3333333333333333
         },
         {
           "id": "龙华偶像.tw",
@@ -5843,8 +5858,8 @@
           "status": "ok",
           "mine": 19,
           "key": "e2:1760",
-          "inter": 6,
-          "rate": 0.3157894736842105
+          "inter": 7,
+          "rate": 0.3684210526315789
         },
         {
           "id": "龙华戏剧.tw",
@@ -5861,17 +5876,14 @@
           "status": "ok",
           "mine": 92,
           "key": "e2:267",
-          "inter": 14,
-          "rate": 0.15217391304347827
+          "inter": 22,
+          "rate": 0.2391304347826087
         },
         {
           "id": "Catchplay电影.tw",
-          "name": "东森电影台",
-          "status": "weak",
-          "mine": 57,
-          "key": "e2:1502",
-          "inter": 2,
-          "rate": 0.03508771929824561
+          "name": "Catchplay电影",
+          "status": "none",
+          "mine": 57
         },
         {
           "id": "AMC.tw",
@@ -5879,8 +5891,8 @@
           "status": "ok",
           "mine": 95,
           "key": "e2:1792",
-          "inter": 21,
-          "rate": 0.22105263157894736
+          "inter": 29,
+          "rate": 0.30526315789473685
         },
         {
           "id": "HollywoodMovieChannel.tw",
@@ -5888,8 +5900,8 @@
           "status": "ok",
           "mine": 43,
           "key": "e2:1508",
-          "inter": 10,
-          "rate": 0.23255813953488372
+          "inter": 18,
+          "rate": 0.4186046511627907
         },
         {
           "id": "靖天电影.tw",
@@ -5897,8 +5909,8 @@
           "status": "ok",
           "mine": 87,
           "key": "e2:1791",
-          "inter": 14,
-          "rate": 0.16091954022988506
+          "inter": 25,
+          "rate": 0.28735632183908044
         },
         {
           "id": "龙华电影.tw",
@@ -5906,8 +5918,8 @@
           "status": "ok",
           "mine": 71,
           "key": "e2:1762",
-          "inter": 11,
-          "rate": 0.15492957746478872
+          "inter": 20,
+          "rate": 0.28169014084507044
         },
         {
           "id": "龙华洋片.tw",
@@ -5915,8 +5927,8 @@
           "status": "ok",
           "mine": 94,
           "key": "e2:1766",
-          "inter": 16,
-          "rate": 0.1702127659574468
+          "inter": 27,
+          "rate": 0.2872340425531915
         },
         {
           "id": "采昌影剧.tw",
@@ -5924,17 +5936,17 @@
           "status": "ok",
           "mine": 56,
           "key": "e2:1805",
-          "inter": 10,
-          "rate": 0.17857142857142858
+          "inter": 15,
+          "rate": 0.26785714285714285
         },
         {
           "id": "靖天映画.tw",
-          "name": "壹电视电影台",
+          "name": "靖天映画",
           "status": "weak",
           "mine": 75,
-          "key": "e2:223",
-          "inter": 4,
-          "rate": 0.05333333333333334
+          "key": "e2:1537",
+          "inter": 5,
+          "rate": 0.06666666666666667
         },
         {
           "id": "靖天戏剧.tw",
@@ -5942,8 +5954,8 @@
           "status": "ok",
           "mine": 19,
           "key": "e2:1790",
-          "inter": 6,
-          "rate": 0.3157894736842105
+          "inter": 7,
+          "rate": 0.3684210526315789
         },
         {
           "id": "靖洋戏剧.tw",
@@ -5957,8 +5969,8 @@
           "status": "ok",
           "mine": 41,
           "key": "e2:1809",
-          "inter": 11,
-          "rate": 0.2682926829268293
+          "inter": 16,
+          "rate": 0.3902439024390244
         },
         {
           "id": "经典电影台.tw",
@@ -5978,8 +5990,8 @@
           "status": "ok",
           "mine": 30,
           "key": "e2:1569",
-          "inter": 24,
-          "rate": 0.8
+          "inter": 30,
+          "rate": 1
         },
         {
           "id": "CinemaWorld.my",
@@ -5987,8 +5999,8 @@
           "status": "ok",
           "mine": 56,
           "key": "e2:287",
-          "inter": 17,
-          "rate": 0.30357142857142855
+          "inter": 21,
+          "rate": 0.375
         },
         {
           "id": "精选动漫台.tw",
@@ -6012,10 +6024,10 @@
           "id": "Cinemax.tw",
           "name": "CINEMAX",
           "status": "ok",
-          "mine": 58,
+          "mine": 57,
           "key": "e2:1511",
-          "inter": 17,
-          "rate": 0.29310344827586204
+          "inter": 22,
+          "rate": 0.38596491228070173
         },
         {
           "id": "DAZN1.uk",
@@ -6041,8 +6053,8 @@
           "status": "weak",
           "mine": 22,
           "key": "e2:244",
-          "inter": 2,
-          "rate": 0.09090909090909091
+          "inter": 3,
+          "rate": 0.13636363636363635
         },
         {
           "id": "EYETVTravel.tw",
@@ -6076,39 +6088,27 @@
         },
         {
           "id": "博斯网球.tw",
-          "name": "博斯网球台",
-          "status": "weak",
-          "mine": 36,
-          "key": "e2:1595",
-          "inter": 4,
-          "rate": 0.1111111111111111
+          "name": "博斯网球",
+          "status": "none",
+          "mine": 36
         },
         {
           "id": "博斯无限Ⅰ.tw",
-          "name": "博斯无限台",
-          "status": "weak",
-          "mine": 31,
-          "key": "e2:1596",
-          "inter": 4,
-          "rate": 0.12903225806451613
+          "name": "博斯无限Ⅰ",
+          "status": "none",
+          "mine": 31
         },
         {
           "id": "博斯无限Ⅱ.tw",
-          "name": "博斯无限二台",
-          "status": "weak",
-          "mine": 27,
-          "key": "e2:1601",
-          "inter": 3,
-          "rate": 0.1111111111111111
+          "name": "博斯无限Ⅱ",
+          "status": "none",
+          "mine": 27
         },
         {
           "id": "博斯运动Ⅰ.tw",
-          "name": "博斯运动一台",
-          "status": "weak",
-          "mine": 40,
-          "key": "e2:1600",
-          "inter": 3,
-          "rate": 0.075
+          "name": "博斯运动Ⅰ",
+          "status": "none",
+          "mine": 40
         },
         {
           "id": "博斯运动Ⅱ.tw",
@@ -6116,17 +6116,14 @@
           "status": "weak",
           "mine": 37,
           "key": "e2:1594",
-          "inter": 3,
-          "rate": 0.08108108108108109
+          "inter": 2,
+          "rate": 0.05405405405405406
         },
         {
           "id": "博斯高球Ⅰ.tw",
-          "name": "博斯高球1台",
-          "status": "weak",
-          "mine": 36,
-          "key": "e2:1597",
-          "inter": 3,
-          "rate": 0.08333333333333333
+          "name": "博斯高球Ⅰ",
+          "status": "none",
+          "mine": 36
         },
         {
           "id": "博斯高球Ⅱ.tw",
@@ -6134,16 +6131,16 @@
           "status": "weak",
           "mine": 45,
           "key": "e2:1598",
-          "inter": 4,
-          "rate": 0.08888888888888889
+          "inter": 2,
+          "rate": 0.044444444444444446
         },
         {
           "id": "DaAi1.tw",
           "name": "大爱一台",
           "status": "ok",
-          "mine": 49,
+          "mine": 76,
           "key": "e2:1450",
-          "inter": 49,
+          "inter": 76,
           "rate": 1
         },
         {
@@ -6179,8 +6176,8 @@
           "status": "ok",
           "mine": 37,
           "key": "e2:1806",
-          "inter": 8,
-          "rate": 0.21621621621621623
+          "inter": 15,
+          "rate": 0.40540540540540543
         },
         {
           "id": "靖天卡通.tw",
@@ -6203,8 +6200,8 @@
           "status": "ok",
           "mine": 21,
           "key": "e2:1574",
-          "inter": 14,
-          "rate": 0.6666666666666666
+          "inter": 15,
+          "rate": 0.7142857142857143
         },
         {
           "id": "HBO原创巨献.tw",
@@ -6212,8 +6209,8 @@
           "status": "ok",
           "mine": 58,
           "key": "e2:1575",
-          "inter": 16,
-          "rate": 0.27586206896551724
+          "inter": 17,
+          "rate": 0.29310344827586204
         },
         {
           "id": "HBO温馨家庭.tw",
@@ -6230,26 +6227,26 @@
           "status": "ok",
           "mine": 71,
           "key": "e2:1832",
-          "inter": 12,
-          "rate": 0.16901408450704225
+          "inter": 14,
+          "rate": 0.19718309859154928
         },
         {
           "id": "爱尔达体育Ⅱ.tw",
           "name": "爱尔达体育2",
-          "status": "weak",
+          "status": "ok",
           "mine": 100,
           "key": "e2:1815",
-          "inter": 11,
-          "rate": 0.11
+          "inter": 19,
+          "rate": 0.19
         },
         {
           "id": "爱尔达体育Ⅲ.tw",
           "name": "爱尔达体育3",
-          "status": "weak",
+          "status": "ok",
           "mine": 67,
           "key": "e2:1833",
-          "inter": 6,
-          "rate": 0.08955223880597014
+          "inter": 19,
+          "rate": 0.2835820895522388
         },
         {
           "id": "爱尔达影剧.tw",
@@ -6302,8 +6299,8 @@
           "status": "ok",
           "mine": 15,
           "key": "e1:1684",
-          "inter": 7,
-          "rate": 0.4666666666666667
+          "inter": 5,
+          "rate": 0.3333333333333333
         },
         {
           "id": "广东体育.cn",
@@ -6311,8 +6308,8 @@
           "status": "ok",
           "mine": 91,
           "key": "e1:1436",
-          "inter": 40,
-          "rate": 0.43956043956043955
+          "inter": 44,
+          "rate": 0.4835164835164835
         },
         {
           "id": "GuangdongNewsChannel.cn",
@@ -6327,9 +6324,9 @@
           "id": "广东民生.cn",
           "name": "广东民生",
           "status": "ok",
-          "mine": 16,
+          "mine": 18,
           "key": "e1:1996",
-          "inter": 16,
+          "inter": 18,
           "rate": 1
         },
         {
@@ -6344,8 +6341,8 @@
           "status": "ok",
           "mine": 74,
           "key": "e2:1589",
-          "inter": 29,
-          "rate": 0.3918918918918919
+          "inter": 36,
+          "rate": 0.4864864864864865
         },
         {
           "id": "阿里郎.tw",
@@ -6353,8 +6350,8 @@
           "status": "ok",
           "mine": 44,
           "key": "e2:1562",
-          "inter": 19,
-          "rate": 0.4318181818181818
+          "inter": 17,
+          "rate": 0.38636363636363635
         },
         {
           "id": "我的欧洲电影.tw",
@@ -6362,8 +6359,8 @@
           "status": "ok",
           "mine": 94,
           "key": "e2:1829",
-          "inter": 15,
-          "rate": 0.1595744680851064
+          "inter": 25,
+          "rate": 0.26595744680851063
         },
         {
           "id": "广东珠江.cn",
@@ -6380,8 +6377,8 @@
           "status": "weak",
           "mine": 84,
           "key": "e2:1573",
-          "inter": 5,
-          "rate": 0.05952380952380952
+          "inter": 7,
+          "rate": 0.08333333333333333
         },
         {
           "id": "MacauPortuguese.hk",
@@ -6420,36 +6417,36 @@
       "stage3": 192,
       "byChannel": {
         "CCTV1.cn": {
-          "filled": 134,
+          "filled": 148,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:1(CCTV1)",
-          "inter": 32,
-          "rate": 0.2962962962962963
+          "inter": 41,
+          "rate": 0.37962962962962965
         },
         "CCTV2.cn": {
-          "filled": 181,
+          "filled": 176,
           "before": 0,
           "stage": "channel",
           "source": "e1:2(CCTV2)",
-          "inter": 32,
-          "rate": 0.4444444444444444
+          "inter": 29,
+          "rate": 0.4027777777777778
         },
         "CCTV3.cn": {
-          "filled": 80,
+          "filled": 81,
           "before": 0,
-          "stage": "channel+global",
+          "stage": "channel",
           "source": "e1:3(CCTV3)",
           "inter": 18,
           "rate": 0.29508196721311475
         },
         "CCTV4Asia.cn": {
-          "filled": 263,
+          "filled": 261,
           "before": 0,
           "stage": "channel+global",
-          "source": "e1:23(CCTV4AME)",
-          "inter": 13,
-          "rate": 0.5909090909090909
+          "source": "e1:4(CCTV4)",
+          "inter": 12,
+          "rate": 0.5454545454545454
         },
         "CCTV5.cn": {
           "filled": 49,
@@ -6460,39 +6457,39 @@
           "rate": 0.41836734693877553
         },
         "CCTV6.cn": {
-          "filled": 45,
+          "filled": 43,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:7(CCTV6)",
-          "inter": 30,
-          "rate": 0.297029702970297
+          "inter": 26,
+          "rate": 0.25742574257425743
         },
         "CCTV8.cn": {
-          "filled": 49,
+          "filled": 64,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:9(CCTV8)",
-          "inter": 38,
-          "rate": 0.1890547263681592
+          "inter": 54,
+          "rate": 0.26865671641791045
         },
         "CCTV10.cn": {
-          "filled": 190,
+          "filled": 192,
           "before": 0,
-          "stage": "channel",
+          "stage": "channel+global",
           "source": "e1:11(CCTV10)",
           "inter": 22,
           "rate": 0.6111111111111112
         },
         "CCTV11.cn": {
-          "filled": 31,
+          "filled": 39,
           "before": 0,
           "stage": "channel",
           "source": "e1:12(CCTV11)",
-          "inter": 26,
-          "rate": 0.2653061224489796
+          "inter": 33,
+          "rate": 0.336734693877551
         },
         "CCTV12.cn": {
-          "filled": 146,
+          "filled": 145,
           "before": 0,
           "stage": "channel",
           "source": "e1:13(CCTV12)",
@@ -6500,31 +6497,31 @@
           "rate": 0.5
         },
         "CCTV13.cn": {
-          "filled": 226,
+          "filled": 229,
           "before": 0,
           "stage": "channel",
           "source": "e1:14(CCTV13)",
-          "inter": 16,
-          "rate": 0.6956521739130435
+          "inter": 17,
+          "rate": 0.7391304347826086
         },
         "CCTV14.cn": {
-          "filled": 60,
+          "filled": 57,
           "before": 0,
-          "stage": "channel+global",
+          "stage": "channel",
           "source": "e1:15(CCTV14)",
           "inter": 13,
           "rate": 0.2826086956521739
         },
         "CCTV15.cn": {
-          "filled": 72,
+          "filled": 71,
           "before": 0,
           "stage": "channel",
           "source": "e1:16(CCTV15)",
-          "inter": 21,
-          "rate": 0.45652173913043476
+          "inter": 19,
+          "rate": 0.41304347826086957
         },
         "CCTV16.cn": {
-          "filled": 23,
+          "filled": 27,
           "before": 0,
           "stage": "channel",
           "source": "e1:1864(CCTV16)",
@@ -6532,31 +6529,31 @@
           "rate": 0.36752136752136755
         },
         "CCTV17.cn": {
-          "filled": 75,
+          "filled": 101,
           "before": 0,
           "stage": "channel",
           "source": "e1:17(CCTV17)",
-          "inter": 19,
-          "rate": 0.35185185185185186
+          "inter": 32,
+          "rate": 0.5925925925925926
         },
         "CCTV4Europe.cn": {
-          "filled": 201,
+          "filled": 212,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:22(CCTV4EUO)",
-          "inter": 20,
-          "rate": 0.2702702702702703
+          "inter": 28,
+          "rate": 0.3783783783783784
         },
         "CCTV4America.cn": {
-          "filled": 233,
+          "filled": 238,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:23(CCTV4AME)",
-          "inter": 23,
-          "rate": 0.34328358208955223
+          "inter": 25,
+          "rate": 0.373134328358209
         },
         "HunanTV.cn": {
-          "filled": 133,
+          "filled": 131,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:27(湖南卫视)",
@@ -6564,39 +6561,39 @@
           "rate": 0.4146341463414634
         },
         "ZhejiangSatelliteTV.cn": {
-          "filled": 172,
+          "filled": 175,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:28(浙江卫视)",
-          "inter": 20,
-          "rate": 0.3389830508474576
+          "inter": 21,
+          "rate": 0.3559322033898305
         },
         "JiangsuSatelliteTV.cn": {
-          "filled": 157,
+          "filled": 158,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:29(江苏卫视)",
-          "inter": 21,
-          "rate": 0.4666666666666667
+          "inter": 22,
+          "rate": 0.4888888888888889
         },
         "DragonTV.cn": {
-          "filled": 208,
+          "filled": 192,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:31(东方卫视)",
-          "inter": 20,
-          "rate": 0.6060606060606061
+          "inter": 17,
+          "rate": 0.5151515151515151
         },
         "BeijingSatelliteTV.cn": {
-          "filled": 154,
+          "filled": 156,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:30(北京卫视)",
-          "inter": 20,
-          "rate": 0.38461538461538464
+          "inter": 19,
+          "rate": 0.36538461538461536
         },
         "AnhuiSatelliteTV.cn": {
-          "filled": 170,
+          "filled": 163,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:32(安徽卫视)",
@@ -6604,52 +6601,52 @@
           "rate": 0.36585365853658536
         },
         "ShandongSatelliteTV.cn": {
-          "filled": 191,
+          "filled": 197,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:38(山东卫视)",
-          "inter": 19,
-          "rate": 0.4318181818181818
+          "inter": 20,
+          "rate": 0.45454545454545453
         },
         "GuangdongSatelliteTV.cn": {
-          "filled": 149,
+          "filled": 150,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:33(广东卫视)",
-          "inter": 10,
-          "rate": 0.2
+          "inter": 12,
+          "rate": 0.24
         },
         "ShenzhenSatelliteTV.cn": {
-          "filled": 121,
+          "filled": 118,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:34(深圳卫视)",
-          "inter": 14,
-          "rate": 0.27450980392156865
+          "inter": 12,
+          "rate": 0.23529411764705882
         },
         "TianjinSatelliteTV.cn": {
-          "filled": 136,
+          "filled": 130,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:39(天津卫视)",
-          "inter": 12,
-          "rate": 0.375
+          "inter": 11,
+          "rate": 0.34375
         },
         "ChongqingSatelliteTV.cn": {
-          "filled": 165,
+          "filled": 154,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:40(重庆卫视)",
-          "inter": 18,
-          "rate": 0.45
+          "inter": 15,
+          "rate": 0.375
         },
         "SichuanSatelliteTV.cn": {
-          "filled": 169,
+          "filled": 166,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:56(四川卫视)",
-          "inter": 16,
-          "rate": 0.41025641025641024
+          "inter": 14,
+          "rate": 0.358974358974359
         },
         "HubeiSatelliteTV.cn": {
           "filled": 141,
@@ -6660,7 +6657,7 @@
           "rate": 0.2127659574468085
         },
         "HenanTVSatellite.cn": {
-          "filled": 165,
+          "filled": 166,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:47(河南卫视)",
@@ -6668,31 +6665,31 @@
           "rate": 0.43902439024390244
         },
         "HebeiSatelliteTV.cn": {
-          "filled": 139,
+          "filled": 155,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:45(河北卫视)",
-          "inter": 15,
-          "rate": 0.4838709677419355
+          "inter": 16,
+          "rate": 0.5161290322580645
         },
         "ShanxiSatelliteTV.cn": {
           "filled": 159,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:54(山西卫视)",
-          "inter": 13,
-          "rate": 0.30952380952380953
+          "inter": 14,
+          "rate": 0.3333333333333333
         },
         "ShaanxiSatelliteTV.cn": {
-          "filled": 112,
+          "filled": 108,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:55(陕西卫视)",
-          "inter": 12,
-          "rate": 0.3870967741935484
+          "inter": 9,
+          "rate": 0.2903225806451613
         },
         "LiaoningSatelliteTV.cn": {
-          "filled": 198,
+          "filled": 199,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:36(辽宁卫视)",
@@ -6700,44 +6697,44 @@
           "rate": 0.5348837209302325
         },
         "JilinSatelliteTV.cn": {
-          "filled": 197,
+          "filled": 196,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:51(吉林卫视)",
-          "inter": 15,
-          "rate": 0.46875
+          "inter": 14,
+          "rate": 0.4375
         },
         "HeilongjiangSatelliteTV.cn": {
-          "filled": 145,
+          "filled": 152,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:46(黑龙江卫视)",
-          "inter": 20,
-          "rate": 0.4878048780487805
+          "inter": 23,
+          "rate": 0.5609756097560976
         },
         "JiangxiSatelliteTV.cn": {
-          "filled": 86,
+          "filled": 87,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:50(江西卫视)",
-          "inter": 19,
-          "rate": 0.4418604651162791
+          "inter": 20,
+          "rate": 0.46511627906976744
         },
         "FujianSatelliteTV.cn": {
-          "filled": 150,
+          "filled": 160,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:41(东南卫视)",
-          "inter": 21,
-          "rate": 0.42857142857142855
+          "inter": 24,
+          "rate": 0.4897959183673469
         },
         "GuangxiSatelliteTV.cn": {
-          "filled": 170,
+          "filled": 179,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:43(广西卫视)",
-          "inter": 20,
-          "rate": 0.4
+          "inter": 24,
+          "rate": 0.48
         },
         "YunnanSatelliteTV.cn": {
           "filled": 135,
@@ -6748,15 +6745,15 @@
           "rate": 0.40625
         },
         "GuizhouSatelliteTV.cn": {
-          "filled": 102,
+          "filled": 94,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:44(贵州卫视)",
-          "inter": 14,
-          "rate": 0.2641509433962264
+          "inter": 13,
+          "rate": 0.24528301886792453
         },
         "GansuSatelliteTV.cn": {
-          "filled": 184,
+          "filled": 180,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:42(甘肃卫视)",
@@ -6764,7 +6761,7 @@
           "rate": 0.2894736842105263
         },
         "QinghaiSatelliteTV.cn": {
-          "filled": 168,
+          "filled": 151,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:59(青海卫视)",
@@ -6772,20 +6769,20 @@
           "rate": 0.4473684210526316
         },
         "NingxiaSatelliteChannel.cn": {
-          "filled": 210,
+          "filled": 189,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:53(宁夏卫视)",
-          "inter": 18,
-          "rate": 0.4
+          "inter": 16,
+          "rate": 0.35555555555555557
         },
         "XinjiangSatelliteTV.cn": {
-          "filled": 143,
+          "filled": 140,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:57(新疆卫视)",
-          "inter": 13,
-          "rate": 0.40625
+          "inter": 12,
+          "rate": 0.375
         },
         "TibetSatelliteTV.cn": {
           "filled": 184,
@@ -6795,8 +6792,16 @@
           "inter": 17,
           "rate": 0.34
         },
+        "NeiMongolSatelliteTV.cn": {
+          "filled": 117,
+          "before": 0,
+          "stage": "channel+global",
+          "source": "e1:52(内蒙古卫视)",
+          "inter": 5,
+          "rate": 0.4166666666666667
+        },
         "HainanSatelliteTV.cn": {
-          "filled": 210,
+          "filled": 214,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:37(旅游卫视)",
@@ -6804,12 +6809,12 @@
           "rate": 0.5
         },
         "XiamenSatelliteTV.cn": {
-          "filled": 106,
+          "filled": 113,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:68(厦门卫视)",
-          "inter": 18,
-          "rate": 0.32142857142857145
+          "inter": 24,
+          "rate": 0.42857142857142855
         },
         "YanbianSatelliteTV.cn": {
           "filled": 36,
@@ -6824,11 +6829,11 @@
           "before": 0,
           "stage": "channel+global",
           "source": "e1:61(兵团卫视)",
-          "inter": 13,
-          "rate": 0.41935483870967744
+          "inter": 14,
+          "rate": 0.45161290322580644
         },
         "KangbaSatelliteTV.cn": {
-          "filled": 214,
+          "filled": 209,
           "before": 0,
           "stage": "channel",
           "source": "e1:70(康巴卫视)",
@@ -6843,6 +6848,22 @@
           "inter": 12,
           "rate": 1
         },
+        "HaixiaSatelliteTV.cn": {
+          "filled": 148,
+          "before": 0,
+          "stage": "channel+global",
+          "source": "e1:21(海峡卫视)",
+          "inter": 22,
+          "rate": 0.25
+        },
+        "GBASatelliteTV.cn": {
+          "filled": 48,
+          "before": 0,
+          "stage": "channel",
+          "source": "e1:1995(大湾区卫视)",
+          "inter": 21,
+          "rate": 0.875
+        },
         "SanshaSatelliteTV.cn": {
           "filled": 162,
           "before": 0,
@@ -6852,20 +6873,12 @@
           "rate": 0.9090909090909091
         },
         "Pearl.hk": {
-          "filled": 24,
+          "filled": 21,
           "before": 49,
           "stage": "channel",
           "source": "e2:121(明珠台)",
-          "inter": 19,
-          "rate": 0.3220338983050847
-        },
-        "RTHKTV33.hk": {
-          "filled": 126,
-          "before": 0,
-          "stage": "channel+global",
-          "source": "e1:1(CCTV1)",
-          "inter": 9,
-          "rate": 0.15517241379310345
+          "inter": 20,
+          "rate": 0.3389830508474576
         },
         "PhoenixHongKongChannel.hk": {
           "filled": 43,
@@ -6908,15 +6921,15 @@
           "rate": 0.59375
         },
         "CCTVWeaponTechnology.cn": {
-          "filled": 188,
+          "filled": 196,
           "before": 0,
           "stage": "channel",
           "source": "e1:1652(兵器科技)",
-          "inter": 8,
-          "rate": 0.5714285714285714
+          "inter": 9,
+          "rate": 0.6428571428571429
         },
         "CCTVTheFirstTheater.cn": {
-          "filled": 146,
+          "filled": 130,
           "before": 0,
           "stage": "channel",
           "source": "e1:1647(第一剧场)",
@@ -6924,20 +6937,28 @@
           "rate": 0.75
         },
         "CNDFilmDiscoveryChannel.cn": {
-          "filled": 280,
+          "filled": 274,
           "before": 0,
           "stage": "channel",
           "source": "e1:1677(发现之旅)",
-          "inter": 23,
-          "rate": 0.8518518518518519
+          "inter": 22,
+          "rate": 0.8148148148148148
+        },
+        "CCTVStormTheater.cn": {
+          "filled": 102,
+          "before": 0,
+          "stage": "channel",
+          "source": "e1:1648(风云剧场)",
+          "inter": 5,
+          "rate": 0.7142857142857143
         },
         "CCTVStormMusic.cn": {
-          "filled": 96,
+          "filled": 90,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:1646(风云音乐)",
-          "inter": 22,
-          "rate": 0.4583333333333333
+          "inter": 24,
+          "rate": 0.5
         },
         "CCTVNostalgiaTheater.cn": {
           "filled": 88,
@@ -6948,12 +6969,12 @@
           "rate": 0.38461538461538464
         },
         "CNDFilmOldStoryChannel.cn": {
-          "filled": 165,
+          "filled": 154,
           "before": 0,
           "stage": "channel",
           "source": "e1:1683(老故事)",
-          "inter": 30,
-          "rate": 0.45454545454545453
+          "inter": 31,
+          "rate": 0.4696969696969697
         },
         "CCTVWomensFashion.cn": {
           "filled": 153,
@@ -6968,16 +6989,16 @@
           "before": 0,
           "stage": "channel+global",
           "source": "e1:1649(世界地理)",
-          "inter": 17,
-          "rate": 0.8947368421052632
+          "inter": 15,
+          "rate": 0.7894736842105263
         },
         "CGTN.cn": {
-          "filled": 214,
+          "filled": 217,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:20(CGTN)",
-          "inter": 14,
-          "rate": 0.4117647058823529
+          "inter": 15,
+          "rate": 0.4411764705882353
         },
         "CGTNDocumentary.cn": {
           "filled": 42,
@@ -7004,7 +7025,7 @@
           "rate": 0.75
         },
         "CETV4.cn": {
-          "filled": 60,
+          "filled": 58,
           "before": 0,
           "stage": "channel",
           "source": "e1:1860(中国教育4台)",
@@ -7012,12 +7033,12 @@
           "rate": 0.5652173913043478
         },
         "BRTVKakuChildrensChannel.cn": {
-          "filled": 339,
+          "filled": 348,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:67(卡酷动画)",
-          "inter": 16,
-          "rate": 0.5
+          "inter": 20,
+          "rate": 0.625
         },
         "哈哈炫动.cn": {
           "filled": 133,
@@ -7028,36 +7049,36 @@
           "rate": 1
         },
         "LiyuanTV.cn": {
-          "filled": 35,
+          "filled": 38,
           "before": 0,
           "stage": "channel",
           "source": "e1:1645(梨园)",
-          "inter": 11,
-          "rate": 0.39285714285714285
+          "inter": 12,
+          "rate": 0.42857142857142855
         },
         "魅力足球.cn": {
-          "filled": 15,
+          "filled": 12,
           "before": 0,
           "stage": "channel",
           "source": "e1:1857(魅力足球)",
-          "inter": 22,
-          "rate": 0.4583333333333333
+          "inter": 24,
+          "rate": 0.5
         },
         "GameChannel.cn": {
-          "filled": 240,
+          "filled": 244,
           "before": 0,
           "stage": "channel",
           "source": "e1:1283(游戏风云)",
-          "inter": 23,
-          "rate": 0.6571428571428571
+          "inter": 22,
+          "rate": 0.6285714285714286
         },
         "乐游.cn": {
-          "filled": 274,
+          "filled": 276,
           "before": 0,
           "stage": "channel",
           "source": "e1:1276(全纪实)",
-          "inter": 80,
-          "rate": 0.583941605839416
+          "inter": 82,
+          "rate": 0.5985401459854015
         },
         "AnimationShowChannel.cn": {
           "filled": 679,
@@ -7068,7 +7089,7 @@
           "rate": 0.8181818181818182
         },
         "CityTheaterChannel.cn": {
-          "filled": 252,
+          "filled": 246,
           "before": 0,
           "stage": "channel",
           "source": "e1:1282(都市剧场)",
@@ -7076,7 +7097,7 @@
           "rate": 0.7692307692307693
         },
         "ChannelLaw.cn": {
-          "filled": 226,
+          "filled": 219,
           "before": 0,
           "stage": "channel",
           "source": "e1:1273(法治天地)",
@@ -7084,31 +7105,31 @@
           "rate": 0.4482758620689655
         },
         "金色学堂.cn": {
-          "filled": 194,
+          "filled": 199,
           "before": 0,
           "stage": "channel",
           "source": "e1:1274(金色)",
-          "inter": 59,
-          "rate": 0.42142857142857143
+          "inter": 61,
+          "rate": 0.4357142857142857
         },
         "LifestyleChannel.cn": {
-          "filled": 201,
+          "filled": 189,
           "before": 0,
           "stage": "channel",
           "source": "e1:1281(生活时尚)",
-          "inter": 22,
-          "rate": 0.28205128205128205
+          "inter": 20,
+          "rate": 0.2564102564102564
         },
         "CHCAction.cn": {
-          "filled": 115,
+          "filled": 120,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:1643(CHC动作电影)",
-          "inter": 30,
-          "rate": 0.3225806451612903
+          "inter": 31,
+          "rate": 0.3333333333333333
         },
         "CHCHomeTheater.cn": {
-          "filled": 112,
+          "filled": 110,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:1644(CHC家庭电影)",
@@ -7136,8 +7157,8 @@
           "before": 0,
           "stage": "channel",
           "source": "e2:1827(寰宇财经)",
-          "inter": 12,
-          "rate": 0.5
+          "inter": 13,
+          "rate": 0.5416666666666666
         },
         "GlobalNews.tw": {
           "filled": 161,
@@ -7155,24 +7176,38 @@
           "inter": 7,
           "rate": 0.2692307692307692
         },
+        "纬来综合.tw": {
+          "filled": 3,
+          "before": 141,
+          "stage": "channel",
+          "source": "e2:1466(纬来综合台)",
+          "inter": 9,
+          "rate": 0.34615384615384615
+        },
         "AMC.tw": {
           "filled": 1,
           "before": 97,
           "stage": "channel",
           "source": "e2:1792(AMC)",
-          "inter": 21,
-          "rate": 0.22105263157894736
+          "inter": 29,
+          "rate": 0.30526315789473685
         },
         "广东体育.cn": {
-          "filled": 17,
+          "filled": 18,
           "before": 0,
           "stage": "channel",
           "source": "e1:1436(广东体育)",
-          "inter": 40,
-          "rate": 0.43956043956043955
+          "inter": 44,
+          "rate": 0.4835164835164835
+        },
+        "CCTV5Plus.cn": {
+          "filled": 1,
+          "before": 0,
+          "stage": "global",
+          "source": "全局索引"
         },
         "CCTV7.cn": {
-          "filled": 34,
+          "filled": 39,
           "before": 0,
           "stage": "global",
           "source": "全局索引"
@@ -7184,25 +7219,13 @@
           "source": "全局索引"
         },
         "CCTV4K.cn": {
-          "filled": 65,
+          "filled": 68,
           "before": 0,
           "stage": "global",
           "source": "全局索引"
         },
         "CCTV8K.cn": {
-          "filled": 3,
-          "before": 0,
-          "stage": "global",
-          "source": "全局索引"
-        },
-        "NeiMongolSatelliteTV.cn": {
-          "filled": 116,
-          "before": 0,
-          "stage": "global",
-          "source": "全局索引"
-        },
-        "HaixiaSatelliteTV.cn": {
-          "filled": 80,
+          "filled": 4,
           "before": 0,
           "stage": "global",
           "source": "全局索引"
@@ -7214,7 +7237,25 @@
           "source": "全局索引"
         },
         "HunanEconomyChannel.cn": {
-          "filled": 10,
+          "filled": 18,
+          "before": 0,
+          "stage": "global",
+          "source": "全局索引"
+        },
+        "JiangsuCityChannel.cn": {
+          "filled": 3,
+          "before": 0,
+          "stage": "global",
+          "source": "全局索引"
+        },
+        "TVBNewsChannel.hk": {
+          "filled": 11,
+          "before": 0,
+          "stage": "global",
+          "source": "全局索引"
+        },
+        "RTHKTV33.hk": {
+          "filled": 114,
           "before": 0,
           "stage": "global",
           "source": "全局索引"
@@ -7226,7 +7267,7 @@
           "source": "全局索引"
         },
         "MacauTV.hk": {
-          "filled": 6,
+          "filled": 18,
           "before": 0,
           "stage": "global",
           "source": "全局索引"
@@ -7239,12 +7280,6 @@
         },
         "SETTaiwan.tw": {
           "filled": 13,
-          "before": 0,
-          "stage": "global",
-          "source": "全局索引"
-        },
-        "CCTVStormTheater.cn": {
-          "filled": 102,
           "before": 0,
           "stage": "global",
           "source": "全局索引"
@@ -7268,7 +7303,7 @@
           "source": "全局索引"
         },
         "JiaJiaCartoon.cn": {
-          "filled": 208,
+          "filled": 191,
           "before": 0,
           "stage": "global",
           "source": "全局索引"
@@ -7286,7 +7321,7 @@
           "source": "全局索引"
         },
         "CHCFansMovieChannel.cn": {
-          "filled": 48,
+          "filled": 47,
           "before": 0,
           "stage": "global",
           "source": "全局索引"
@@ -7339,12 +7374,6 @@
           "stage": "global",
           "source": "全局索引"
         },
-        "FTVTravel.tw": {
-          "filled": 24,
-          "before": 0,
-          "stage": "global",
-          "source": "全局索引"
-        },
         "纬来育乐.tw": {
           "filled": 2,
           "before": 0,
@@ -7358,13 +7387,7 @@
           "source": "全局索引"
         },
         "龙华经典.tw": {
-          "filled": 5,
-          "before": 0,
-          "stage": "global",
-          "source": "全局索引"
-        },
-        "龙华戏剧.tw": {
-          "filled": 5,
+          "filled": 4,
           "before": 0,
           "stage": "global",
           "source": "全局索引"
@@ -7388,19 +7411,19 @@
           "source": "全局索引"
         },
         "采昌影剧.tw": {
-          "filled": 2,
+          "filled": 3,
           "before": 0,
           "stage": "global",
           "source": "全局索引"
         },
         "靖天映画.tw": {
-          "filled": 2,
+          "filled": 1,
           "before": 0,
           "stage": "global",
           "source": "全局索引"
         },
         "影迷数位电影.tw": {
-          "filled": 3,
+          "filled": 5,
           "before": 0,
           "stage": "global",
           "source": "全局索引"
@@ -7412,7 +7435,7 @@
           "source": "全局索引"
         },
         "DW德国之声.tw": {
-          "filled": 21,
+          "filled": 32,
           "before": 0,
           "stage": "global",
           "source": "全局索引"
@@ -7423,44 +7446,32 @@
           "stage": "global",
           "source": "全局索引"
         },
-        "博斯网球.tw": {
-          "filled": 5,
-          "before": 0,
-          "stage": "global",
-          "source": "全局索引"
-        },
         "博斯无限Ⅰ.tw": {
-          "filled": 7,
-          "before": 0,
-          "stage": "global",
-          "source": "全局索引"
-        },
-        "博斯无限Ⅱ.tw": {
-          "filled": 4,
+          "filled": 1,
           "before": 0,
           "stage": "global",
           "source": "全局索引"
         },
         "博斯运动Ⅰ.tw": {
-          "filled": 6,
+          "filled": 2,
           "before": 0,
           "stage": "global",
           "source": "全局索引"
         },
         "博斯运动Ⅱ.tw": {
-          "filled": 12,
+          "filled": 8,
           "before": 0,
           "stage": "global",
           "source": "全局索引"
         },
         "博斯高球Ⅰ.tw": {
-          "filled": 5,
+          "filled": 3,
           "before": 0,
           "stage": "global",
           "source": "全局索引"
         },
         "博斯高球Ⅱ.tw": {
-          "filled": 4,
+          "filled": 2,
           "before": 0,
           "stage": "global",
           "source": "全局索引"
@@ -7472,19 +7483,13 @@
           "source": "全局索引"
         },
         "GuangdongNewsChannel.cn": {
-          "filled": 2,
+          "filled": 4,
           "before": 0,
           "stage": "global",
           "source": "全局索引"
         },
         "农林卫视.cn": {
           "filled": 37,
-          "before": 0,
-          "stage": "global",
-          "source": "全局索引"
-        },
-        "HBO电影.tw": {
-          "filled": 1,
           "before": 0,
           "stage": "global",
           "source": "全局索引"
@@ -7496,7 +7501,7 @@
           "source": "全局索引"
         },
         "MacauInfo.hk": {
-          "filled": 4,
+          "filled": 75,
           "before": 0,
           "stage": "global",
           "source": "全局索引"
@@ -7520,21 +7525,21 @@
           "source": "e1:20"
         }
       },
-      "coverageBefore": 27.6,
-      "coverageAfter": 54.6
+      "coverageBefore": 28,
+      "coverageAfter": 55
     },
     "tvmao": {
-      "titles": 1047,
-      "filled": 1815
+      "titles": 946,
+      "filled": 1646
     },
     "kbro": {
       "channels": 251,
       "aligned": 77,
       "globalTitles": 3715,
-      "filled": 1516,
-      "filledByChannel": 1287,
-      "filledByGlobal": 229,
-      "skippedCrossRegion": 40,
+      "filled": 1497,
+      "filledByChannel": 1272,
+      "filledByGlobal": 225,
+      "skippedCrossRegion": 48,
       "promoRemoved": 695,
       "dates": [
         {
@@ -7970,19 +7975,19 @@
           "id": "JiangsuCityChannel.cn",
           "name": "江苏城市",
           "status": "none",
-          "mine": 1
+          "mine": 14
         },
         {
           "id": "JiangsuVarietyChannel.cn",
           "name": "江苏综艺",
           "status": "none",
-          "mine": 1
+          "mine": 7
         },
         {
           "id": "JiangsuPublicNewsChannel.cn",
           "name": "江苏公共新闻",
           "status": "none",
-          "mine": 1
+          "mine": 16
         },
         {
           "id": "Jade.hk",
@@ -8026,7 +8031,7 @@
           "id": "ViuTV.hk",
           "name": "ViuTV",
           "status": "none",
-          "mine": 167
+          "mine": 161
         },
         {
           "id": "ViuTVsix.hk",
@@ -8068,7 +8073,7 @@
           "id": "HOYTV.hk",
           "name": "HOY TV",
           "status": "none",
-          "mine": 63
+          "mine": 64
         },
         {
           "id": "PhoenixChineseChannel.hk",
@@ -8404,7 +8409,7 @@
           "id": "GoldenEagleCartoon.cn",
           "name": "金鹰卡通",
           "status": "none",
-          "mine": 11
+          "mine": 15
         },
         {
           "id": "哈哈炫动.cn",
@@ -8440,7 +8445,7 @@
           "id": "GreatSportsChannel.cn",
           "name": "五星体育",
           "status": "none",
-          "mine": 28
+          "mine": 46
         },
         {
           "id": "魅力足球.cn",
@@ -8488,7 +8493,7 @@
           "id": "LaughterTheater.cn",
           "name": "欢笑剧场",
           "status": "none",
-          "mine": 17
+          "mine": 20
         },
         {
           "id": "金色学堂.cn",
@@ -8536,7 +8541,7 @@
           "id": "nowNews.hk",
           "name": "NOW新闻",
           "status": "none",
-          "mine": 42
+          "mine": 41
         },
         {
           "id": "nowBusinessNewsChannel.hk",
@@ -9164,11 +9169,11 @@
           "id": "Cinemax.tw",
           "name": "CINEMAX HD",
           "status": "ok",
-          "mine": 58,
+          "mine": 57,
           "nameEq": true,
           "channelId": "70",
           "inter": 2,
-          "rate": 0.034482758620689655
+          "rate": 0.03508771929824561
         },
         {
           "id": "DAZN1.uk",
@@ -9300,11 +9305,11 @@
           "id": "DaAi1.tw",
           "name": "大愛2台HD",
           "status": "weak",
-          "mine": 49,
+          "mine": 76,
           "nameEq": false,
           "channelId": "111",
           "inter": 4,
-          "rate": 0.08163265306122448
+          "rate": 0.05263157894736842
         },
         {
           "id": "DaAi2.tw",
@@ -9478,7 +9483,7 @@
           "id": "广东民生.cn",
           "name": "广东民生",
           "status": "none",
-          "mine": 16
+          "mine": 18
         },
         {
           "id": "农林卫视.cn",
@@ -9726,7 +9731,7 @@
           "id": "纬来综合.tw",
           "name": "纬来综合",
           "channelId": "26",
-          "filled": 6
+          "filled": 3
         },
         {
           "id": "VideolandJapan.tw",
@@ -9762,7 +9767,7 @@
           "id": "龙华电影.tw",
           "name": "龙华电影",
           "channelId": "",
-          "filled": 4
+          "filled": 3
         },
         {
           "id": "龙华洋片.tw",
@@ -9774,13 +9779,13 @@
           "id": "采昌影剧.tw",
           "name": "采昌影剧",
           "channelId": "",
-          "filled": 6
+          "filled": 3
         },
         {
           "id": "靖天映画.tw",
           "name": "靖天映画",
           "channelId": "1233",
-          "filled": 4
+          "filled": 3
         },
         {
           "id": "DreamWorks梦工厂动画.tw",
@@ -9805,12 +9810,6 @@
           "name": "DAZN2",
           "channelId": "210",
           "filled": 32
-        },
-        {
-          "id": "DW德国之声.tw",
-          "name": "DW德国之声",
-          "channelId": "255",
-          "filled": 11
         },
         {
           "id": "EYETVTravel.tw",
@@ -9846,7 +9845,7 @@
     },
     "litv": {
       "channels": 14,
-      "filled": 364,
+      "filled": 370,
       "detail": [
         {
           "id": "CCTV1.cn",
@@ -10266,19 +10265,19 @@
           "id": "JiangsuCityChannel.cn",
           "name": "江苏城市",
           "status": "none",
-          "mine": 1
+          "mine": 14
         },
         {
           "id": "JiangsuVarietyChannel.cn",
           "name": "江苏综艺",
           "status": "none",
-          "mine": 1
+          "mine": 7
         },
         {
           "id": "JiangsuPublicNewsChannel.cn",
           "name": "江苏公共新闻",
           "status": "none",
-          "mine": 1
+          "mine": 16
         },
         {
           "id": "Jade.hk",
@@ -10314,7 +10313,7 @@
           "id": "ViuTV.hk",
           "name": "ViuTV",
           "status": "none",
-          "mine": 167
+          "mine": 161
         },
         {
           "id": "ViuTVsix.hk",
@@ -10356,7 +10355,7 @@
           "id": "HOYTV.hk",
           "name": "HOY TV",
           "status": "none",
-          "mine": 63
+          "mine": 64
         },
         {
           "id": "PhoenixChineseChannel.hk",
@@ -10685,7 +10684,7 @@
           "id": "GoldenEagleCartoon.cn",
           "name": "金鹰卡通",
           "status": "none",
-          "mine": 11
+          "mine": 15
         },
         {
           "id": "哈哈炫动.cn",
@@ -10721,7 +10720,7 @@
           "id": "GreatSportsChannel.cn",
           "name": "五星体育",
           "status": "none",
-          "mine": 28
+          "mine": 46
         },
         {
           "id": "魅力足球.cn",
@@ -10769,7 +10768,7 @@
           "id": "LaughterTheater.cn",
           "name": "欢笑剧场",
           "status": "none",
-          "mine": 17
+          "mine": 20
         },
         {
           "id": "金色学堂.cn",
@@ -10817,7 +10816,7 @@
           "id": "nowNews.hk",
           "name": "NOW新闻",
           "status": "none",
-          "mine": 42
+          "mine": 41
         },
         {
           "id": "nowBusinessNewsChannel.hk",
@@ -11456,7 +11455,7 @@
           "id": "Cinemax.tw",
           "name": "Cinemax",
           "status": "none",
-          "mine": 58
+          "mine": 57
         },
         {
           "id": "DAZN1.uk",
@@ -11557,7 +11556,7 @@
           "id": "DaAi1.tw",
           "name": "大爱Ⅰ",
           "status": "none",
-          "mine": 49
+          "mine": 76
         },
         {
           "id": "DaAi2.tw",
@@ -11730,7 +11729,7 @@
           "id": "广东民生.cn",
           "name": "广东民生",
           "status": "none",
-          "mine": 16
+          "mine": 18
         },
         {
           "id": "农林卫视.cn",
@@ -11860,14 +11859,14 @@
           "rate": 0.6666666666666666
         },
         "龙华戏剧.tw": {
-          "filled": 5,
+          "filled": 10,
           "litvChannel": "litv-xinchuang18",
           "litvName": "龍華戲劇台",
           "inter": 4,
           "rate": 0.08888888888888889
         },
         "龙华电影.tw": {
-          "filled": 37,
+          "filled": 38,
           "litvChannel": "litv-xinchuang03",
           "litvName": "龍華電影台",
           "inter": 40,
@@ -11881,7 +11880,7 @@
           "rate": 0.6170212765957447
         },
         "采昌影剧.tw": {
-          "filled": 42,
+          "filled": 44,
           "litvChannel": "4gtv-4gtv049",
           "litvName": "采昌影劇台",
           "inter": 24,
@@ -11895,7 +11894,7 @@
           "rate": 1
         },
         "影迷数位电影.tw": {
-          "filled": 43,
+          "filled": 41,
           "litvChannel": "4gtv-4gtv011",
           "litvName": "影迷數位電影台",
           "inter": 25,
@@ -11936,8 +11935,8 @@
         "20261222": 37,
         "20261223": 38
       },
-      "withDesc": 134,
-      "descRate": 58,
+      "withDesc": 148,
+      "descRate": 64,
       "withCategory": 0,
       "uniqTitles": 136,
       "first": "20261216230700 +0800",
@@ -11980,8 +11979,8 @@
         "20261222": 38,
         "20261223": 39
       },
-      "withDesc": 181,
-      "descRate": 77,
+      "withDesc": 176,
+      "descRate": 75,
       "withCategory": 0,
       "uniqTitles": 101,
       "first": "20261216233320 +0800",
@@ -12066,7 +12065,7 @@
         "20261222": 40,
         "20261223": 41
       },
-      "withDesc": 263,
+      "withDesc": 261,
       "descRate": 94,
       "withCategory": 0,
       "uniqTitles": 22,
@@ -12196,8 +12195,8 @@
         "20261222": 17,
         "20261223": 30
       },
-      "withDesc": 92,
-      "descRate": 63,
+      "withDesc": 94,
+      "descRate": 64,
       "withCategory": 0,
       "uniqTitles": 119,
       "first": "20261216230130 +0800",
@@ -12358,8 +12357,8 @@
         "20261222": 38,
         "20261223": 37
       },
-      "withDesc": 190,
-      "descRate": 86,
+      "withDesc": 192,
+      "descRate": 87,
       "withCategory": 0,
       "uniqTitles": 106,
       "first": "20261216234530 +0800",
@@ -12439,7 +12438,7 @@
         "20261222": 32,
         "20261223": 32
       },
-      "withDesc": 146,
+      "withDesc": 145,
       "descRate": 77,
       "withCategory": 0,
       "uniqTitles": 100,
@@ -12478,8 +12477,8 @@
         "20261222": 33,
         "20261223": 41
       },
-      "withDesc": 226,
-      "descRate": 90,
+      "withDesc": 229,
+      "descRate": 91,
       "withCategory": 0,
       "uniqTitles": 23,
       "first": "20261217000000 +0800",
@@ -12518,8 +12517,8 @@
         "20261222": 22,
         "20261223": 21
       },
-      "withDesc": 60,
-      "descRate": 58,
+      "withDesc": 57,
+      "descRate": 55,
       "withCategory": 0,
       "uniqTitles": 77,
       "first": "20261216234200 +0800",
@@ -12558,8 +12557,8 @@
         "20261222": 18,
         "20261223": 16
       },
-      "withDesc": 72,
-      "descRate": 71,
+      "withDesc": 71,
+      "descRate": 70,
       "withCategory": 0,
       "uniqTitles": 81,
       "first": "20261216230000 +0800",
@@ -12637,8 +12636,8 @@
         "20261222": 0,
         "20261223": 0
       },
-      "withDesc": 75,
-      "descRate": 58,
+      "withDesc": 101,
+      "descRate": 78,
       "withCategory": 0,
       "uniqTitles": 83,
       "first": "20261216233600 +0800",
@@ -12674,8 +12673,8 @@
         "20261222": 0,
         "20261223": 0
       },
-      "withDesc": 125,
-      "descRate": 52,
+      "withDesc": 128,
+      "descRate": 53,
       "withCategory": 0,
       "uniqTitles": 106,
       "first": "20261216235925 +0800",
@@ -12709,7 +12708,7 @@
         "20261222": 0,
         "20261223": 0
       },
-      "withDesc": 3,
+      "withDesc": 4,
       "descRate": 0,
       "withCategory": 0,
       "uniqTitles": 194,
@@ -12744,8 +12743,8 @@
         "20261222": 41,
         "20261223": 42
       },
-      "withDesc": 205,
-      "descRate": 72,
+      "withDesc": 214,
+      "descRate": 75,
       "withCategory": 0,
       "uniqTitles": 138,
       "first": "20261217000000 +0800",
@@ -12793,8 +12792,8 @@
         "20261222": 43,
         "20261223": 40
       },
-      "withDesc": 233,
-      "descRate": 79,
+      "withDesc": 238,
+      "descRate": 81,
       "withCategory": 0,
       "uniqTitles": 117,
       "first": "20261217000000 +0800",
@@ -12839,8 +12838,8 @@
         "20261222": 36,
         "20261223": 34
       },
-      "withDesc": 133,
-      "descRate": 56,
+      "withDesc": 131,
+      "descRate": 55,
       "withCategory": 0,
       "uniqTitles": 69,
       "first": "20261216230000 +0800",
@@ -12878,8 +12877,8 @@
         "20261222": 46,
         "20261223": 47
       },
-      "withDesc": 179,
-      "descRate": 69,
+      "withDesc": 182,
+      "descRate": 70,
       "withCategory": 0,
       "uniqTitles": 133,
       "first": "20261216235300 +0800",
@@ -12918,8 +12917,8 @@
         "20261222": 32,
         "20261223": 30
       },
-      "withDesc": 157,
-      "descRate": 79,
+      "withDesc": 158,
+      "descRate": 80,
       "withCategory": 0,
       "uniqTitles": 52,
       "first": "20261216230000 +0800",
@@ -12958,8 +12957,8 @@
         "20261222": 34,
         "20261223": 8
       },
-      "withDesc": 208,
-      "descRate": 81,
+      "withDesc": 192,
+      "descRate": 75,
       "withCategory": 0,
       "uniqTitles": 75,
       "first": "20261216233500 +0800",
@@ -12998,8 +12997,8 @@
         "20261222": 36,
         "20261223": 30
       },
-      "withDesc": 154,
-      "descRate": 78,
+      "withDesc": 156,
+      "descRate": 79,
       "withCategory": 0,
       "uniqTitles": 91,
       "first": "20261216225900 +0800",
@@ -13037,8 +13036,8 @@
         "20261222": 34,
         "20261223": 28
       },
-      "withDesc": 170,
-      "descRate": 74,
+      "withDesc": 163,
+      "descRate": 71,
       "withCategory": 0,
       "uniqTitles": 83,
       "first": "20261216233800 +0800",
@@ -13076,8 +13075,8 @@
         "20261222": 35,
         "20261223": 34
       },
-      "withDesc": 191,
-      "descRate": 80,
+      "withDesc": 197,
+      "descRate": 82,
       "withCategory": 0,
       "uniqTitles": 58,
       "first": "20261216235900 +0800",
@@ -13115,7 +13114,7 @@
         "20261222": 35,
         "20261223": 40
       },
-      "withDesc": 153,
+      "withDesc": 154,
       "descRate": 69,
       "withCategory": 0,
       "uniqTitles": 109,
@@ -13154,8 +13153,8 @@
         "20261222": 21,
         "20261223": 25
       },
-      "withDesc": 121,
-      "descRate": 61,
+      "withDesc": 118,
+      "descRate": 60,
       "withCategory": 0,
       "uniqTitles": 62,
       "first": "20261216233200 +0800",
@@ -13192,8 +13191,8 @@
         "20261222": 31,
         "20261223": 34
       },
-      "withDesc": 136,
-      "descRate": 62,
+      "withDesc": 130,
+      "descRate": 59,
       "withCategory": 0,
       "uniqTitles": 84,
       "first": "20261217000000 +0800",
@@ -13231,8 +13230,8 @@
         "20261222": 38,
         "20261223": 40
       },
-      "withDesc": 165,
-      "descRate": 68,
+      "withDesc": 154,
+      "descRate": 63,
       "withCategory": 0,
       "uniqTitles": 84,
       "first": "20261216233200 +0800",
@@ -13270,8 +13269,8 @@
         "20261222": 37,
         "20261223": 36
       },
-      "withDesc": 169,
-      "descRate": 71,
+      "withDesc": 166,
+      "descRate": 69,
       "withCategory": 0,
       "uniqTitles": 97,
       "first": "20261216234400 +0800",
@@ -13347,7 +13346,7 @@
         "20261222": 35,
         "20261223": 37
       },
-      "withDesc": 165,
+      "withDesc": 166,
       "descRate": 73,
       "withCategory": 0,
       "uniqTitles": 61,
@@ -13385,8 +13384,8 @@
         "20261222": 31,
         "20261223": 28
       },
-      "withDesc": 139,
-      "descRate": 75,
+      "withDesc": 155,
+      "descRate": 84,
       "withCategory": 0,
       "uniqTitles": 91,
       "first": "20261216230000 +0800",
@@ -13463,8 +13462,8 @@
         "20261222": 31,
         "20261223": 29
       },
-      "withDesc": 112,
-      "descRate": 62,
+      "withDesc": 108,
+      "descRate": 59,
       "withCategory": 0,
       "uniqTitles": 45,
       "first": "20261216235100 +0800",
@@ -13501,8 +13500,8 @@
         "20261222": 44,
         "20261223": 47
       },
-      "withDesc": 198,
-      "descRate": 74,
+      "withDesc": 199,
+      "descRate": 75,
       "withCategory": 0,
       "uniqTitles": 93,
       "first": "20261216235200 +0800",
@@ -13540,7 +13539,7 @@
         "20261222": 36,
         "20261223": 39
       },
-      "withDesc": 197,
+      "withDesc": 196,
       "descRate": 82,
       "withCategory": 0,
       "uniqTitles": 86,
@@ -13578,8 +13577,8 @@
         "20261222": 31,
         "20261223": 31
       },
-      "withDesc": 145,
-      "descRate": 71,
+      "withDesc": 152,
+      "descRate": 74,
       "withCategory": 0,
       "uniqTitles": 48,
       "first": "20261216233600 +0800",
@@ -13656,8 +13655,8 @@
         "20261222": 36,
         "20261223": 35
       },
-      "withDesc": 152,
-      "descRate": 66,
+      "withDesc": 160,
+      "descRate": 69,
       "withCategory": 0,
       "uniqTitles": 74,
       "first": "20261216231800 +0800",
@@ -13695,8 +13694,8 @@
         "20261222": 34,
         "20261223": 28
       },
-      "withDesc": 170,
-      "descRate": 75,
+      "withDesc": 179,
+      "descRate": 79,
       "withCategory": 0,
       "uniqTitles": 85,
       "first": "20261216234000 +0800",
@@ -13768,8 +13767,8 @@
         "20261222": 38,
         "20261223": 39
       },
-      "withDesc": 187,
-      "descRate": 81,
+      "withDesc": 188,
+      "descRate": 82,
       "withCategory": 0,
       "uniqTitles": 108,
       "first": "20261217000000 +0800",
@@ -13806,8 +13805,8 @@
         "20261222": 54,
         "20261223": 58
       },
-      "withDesc": 184,
-      "descRate": 60,
+      "withDesc": 180,
+      "descRate": 59,
       "withCategory": 0,
       "uniqTitles": 104,
       "first": "20261216233500 +0800",
@@ -13844,8 +13843,8 @@
         "20261222": 38,
         "20261223": 29
       },
-      "withDesc": 168,
-      "descRate": 74,
+      "withDesc": 151,
+      "descRate": 67,
       "withCategory": 0,
       "uniqTitles": 93,
       "first": "20261216232400 +0800",
@@ -13882,8 +13881,8 @@
         "20261222": 37,
         "20261223": 40
       },
-      "withDesc": 210,
-      "descRate": 77,
+      "withDesc": 189,
+      "descRate": 69,
       "withCategory": 0,
       "uniqTitles": 92,
       "first": "20261216232700 +0800",
@@ -13920,8 +13919,8 @@
         "20261222": 38,
         "20261223": 38
       },
-      "withDesc": 143,
-      "descRate": 70,
+      "withDesc": 140,
+      "descRate": 68,
       "withCategory": 0,
       "uniqTitles": 79,
       "first": "20261216235000 +0800",
@@ -13996,8 +13995,8 @@
         "20261222": 0,
         "20261223": 0
       },
-      "withDesc": 116,
-      "descRate": 92,
+      "withDesc": 117,
+      "descRate": 93,
       "withCategory": 0,
       "uniqTitles": 13,
       "first": "20261216235500 +0800",
@@ -14033,8 +14032,8 @@
         "20261222": 35,
         "20261223": 37
       },
-      "withDesc": 210,
-      "descRate": 86,
+      "withDesc": 214,
+      "descRate": 88,
       "withCategory": 0,
       "uniqTitles": 74,
       "first": "20261216232300 +0800",
@@ -14071,8 +14070,8 @@
         "20261222": 39,
         "20261223": 39
       },
-      "withDesc": 106,
-      "descRate": 56,
+      "withDesc": 113,
+      "descRate": 59,
       "withCategory": 0,
       "uniqTitles": 95,
       "first": "20261216232000 +0800",
@@ -14181,8 +14180,8 @@
         "20261222": 44,
         "20261223": 44
       },
-      "withDesc": 214,
-      "descRate": 70,
+      "withDesc": 209,
+      "descRate": 68,
       "withCategory": 0,
       "uniqTitles": 51,
       "first": "20261217000000 +0800",
@@ -14253,8 +14252,8 @@
         "20261222": 46,
         "20261223": 44
       },
-      "withDesc": 233,
-      "descRate": 87,
+      "withDesc": 148,
+      "descRate": 55,
       "withCategory": 0,
       "uniqTitles": 102,
       "first": "20261216230000 +0800",
@@ -14290,8 +14289,8 @@
         "20261222": 27,
         "20261223": 29
       },
-      "withDesc": 0,
-      "descRate": 0,
+      "withDesc": 48,
+      "descRate": 50,
       "withCategory": 0,
       "uniqTitles": 28,
       "first": "20261217000000 +0800",
@@ -14416,23 +14415,23 @@
         "湖南经视综合"
       ],
       "logo": "",
-      "count": 20,
-      "days": 1,
+      "count": 40,
+      "days": 2,
       "perDay": {
         "20261217": 20,
-        "20261218": 0,
+        "20261218": 20,
         "20261219": 0,
         "20261220": 0,
         "20261221": 0,
         "20261222": 0,
         "20261223": 0
       },
-      "withDesc": 20,
-      "descRate": 100,
+      "withDesc": 38,
+      "descRate": 95,
       "withCategory": 0,
       "uniqTitles": 12,
       "first": "20261217000000 +0800",
-      "last": "20261218000000 +0800",
+      "last": "20261219000000 +0800",
       "usedSource": "z51:e1:1323:湖南经视(湖南经视)",
       "matchConfidence": "exact",
       "matchedSourceName": "湖南经视",
@@ -14449,24 +14448,23 @@
         "湖南娱乐频道"
       ],
       "logo": "",
-      "count": 12,
+      "count": 22,
       "days": 2,
       "perDay": {
-        "20261216": 1,
         "20261217": 11,
-        "20261218": 0,
+        "20261218": 11,
         "20261219": 0,
         "20261220": 0,
         "20261221": 0,
         "20261222": 0,
         "20261223": 0
       },
-      "withDesc": 8,
-      "descRate": 67,
+      "withDesc": 14,
+      "descRate": 64,
       "withCategory": 0,
       "uniqTitles": 5,
-      "first": "20261216231000 +0800",
-      "last": "20261218003000 +0800",
+      "first": "20261217003000 +0800",
+      "last": "20261219003000 +0800",
       "usedSource": "z51:e1:1317:湖南娱乐(湖南娱乐)",
       "matchConfidence": "exact",
       "matchedSourceName": "湖南娱乐",
@@ -14481,23 +14479,23 @@
         "湖南电视剧频道"
       ],
       "logo": "",
-      "count": 14,
-      "days": 1,
+      "count": 28,
+      "days": 2,
       "perDay": {
         "20261217": 14,
-        "20261218": 0,
+        "20261218": 14,
         "20261219": 0,
         "20261220": 0,
         "20261221": 0,
         "20261222": 0,
         "20261223": 0
       },
-      "withDesc": 9,
+      "withDesc": 18,
       "descRate": 64,
       "withCategory": 0,
       "uniqTitles": 6,
       "first": "20261217000000 +0800",
-      "last": "20261218000000 +0800",
+      "last": "20261219000000 +0800",
       "usedSource": "z51:e1:1318:湖南电视剧(湖南电视剧)",
       "matchConfidence": "exact",
       "matchedSourceName": "湖南电视剧",
@@ -14707,11 +14705,10 @@
         "江苏城市频道"
       ],
       "logo": "",
-      "count": 1,
+      "count": 22,
       "days": 1,
       "perDay": {
-        "20261216": 1,
-        "20261217": 0,
+        "20261217": 22,
         "20261218": 0,
         "20261219": 0,
         "20261220": 0,
@@ -14719,12 +14716,12 @@
         "20261222": 0,
         "20261223": 0
       },
-      "withDesc": 1,
-      "descRate": 100,
+      "withDesc": 17,
+      "descRate": 77,
       "withCategory": 0,
-      "uniqTitles": 1,
-      "first": "20261216225500 +0800",
-      "last": "20261217020000 +0800",
+      "uniqTitles": 14,
+      "first": "20261217000000 +0800",
+      "last": "20261218020000 +0800",
       "usedSource": "z51:e1:344:江苏城市(江苏城市)",
       "matchConfidence": "exact",
       "matchedSourceName": "江苏城市",
@@ -14739,11 +14736,10 @@
         "江苏综艺频道"
       ],
       "logo": "",
-      "count": 1,
+      "count": 12,
       "days": 1,
       "perDay": {
-        "20261216": 1,
-        "20261217": 0,
+        "20261217": 12,
         "20261218": 0,
         "20261219": 0,
         "20261220": 0,
@@ -14751,12 +14747,12 @@
         "20261222": 0,
         "20261223": 0
       },
-      "withDesc": 0,
-      "descRate": 0,
+      "withDesc": 5,
+      "descRate": 42,
       "withCategory": 0,
-      "uniqTitles": 1,
-      "first": "20261216214000 +0800",
-      "last": "20261217020000 +0800",
+      "uniqTitles": 7,
+      "first": "20261217014000 +0800",
+      "last": "20261218020000 +0800",
       "usedSource": "z51:e1:351:江苏综艺(江苏综艺)",
       "matchConfidence": "exact",
       "matchedSourceName": "江苏综艺",
@@ -14802,11 +14798,10 @@
         "江苏公共·新闻"
       ],
       "logo": "",
-      "count": 1,
+      "count": 42,
       "days": 1,
       "perDay": {
-        "20261216": 1,
-        "20261217": 0,
+        "20261217": 42,
         "20261218": 0,
         "20261219": 0,
         "20261220": 0,
@@ -14814,12 +14809,12 @@
         "20261222": 0,
         "20261223": 0
       },
-      "withDesc": 1,
-      "descRate": 100,
+      "withDesc": 31,
+      "descRate": 74,
       "withCategory": 0,
-      "uniqTitles": 1,
-      "first": "20261216233000 +0800",
-      "last": "20261217020000 +0800",
+      "uniqTitles": 16,
+      "first": "20261217000000 +0800",
+      "last": "20261218020000 +0800",
       "usedSource": "z51:e1:349:江苏新闻(江苏新闻)",
       "matchConfidence": "",
       "matchedSourceName": "",
@@ -14883,8 +14878,8 @@
         "20261222": 35,
         "20261223": 34
       },
-      "withDesc": 73,
-      "descRate": 31,
+      "withDesc": 70,
+      "descRate": 30,
       "withCategory": 0,
       "uniqTitles": 59,
       "first": "20261217001000 +0800",
@@ -14917,8 +14912,8 @@
         "20261222": 53,
         "20261223": 58
       },
-      "withDesc": 47,
-      "descRate": 12,
+      "withDesc": 58,
+      "descRate": 15,
       "withCategory": 0,
       "uniqTitles": 122,
       "first": "20261217000000 +0800",
@@ -15008,10 +15003,10 @@
         "ViuTV99"
       ],
       "logo": "",
-      "count": 254,
+      "count": 245,
       "days": 7,
       "perDay": {
-        "20261217": 36,
+        "20261217": 27,
         "20261218": 36,
         "20261219": 32,
         "20261220": 40,
@@ -15019,11 +15014,11 @@
         "20261222": 36,
         "20261223": 36
       },
-      "withDesc": 185,
-      "descRate": 73,
+      "withDesc": 177,
+      "descRate": 72,
       "withCategory": 0,
-      "uniqTitles": 167,
-      "first": "20261217003000 +0800",
+      "uniqTitles": 161,
+      "first": "20261217060000 +0800",
       "last": "20261224103500 +0800",
       "usedSource": "nowplayer:099(ViuTV)",
       "matchConfidence": "exact",
@@ -15155,8 +15150,8 @@
         "20261222": 34,
         "20261223": 0
       },
-      "withDesc": 126,
-      "descRate": 57,
+      "withDesc": 114,
+      "descRate": 52,
       "withCategory": 0,
       "uniqTitles": 58,
       "first": "20261217000000 +0800",
@@ -15241,7 +15236,7 @@
         "奇妙电视"
       ],
       "logo": "",
-      "count": 284,
+      "count": 285,
       "days": 7,
       "perDay": {
         "20261217": 45,
@@ -15250,14 +15245,14 @@
         "20261220": 38,
         "20261221": 43,
         "20261222": 42,
-        "20261223": 41
+        "20261223": 42
       },
-      "withDesc": 55,
-      "descRate": 19,
+      "withDesc": 61,
+      "descRate": 21,
       "withCategory": 0,
-      "uniqTitles": 64,
+      "uniqTitles": 65,
       "first": "20261217001500 +0800",
-      "last": "20261223234500 +0800",
+      "last": "20261224001500 +0800",
       "usedSource": "webncode:fantv_77(HOY TV)",
       "matchConfidence": "exact",
       "matchedSourceName": "HOY TV",
@@ -15392,8 +15387,8 @@
         "20261222": 46,
         "20261223": 10
       },
-      "withDesc": 82,
-      "descRate": 28,
+      "withDesc": 94,
+      "descRate": 32,
       "withCategory": 0,
       "uniqTitles": 85,
       "first": "20261217070000 +0800",
@@ -16113,8 +16108,8 @@
         "20261222": 43,
         "20261223": 41
       },
-      "withDesc": 188,
-      "descRate": 63,
+      "withDesc": 196,
+      "descRate": 66,
       "withCategory": 0,
       "uniqTitles": 94,
       "first": "20261217002100 +0800",
@@ -16146,8 +16141,8 @@
         "20261222": 22,
         "20261223": 22
       },
-      "withDesc": 146,
-      "descRate": 97,
+      "withDesc": 130,
+      "descRate": 87,
       "withCategory": 0,
       "uniqTitles": 103,
       "first": "20261217001800 +0800",
@@ -16180,8 +16175,8 @@
         "20261222": 50,
         "20261223": 50
       },
-      "withDesc": 280,
-      "descRate": 80,
+      "withDesc": 274,
+      "descRate": 78,
       "withCategory": 0,
       "uniqTitles": 52,
       "first": "20261217000000 +0800",
@@ -16248,8 +16243,8 @@
         "20261222": 25,
         "20261223": 25
       },
-      "withDesc": 96,
-      "descRate": 56,
+      "withDesc": 90,
+      "descRate": 53,
       "withCategory": 0,
       "uniqTitles": 69,
       "first": "20261217002000 +0800",
@@ -16415,8 +16410,8 @@
         "20261222": 46,
         "20261223": 53
       },
-      "withDesc": 165,
-      "descRate": 48,
+      "withDesc": 154,
+      "descRate": 44,
       "withCategory": 0,
       "uniqTitles": 84,
       "first": "20261217000000 +0800",
@@ -16579,8 +16574,8 @@
         "20261222": 55,
         "20261223": 53
       },
-      "withDesc": 240,
-      "descRate": 71,
+      "withDesc": 243,
+      "descRate": 72,
       "withCategory": 0,
       "uniqTitles": 34,
       "first": "20261217000000 +0800",
@@ -16736,8 +16731,8 @@
         "20261222": 0,
         "20261223": 0
       },
-      "withDesc": 60,
-      "descRate": 43,
+      "withDesc": 58,
+      "descRate": 41,
       "withCategory": 0,
       "uniqTitles": 23,
       "first": "20261216234000 +0800",
@@ -16765,8 +16760,8 @@
         "20261222": 63,
         "20261223": 51
       },
-      "withDesc": 339,
-      "descRate": 76,
+      "withDesc": 348,
+      "descRate": 78,
       "withCategory": 0,
       "uniqTitles": 309,
       "first": "20261217000700 +0800",
@@ -16785,23 +16780,23 @@
       "group": "pay",
       "aliases": [],
       "logo": "",
-      "count": 100,
-      "days": 1,
+      "count": 200,
+      "days": 2,
       "perDay": {
         "20261217": 100,
-        "20261218": 0,
+        "20261218": 100,
         "20261219": 0,
         "20261220": 0,
         "20261221": 0,
         "20261222": 0,
         "20261223": 0
       },
-      "withDesc": 99,
+      "withDesc": 197,
       "descRate": 99,
       "withCategory": 0,
-      "uniqTitles": 80,
+      "uniqTitles": 152,
       "first": "20261217000000 +0800",
-      "last": "20261218000000 +0800",
+      "last": "20261219000000 +0800",
       "usedSource": "z51:e1:69:金鹰卡通(金鹰卡通)",
       "matchConfidence": "exact",
       "matchedSourceName": "金鹰卡通",
@@ -16856,8 +16851,8 @@
         "20261222": 173,
         "20261223": 164
       },
-      "withDesc": 208,
-      "descRate": 31,
+      "withDesc": 191,
+      "descRate": 28,
       "withCategory": 0,
       "uniqTitles": 503,
       "first": "20261217001100 +0800",
@@ -16887,8 +16882,8 @@
         "20261222": 12,
         "20261223": 11
       },
-      "withDesc": 35,
-      "descRate": 42,
+      "withDesc": 38,
+      "descRate": 46,
       "withCategory": 0,
       "uniqTitles": 28,
       "first": "20261217000500 +0800",
@@ -17028,24 +17023,23 @@
         "五星体育频道"
       ],
       "logo": "https://www.tvsou.com/media/f/3758760354d6/zm48-24",
-      "count": 34,
+      "count": 64,
       "days": 2,
       "perDay": {
-        "20261216": 1,
         "20261217": 33,
-        "20261218": 0,
+        "20261218": 31,
         "20261219": 0,
         "20261220": 0,
         "20261221": 0,
         "20261222": 0,
         "20261223": 0
       },
-      "withDesc": 13,
-      "descRate": 38,
+      "withDesc": 26,
+      "descRate": 41,
       "withCategory": 0,
-      "uniqTitles": 28,
-      "first": "20261216234000 +0800",
-      "last": "20261218020000 +0800",
+      "uniqTitles": 46,
+      "first": "20261217003000 +0800",
+      "last": "20261219020000 +0800",
       "usedSource": "z51:e1:1287:五星体育频道(五星体育频道)",
       "matchConfidence": "exact",
       "matchedSourceName": "五星体育频道",
@@ -17100,8 +17094,8 @@
         "20261222": 32,
         "20261223": 42
       },
-      "withDesc": 240,
-      "descRate": 85,
+      "withDesc": 244,
+      "descRate": 86,
       "withCategory": 0,
       "uniqTitles": 84,
       "first": "20261217000000 +0800",
@@ -17162,8 +17156,8 @@
         "20261222": 57,
         "20261223": 78
       },
-      "withDesc": 275,
-      "descRate": 56,
+      "withDesc": 277,
+      "descRate": 57,
       "withCategory": 0,
       "uniqTitles": 154,
       "first": "20261217000000 +0800",
@@ -17224,8 +17218,8 @@
         "20261222": 41,
         "20261223": 47
       },
-      "withDesc": 252,
-      "descRate": 72,
+      "withDesc": 246,
+      "descRate": 71,
       "withCategory": 0,
       "uniqTitles": 130,
       "first": "20261217000500 +0800",
@@ -17255,8 +17249,8 @@
         "20261222": 39,
         "20261223": 53
       },
-      "withDesc": 226,
-      "descRate": 65,
+      "withDesc": 219,
+      "descRate": 63,
       "withCategory": 0,
       "uniqTitles": 40,
       "first": "20261217000000 +0800",
@@ -17275,24 +17269,23 @@
       "group": "pay",
       "aliases": [],
       "logo": "",
-      "count": 34,
+      "count": 67,
       "days": 2,
       "perDay": {
-        "20261216": 1,
         "20261217": 33,
-        "20261218": 0,
+        "20261218": 34,
         "20261219": 0,
         "20261220": 0,
         "20261221": 0,
         "20261222": 0,
         "20261223": 0
       },
-      "withDesc": 20,
-      "descRate": 59,
+      "withDesc": 39,
+      "descRate": 58,
       "withCategory": 0,
-      "uniqTitles": 30,
-      "first": "20261216232200 +0800",
-      "last": "20261218001200 +0800",
+      "uniqTitles": 36,
+      "first": "20261217014800 +0800",
+      "last": "20261219000200 +0800",
       "usedSource": "z51:e1:1277:欢笑剧场(欢笑剧场)",
       "matchConfidence": "exact",
       "matchedSourceName": "欢笑剧场",
@@ -17378,8 +17371,8 @@
         "20261222": 27,
         "20261223": 28
       },
-      "withDesc": 116,
-      "descRate": 63,
+      "withDesc": 120,
+      "descRate": 65,
       "withCategory": 0,
       "uniqTitles": 93,
       "first": "20261217001000 +0800",
@@ -17410,8 +17403,8 @@
         "20261222": 26,
         "20261223": 26
       },
-      "withDesc": 112,
-      "descRate": 62,
+      "withDesc": 110,
+      "descRate": 60,
       "withCategory": 0,
       "uniqTitles": 88,
       "first": "20261217010800 +0800",
@@ -17528,10 +17521,10 @@
         "Now新聞"
       ],
       "logo": "",
-      "count": 391,
+      "count": 377,
       "days": 7,
       "perDay": {
-        "20261217": 51,
+        "20261217": 37,
         "20261218": 53,
         "20261219": 70,
         "20261220": 67,
@@ -17539,11 +17532,11 @@
         "20261222": 52,
         "20261223": 52
       },
-      "withDesc": 385,
+      "withDesc": 371,
       "descRate": 98,
       "withCategory": 0,
-      "uniqTitles": 65,
-      "first": "20261217003000 +0800",
+      "uniqTitles": 62,
+      "first": "20261217073000 +0800",
       "last": "20261224000000 +0800",
       "usedSource": "nowplayer:332(Now新聞台)",
       "matchConfidence": "exact",
@@ -17628,10 +17621,10 @@
         "now直播"
       ],
       "logo": "",
-      "count": 86,
+      "count": 84,
       "days": 7,
       "perDay": {
-        "20261217": 10,
+        "20261217": 8,
         "20261218": 10,
         "20261219": 11,
         "20261220": 18,
@@ -17643,7 +17636,7 @@
       "descRate": 0,
       "withCategory": 0,
       "uniqTitles": 8,
-      "first": "20261217000000 +0800",
+      "first": "20261217060000 +0800",
       "last": "20261224000000 +0800",
       "usedSource": "nowplayer:331(Now直播台)",
       "matchConfidence": "exact",
@@ -18825,8 +18818,8 @@
         "20261222": 0,
         "20261223": 0
       },
-      "withDesc": 24,
-      "descRate": 11,
+      "withDesc": 0,
+      "descRate": 0,
       "withCategory": 0,
       "uniqTitles": 17,
       "first": "20261217001500 +0800",
@@ -19284,8 +19277,8 @@
         "20261222": 10,
         "20261223": 11
       },
-      "withDesc": 47,
-      "descRate": 60,
+      "withDesc": 46,
+      "descRate": 59,
       "withCategory": 0,
       "uniqTitles": 60,
       "first": "20261217002500 +0800",
@@ -19660,8 +19653,8 @@
         "20261222": 12,
         "20261223": 12
       },
-      "withDesc": 75,
-      "descRate": 88,
+      "withDesc": 73,
+      "descRate": 86,
       "withCategory": 0,
       "uniqTitles": 80,
       "first": "20261216230000 +0800",
@@ -20016,11 +20009,10 @@
         "CINEMAX"
       ],
       "logo": "",
-      "count": 98,
-      "days": 8,
+      "count": 94,
+      "days": 7,
       "perDay": {
-        "20261216": 1,
-        "20261217": 14,
+        "20261217": 11,
         "20261218": 14,
         "20261219": 15,
         "20261220": 14,
@@ -20028,11 +20020,11 @@
         "20261222": 14,
         "20261223": 13
       },
-      "withDesc": 98,
+      "withDesc": 94,
       "descRate": 100,
       "withCategory": 0,
-      "uniqTitles": 58,
-      "first": "20261216235500 +0800",
+      "uniqTitles": 57,
+      "first": "20261217070000 +0800",
       "last": "20261224001500 +0800",
       "usedSource": "nowplayer:113(CINEMAX)",
       "matchConfidence": "exact",
@@ -20330,8 +20322,8 @@
         "20261222": 10,
         "20261223": 1
       },
-      "withDesc": 5,
-      "descRate": 9,
+      "withDesc": 0,
+      "descRate": 0,
       "withCategory": 0,
       "uniqTitles": 36,
       "first": "20261216210000 +0800",
@@ -20366,8 +20358,8 @@
         "20261222": 8,
         "20261223": 1
       },
-      "withDesc": 7,
-      "descRate": 13,
+      "withDesc": 1,
+      "descRate": 2,
       "withCategory": 0,
       "uniqTitles": 39,
       "first": "20261217000000 +0800",
@@ -20402,8 +20394,8 @@
         "20261222": 12,
         "20261223": 1
       },
-      "withDesc": 4,
-      "descRate": 6,
+      "withDesc": 0,
+      "descRate": 0,
       "withCategory": 0,
       "uniqTitles": 27,
       "first": "20261217000000 +0800",
@@ -20439,8 +20431,8 @@
         "20261222": 9,
         "20261223": 1
       },
-      "withDesc": 6,
-      "descRate": 8,
+      "withDesc": 2,
+      "descRate": 3,
       "withCategory": 0,
       "uniqTitles": 40,
       "first": "20261216233000 +0800",
@@ -20475,8 +20467,8 @@
         "20261222": 12,
         "20261223": 1
       },
-      "withDesc": 12,
-      "descRate": 16,
+      "withDesc": 8,
+      "descRate": 11,
       "withCategory": 0,
       "uniqTitles": 38,
       "first": "20261217000000 +0800",
@@ -20511,8 +20503,8 @@
         "20261222": 7,
         "20261223": 0
       },
-      "withDesc": 5,
-      "descRate": 10,
+      "withDesc": 3,
+      "descRate": 6,
       "withCategory": 0,
       "uniqTitles": 36,
       "first": "20261217000000 +0800",
@@ -20542,8 +20534,8 @@
         "20261222": 7,
         "20261223": 1
       },
-      "withDesc": 4,
-      "descRate": 8,
+      "withDesc": 2,
+      "descRate": 4,
       "withCategory": 0,
       "uniqTitles": 45,
       "first": "20261217000000 +0800",
@@ -20564,23 +20556,23 @@
         "大爱"
       ],
       "logo": "",
-      "count": 70,
-      "days": 1,
+      "count": 140,
+      "days": 2,
       "perDay": {
         "20261217": 70,
-        "20261218": 0,
+        "20261218": 70,
         "20261219": 0,
         "20261220": 0,
         "20261221": 0,
         "20261222": 0,
         "20261223": 0
       },
-      "withDesc": 70,
-      "descRate": 100,
+      "withDesc": 139,
+      "descRate": 99,
       "withCategory": 0,
-      "uniqTitles": 49,
+      "uniqTitles": 76,
       "first": "20261217000000 +0800",
-      "last": "20261218000000 +0800",
+      "last": "20261219000000 +0800",
       "usedSource": "z51:e2:1450:大爱一台(大爱一台)",
       "matchConfidence": "",
       "matchedSourceName": "",
@@ -21161,24 +21153,23 @@
       "group": "local",
       "aliases": [],
       "logo": "",
-      "count": 11,
+      "count": 20,
       "days": 2,
       "perDay": {
-        "20261216": 1,
         "20261217": 10,
-        "20261218": 0,
+        "20261218": 10,
         "20261219": 0,
         "20261220": 0,
         "20261221": 0,
         "20261222": 0,
         "20261223": 0
       },
-      "withDesc": 7,
-      "descRate": 64,
+      "withDesc": 14,
+      "descRate": 70,
       "withCategory": 0,
       "uniqTitles": 8,
-      "first": "20261216223500 +0800",
-      "last": "20261218003000 +0800",
+      "first": "20261217003000 +0800",
+      "last": "20261219003000 +0800",
       "usedSource": "z51:e1:1320:湖南电影(湖南电影)",
       "matchConfidence": "exact",
       "matchedSourceName": "湖南电影",
@@ -21191,24 +21182,23 @@
       "group": "local",
       "aliases": [],
       "logo": "",
-      "count": 32,
+      "count": 62,
       "days": 2,
       "perDay": {
-        "20261216": 1,
         "20261217": 31,
-        "20261218": 0,
+        "20261218": 31,
         "20261219": 0,
         "20261220": 0,
         "20261221": 0,
         "20261222": 0,
         "20261223": 0
       },
-      "withDesc": 20,
-      "descRate": 63,
+      "withDesc": 38,
+      "descRate": 61,
       "withCategory": 0,
       "uniqTitles": 13,
-      "first": "20261216235000 +0800",
-      "last": "20261218003800 +0800",
+      "first": "20261217003800 +0800",
+      "last": "20261219003800 +0800",
       "usedSource": "z51:e1:1324:金鹰纪实(金鹰纪实)",
       "matchConfidence": "",
       "matchedSourceName": "",
@@ -21264,7 +21254,7 @@
         "20261222": 21,
         "20261223": 27
       },
-      "withDesc": 17,
+      "withDesc": 18,
       "descRate": 11,
       "withCategory": 0,
       "uniqTitles": 104,
@@ -21284,24 +21274,23 @@
       "group": "local",
       "aliases": [],
       "logo": "",
-      "count": 40,
+      "count": 78,
       "days": 2,
       "perDay": {
-        "20261216": 1,
         "20261217": 39,
-        "20261218": 0,
+        "20261218": 39,
         "20261219": 0,
         "20261220": 0,
         "20261221": 0,
         "20261222": 0,
         "20261223": 0
       },
-      "withDesc": 27,
-      "descRate": 68,
+      "withDesc": 54,
+      "descRate": 69,
       "withCategory": 0,
       "uniqTitles": 16,
-      "first": "20261216235700 +0800",
-      "last": "20261218003000 +0800",
+      "first": "20261217003000 +0800",
+      "last": "20261219003000 +0800",
       "usedSource": "z51:e1:1439:广东新闻(广东新闻)",
       "matchConfidence": "exact",
       "matchedSourceName": "广东新闻",
@@ -21314,24 +21303,23 @@
       "group": "local",
       "aliases": [],
       "logo": "",
-      "count": 36,
+      "count": 68,
       "days": 2,
       "perDay": {
-        "20261216": 1,
         "20261217": 35,
-        "20261218": 0,
+        "20261218": 33,
         "20261219": 0,
         "20261220": 0,
         "20261221": 0,
         "20261222": 0,
         "20261223": 0
       },
-      "withDesc": 31,
-      "descRate": 86,
+      "withDesc": 54,
+      "descRate": 79,
       "withCategory": 0,
-      "uniqTitles": 16,
-      "first": "20261216232600 +0800",
-      "last": "20261218002400 +0800",
+      "uniqTitles": 18,
+      "first": "20261217002400 +0800",
+      "last": "20261219002300 +0800",
       "usedSource": "z51:e1:1996:广东民生(广东民生)",
       "matchConfidence": "",
       "matchedSourceName": "",
@@ -21549,12 +21537,11 @@
         "廣東珠江"
       ],
       "logo": "",
-      "count": 19,
+      "count": 35,
       "days": 2,
       "perDay": {
-        "20261216": 1,
         "20261217": 18,
-        "20261218": 0,
+        "20261218": 17,
         "20261219": 0,
         "20261220": 0,
         "20261221": 0,
@@ -21564,9 +21551,9 @@
       "withDesc": 0,
       "descRate": 0,
       "withCategory": 0,
-      "uniqTitles": 16,
-      "first": "20261216230500 +0800",
-      "last": "20261218000500 +0800",
+      "uniqTitles": 21,
+      "first": "20261217000500 +0800",
+      "last": "20261219110500 +0800",
       "usedSource": "z51:e1:1759:珠江频道(珠江频道)",
       "matchConfidence": "override",
       "matchedSourceName": "中央台–珠江",
@@ -21596,7 +21583,7 @@
         "20261222": 31,
         "20261223": 14
       },
-      "withDesc": 192,
+      "withDesc": 191,
       "descRate": 99,
       "withCategory": 0,
       "uniqTitles": 85,
@@ -21762,8 +21749,8 @@
         "20261222": 48,
         "20261223": 6
       },
-      "withDesc": 17,
-      "descRate": 6,
+      "withDesc": 88,
+      "descRate": 30,
       "withCategory": 0,
       "uniqTitles": 59,
       "first": "20261217065900 +0800",
