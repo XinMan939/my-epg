@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T04:10:36.350Z",
+  "generatedAt": "2026-12-20T11:49:39.675Z",
   "days": 7,
   "dayList": [
     "20261220",
@@ -15,8 +15,8 @@
   "channelsEmpty": 10,
   "channelsFull": 239,
   "channelsPartial": 39,
-  "programmesTotal": 59796,
-  "programmesWithDesc": 35497,
+  "programmesTotal": 59863,
+  "programmesWithDesc": 35554,
   "descCoverage": 59,
   "dateRange": [
     "20261220",
@@ -28,8 +28,8 @@
     "cztv": 3,
     "webncode": 15,
     "litv": 12,
-    "mod": 22,
     "fengshows": 1,
+    "mod": 22,
     "nowplayer": 4,
     "tdm": 6,
     "tvsou": 2,
@@ -3477,27 +3477,11 @@
       ]
     },
     {
-      "id": "HuangheSatelliteTV.cn",
-      "before": 1,
-      "after": 7,
-      "sources": [
-        "tvmao:HHWS+120"
-      ]
-    },
-    {
       "id": "JiangxiSatelliteTV.cn",
       "before": 1,
       "after": 7,
       "sources": [
         "tvmao:JXTV1+224"
-      ]
-    },
-    {
-      "id": "KangbaSatelliteTV.cn",
-      "before": 1,
-      "after": 7,
-      "sources": [
-        "tvmao:KAMBA-TV+264"
       ]
     },
     {
@@ -3509,11 +3493,27 @@
       ]
     },
     {
+      "id": "KangbaSatelliteTV.cn",
+      "before": 1,
+      "after": 7,
+      "sources": [
+        "tvmao:KAMBA-TV+264"
+      ]
+    },
+    {
       "id": "PhoenixHongKongChannel.hk",
       "before": 0,
       "after": 1,
       "sources": [
         "webncode:tvb_hdjade+40"
+      ]
+    },
+    {
+      "id": "HuangheSatelliteTV.cn",
+      "before": 1,
+      "after": 7,
+      "sources": [
+        "tvmao:HHWS+120"
       ]
     },
     {
@@ -3533,19 +3533,19 @@
       ]
     },
     {
+      "id": "ViuTV.hk",
+      "before": 6,
+      "after": 7,
+      "sources": [
+        "epgpw:565569+34"
+      ]
+    },
+    {
       "id": "CCTVNostalgiaTheater.cn",
       "before": 1,
       "after": 7,
       "sources": [
         "tvmao:CCTVPAYFEE-CCTVPAYFEE7+82"
-      ]
-    },
-    {
-      "id": "CCTVHealth.cn",
-      "before": 1,
-      "after": 7,
-      "sources": [
-        "tvmao:SITV13+269"
       ]
     },
     {
@@ -3557,11 +3557,11 @@
       ]
     },
     {
-      "id": "CGTNDocumentary.cn",
+      "id": "CCTVHealth.cn",
       "before": 1,
       "after": 7,
       "sources": [
-        "tvmao:CCTV-CCTV18+216"
+        "tvmao:SITV13+269"
       ]
     },
     {
@@ -3570,6 +3570,22 @@
       "after": 7,
       "sources": [
         "tvmao:BTV10+346"
+      ]
+    },
+    {
+      "id": "CGTNDocumentary.cn",
+      "before": 1,
+      "after": 7,
+      "sources": [
+        "tvmao:CCTV-CCTV18+216"
+      ]
+    },
+    {
+      "id": "CNDFilmDiscoveryChannel.cn",
+      "before": 0,
+      "after": 7,
+      "sources": [
+        "tvmao:CCTVPAYFEE-CCTVFXZL+350"
       ]
     },
     {
@@ -3613,19 +3629,27 @@
       ]
     },
     {
-      "id": "CNDFilmDiscoveryChannel.cn",
-      "before": 0,
-      "after": 7,
-      "sources": [
-        "tvmao:CCTVPAYFEE-CCTVFXZL+350"
-      ]
-    },
-    {
       "id": "CHCHomeTheater.cn",
       "before": 1,
       "after": 7,
       "sources": [
         "tvmao:CHC-CHC2+154"
+      ]
+    },
+    {
+      "id": "nowDirect.hk",
+      "before": 6,
+      "after": 7,
+      "sources": [
+        "epgpw:410343+12"
+      ]
+    },
+    {
+      "id": "nowNews.hk",
+      "before": 6,
+      "after": 7,
+      "sources": [
+        "epgpw:410344+58"
       ]
     },
     {
@@ -3651,15 +3675,23 @@
       "sources": [
         "mod:207+12"
       ]
+    },
+    {
+      "id": "Cinemax.tw",
+      "before": 6,
+      "after": 7,
+      "sources": [
+        "epgpw:410281+10"
+      ]
     }
   ],
   "descStats": {
     "realCoverage": 59.4,
-    "realCount": 35497,
-    "totalCount": 59796,
+    "realCount": 35554,
+    "totalCount": 59863,
     "echoCount": 535,
     "titles": 1046,
-    "filled": 18944,
+    "filled": 18945,
     "z51": {
       "channels": 149,
       "filled": 14807,
@@ -4062,10 +4094,10 @@
           "id": "JiangxiSatelliteTV.cn",
           "name": "江西卫视",
           "status": "ok",
-          "mine": 43,
+          "mine": 42,
           "key": "e1:50",
           "inter": 17,
-          "rate": 0.3953488372093023
+          "rate": 0.40476190476190477
         },
         {
           "id": "FujianSatelliteTV.cn",
@@ -4362,10 +4394,10 @@
           "id": "ViuTV.hk",
           "name": "ViuTV",
           "status": "weak",
-          "mine": 156,
+          "mine": 180,
           "key": "e2:187",
           "inter": 6,
-          "rate": 0.038461538461538464
+          "rate": 0.03333333333333333
         },
         {
           "id": "ViuTVsix.hk",
@@ -5013,7 +5045,7 @@
           "id": "nowDirect.hk",
           "name": "Now直播台",
           "status": "none",
-          "mine": 9
+          "mine": 10
         },
         {
           "id": "ROCKAction.sg",
@@ -5580,10 +5612,10 @@
           "id": "Cinemax.tw",
           "name": "CINEMAX",
           "status": "ok",
-          "mine": 54,
+          "mine": 56,
           "key": "e2:1511",
-          "inter": 19,
-          "rate": 0.35185185185185186
+          "inter": 21,
+          "rate": 0.375
         },
         {
           "id": "DAZN1.uk",
@@ -6290,12 +6322,12 @@
           "rate": 0.6785714285714286
         },
         "JiangxiSatelliteTV.cn": {
-          "filled": 99,
+          "filled": 100,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:50(江西卫视)",
           "inter": 17,
-          "rate": 0.3953488372093023
+          "rate": 0.40476190476190477
         },
         "FujianSatelliteTV.cn": {
           "filled": 170,
@@ -6562,7 +6594,7 @@
           "rate": 0.2878787878787879
         },
         "CCTVWomensFashion.cn": {
-          "filled": 152,
+          "filled": 153,
           "before": 0,
           "stage": "channel",
           "source": "e1:1653(女性时尚)",
@@ -6578,7 +6610,7 @@
           "rate": 0.8421052631578947
         },
         "CGTN.cn": {
-          "filled": 207,
+          "filled": 206,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:20(CGTN)",
@@ -6958,7 +6990,7 @@
           "source": "全局索引"
         },
         "CHCFansMovieChannel.cn": {
-          "filled": 37,
+          "filled": 36,
           "before": 0,
           "stage": "global",
           "source": "全局索引"
@@ -7102,12 +7134,12 @@
           "source": "e1:20"
         }
       },
-      "coverageBefore": 27.7,
+      "coverageBefore": 27.8,
       "coverageAfter": 52.5
     },
     "tvmao": {
       "titles": 1046,
-      "filled": 2176
+      "filled": 2177
     },
     "kbro": {
       "channels": 251,
@@ -7117,7 +7149,7 @@
       "filledByChannel": 1383,
       "filledByGlobal": 234,
       "skippedCrossRegion": 59,
-      "promoRemoved": 717,
+      "promoRemoved": 1117,
       "dates": [
         {
           "ymd": "20261220"
@@ -7386,7 +7418,7 @@
           "id": "JiangxiSatelliteTV.cn",
           "name": "江西卫视",
           "status": "none",
-          "mine": 43
+          "mine": 42
         },
         {
           "id": "FujianSatelliteTV.cn",
@@ -7610,7 +7642,7 @@
           "id": "ViuTV.hk",
           "name": "ViuTV",
           "status": "none",
-          "mine": 156
+          "mine": 180
         },
         {
           "id": "ViuTVsix.hk",
@@ -8150,7 +8182,7 @@
           "id": "nowDirect.hk",
           "name": "Now直播台",
           "status": "none",
-          "mine": 9
+          "mine": 10
         },
         {
           "id": "ROCKAction.sg",
@@ -8707,8 +8739,8 @@
           "mine": 1449,
           "nameEq": true,
           "channelId": "2219",
-          "inter": 317,
-          "rate": 0.21877156659765357
+          "inter": 603,
+          "rate": 0.4161490683229814
         },
         {
           "id": "DreamWorks梦工厂动画.tw",
@@ -8756,11 +8788,11 @@
           "id": "Cinemax.tw",
           "name": "CINEMAX HD",
           "status": "ok",
-          "mine": 54,
+          "mine": 56,
           "nameEq": true,
           "channelId": "70",
           "inter": 5,
-          "rate": 0.09259259259259259
+          "rate": 0.08928571428571429
         },
         {
           "id": "DAZN1.uk",
@@ -9672,7 +9704,7 @@
           "id": "JiangxiSatelliteTV.cn",
           "name": "江西卫视",
           "status": "none",
-          "mine": 43
+          "mine": 42
         },
         {
           "id": "FujianSatelliteTV.cn",
@@ -9888,7 +9920,7 @@
           "id": "ViuTV.hk",
           "name": "ViuTV",
           "status": "none",
-          "mine": 156
+          "mine": 180
         },
         {
           "id": "ViuTVsix.hk",
@@ -10421,7 +10453,7 @@
           "id": "nowDirect.hk",
           "name": "Now直播台",
           "status": "none",
-          "mine": 9
+          "mine": 10
         },
         {
           "id": "ROCKAction.sg",
@@ -11052,7 +11084,7 @@
           "id": "Cinemax.tw",
           "name": "Cinemax",
           "status": "none",
-          "mine": 54
+          "mine": 56
         },
         {
           "id": "DAZN1.uk",
@@ -13153,12 +13185,12 @@
         "20261225": 40,
         "20261226": 35
       },
-      "withDesc": 228,
-      "descRate": 89,
+      "withDesc": 229,
+      "descRate": 90,
       "withCategory": 0,
-      "uniqTitles": 144,
+      "uniqTitles": 143,
       "first": "20261220012600 +0800",
-      "last": "20261227005400 +0800",
+      "last": "20261227000900 +0800",
       "usedSource": "epgpw:572163(江西卫视)",
       "matchConfidence": "exact",
       "matchedSourceName": "江西卫视",
@@ -14524,10 +14556,10 @@
         "ViuTV99"
       ],
       "logo": "",
-      "count": 226,
+      "count": 247,
       "days": 7,
       "perDay": {
-        "20261220": 19,
+        "20261220": 40,
         "20261221": 38,
         "20261222": 36,
         "20261223": 36,
@@ -14535,11 +14567,11 @@
         "20261225": 32,
         "20261226": 28
       },
-      "withDesc": 161,
-      "descRate": 71,
+      "withDesc": 180,
+      "descRate": 73,
       "withCategory": 0,
-      "uniqTitles": 156,
-      "first": "20261220120000 +0800",
+      "uniqTitles": 180,
+      "first": "20261220000000 +0800",
       "last": "20261227000000 +0800",
       "usedSource": "nowplayer:099(ViuTV)",
       "matchConfidence": "exact",
@@ -15950,10 +15982,10 @@
         "女性时尚"
       ],
       "logo": "",
-      "count": 167,
+      "count": 168,
       "days": 7,
       "perDay": {
-        "20261220": 23,
+        "20261220": 24,
         "20261221": 24,
         "20261222": 24,
         "20261223": 24,
@@ -15961,7 +15993,7 @@
         "20261225": 24,
         "20261226": 24
       },
-      "withDesc": 152,
+      "withDesc": 153,
       "descRate": 91,
       "withCategory": 0,
       "uniqTitles": 42,
@@ -16080,10 +16112,10 @@
       "group": "cctv",
       "aliases": [],
       "logo": "",
-      "count": 380,
+      "count": 381,
       "days": 7,
       "perDay": {
-        "20261220": 50,
+        "20261220": 51,
         "20261221": 55,
         "20261222": 55,
         "20261223": 53,
@@ -16583,7 +16615,7 @@
       "withCategory": 0,
       "uniqTitles": 40,
       "first": "20261220011500 +0800",
-      "last": "20261227111000 +0800",
+      "last": "20261227115000 +0800",
       "usedSource": "epgpw:544272(魅力足球)",
       "matchConfidence": "exact",
       "matchedSourceName": "魅力足球",
@@ -16938,10 +16970,10 @@
       "group": "pay",
       "aliases": [],
       "logo": "",
-      "count": 107,
+      "count": 106,
       "days": 7,
       "perDay": {
-        "20261220": 16,
+        "20261220": 15,
         "20261221": 14,
         "20261222": 17,
         "20261223": 15,
@@ -16949,8 +16981,8 @@
         "20261225": 15,
         "20261226": 13
       },
-      "withDesc": 37,
-      "descRate": 35,
+      "withDesc": 36,
+      "descRate": 34,
       "withCategory": 0,
       "uniqTitles": 76,
       "first": "20261220013000 +0800",
@@ -17036,10 +17068,10 @@
         "Now新聞"
       ],
       "logo": "",
-      "count": 332,
+      "count": 363,
       "days": 7,
       "perDay": {
-        "20261220": 36,
+        "20261220": 67,
         "20261221": 46,
         "20261222": 52,
         "20261223": 52,
@@ -17047,11 +17079,11 @@
         "20261225": 46,
         "20261226": 48
       },
-      "withDesc": 325,
+      "withDesc": 356,
       "descRate": 98,
       "withCategory": 0,
       "uniqTitles": 59,
-      "first": "20261220120000 +0800",
+      "first": "20261220000000 +0800",
       "last": "20261227000000 +0800",
       "usedSource": "nowplayer:332(Now新聞台)",
       "matchConfidence": "exact",
@@ -17136,10 +17168,10 @@
         "now直播"
       ],
       "logo": "",
-      "count": 85,
+      "count": 93,
       "days": 7,
       "perDay": {
-        "20261220": 10,
+        "20261220": 18,
         "20261221": 17,
         "20261222": 10,
         "20261223": 10,
@@ -17150,8 +17182,8 @@
       "withDesc": 0,
       "descRate": 0,
       "withCategory": 0,
-      "uniqTitles": 9,
-      "first": "20261220103000 +0800",
+      "uniqTitles": 10,
+      "first": "20261220000000 +0800",
       "last": "20261227000000 +0800",
       "usedSource": "nowplayer:331(Now直播台)",
       "matchConfidence": "exact",
@@ -19509,10 +19541,10 @@
         "CINEMAX"
       ],
       "logo": "",
-      "count": 87,
+      "count": 93,
       "days": 7,
       "perDay": {
-        "20261220": 8,
+        "20261220": 14,
         "20261221": 13,
         "20261222": 14,
         "20261223": 13,
@@ -19520,11 +19552,11 @@
         "20261225": 14,
         "20261226": 13
       },
-      "withDesc": 87,
+      "withDesc": 93,
       "descRate": 100,
       "withCategory": 0,
-      "uniqTitles": 54,
-      "first": "20261220113000 +0800",
+      "uniqTitles": 56,
+      "first": "20261220012500 +0800",
       "last": "20261227001000 +0800",
       "usedSource": "nowplayer:113(CINEMAX)",
       "matchConfidence": "exact",

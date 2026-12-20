@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="my-epg" generator-info-url="https://github.com/" date="20261220121035 +0800">
+<tv generator-info-name="my-epg" generator-info-url="https://github.com/" date="20261220194938 +0800">
   <channel id="CCTV1.cn">
     <display-name lang="zh">CCTV-1 综合</display-name>
     <display-name lang="zh">CCTV-1</display-name>
@@ -41727,21 +41727,22 @@
   <programme start="20261226203100 +0800" stop="20261226212500 +0800" channel="JiangxiSatelliteTV.cn">
     <title lang="zh">金牌剧场:太平年(4)</title>
   </programme>
-  <programme start="20261226212500 +0800" stop="20261226220800 +0800" channel="JiangxiSatelliteTV.cn">
+  <programme start="20261226212500 +0800" stop="20261226220500 +0800" channel="JiangxiSatelliteTV.cn">
     <title lang="zh">世界新声场(7)</title>
   </programme>
-  <programme start="20261226220800 +0800" stop="20261226221600 +0800" channel="JiangxiSatelliteTV.cn">
-    <title lang="zh">国宝时刻2(4):唐三彩载乐骆驼俑</title>
+  <programme start="20261226220500 +0800" stop="20261226221300 +0800" channel="JiangxiSatelliteTV.cn">
+    <title lang="zh">国宝时刻2</title>
+    <desc lang="zh">“国宝时刻”文物超高清影像记录工程由国家广播电视总局和国家文物局联合指导，由中央广播电视总台记录频道、全国32家省级广播电视台和省级文物行政部门、相关文博单位共同实施，自2024年10月起，对全国珍贵文物进行超高清拍摄，推出系列微纪录片在中央广播电视总台、全国各省级卫视、新媒体平台和网络视听平台同步推出。首批发布的50部作品包括新石器时代七孔骨笛、夏代镶嵌绿松石兽面纹铜牌饰、周代大克鼎、秦代铜车马、汉代长信宫灯、唐代八曲葵花形螺钿铜镜、宋代汝窑天蓝釉刻花鹅颈瓶、元代青花萧何月下追韩信图梅瓶、明代《坤舆万国全图》、清代广彩人物纹大碗等。</desc>
   </programme>
-  <programme start="20261226221600 +0800" stop="20261226225500 +0800" channel="JiangxiSatelliteTV.cn">
+  <programme start="20261226221300 +0800" stop="20261226225300 +0800" channel="JiangxiSatelliteTV.cn">
     <title lang="zh">金牌调解</title>
     <desc lang="zh">《金牌调解》是江西卫视一档以调解纠纷、化解矛盾、促进和谐为宗旨，集最权威的金牌调解员和观察员队伍，集最独到的视角和观点，让观众看到一个不一样的电视调解节目。它顺应了当前民间争议纠纷较多而期待更多的法庭外和解以提高社会和谐效率的社会需求；它运用媒介的力量更好地推动了社会尤其是普通民众的和谐感。2011年1月1日，《中华人民共和国人民调解法》正式施行，我们在未来会愈发感受到调解的力量。“调解”是指“通过说服、疏导等方法，促使当事人在平等协商基础上自愿达成调解协议，解决民间纠纷的活动”。江西卫视倾力打造《金牌调解》栏目，最为直观的展示调解的艺术和魅力。节目邀请一对（或多个）有矛盾的当事人进入演播室，主持人和人民调解员现场为当事人排忧解难，通过节目告诉观众面对纠纷的智慧和解决矛盾的艺术，将真实事件和综艺手段完美交融，塑造全新节目模式。节目中将大力体现人文关怀和心理疏导，倡导文明积极、健康向上的社会风尚。《金牌调解》栏目价值宣传贯彻《中华人民共和国调解法》，扩大人民调解的影响，推进人民调解工作的发展，特别是利用电视媒体促进矛盾纠纷化解，维护社会稳定。创新、打造并共同推行全新的调解手段——电视调解，并与人民调解和司法调解相集合形成具有中国特色的多元化调解机制。把《金牌调解》栏目打造成全国知名的电视调解栏目。打造“金牌调解”概念，形成全国独有的文化现象，成为调解矛盾、化解纠纷的代名词，使《金牌调解》成为国内基层人民调解工作成果展示及形象宣传的重要平台。以全新的节目样式和电视包装手法，形成独具创意和风格的电视栏目；引发更多观众的关注和共鸣；引领中国电视未来十年风潮。《金牌调解》栏目特点集“室内剧”、“真人秀”、“泛法制类节目”和“娱乐节目”为一体。这将是一个“12+X”个人共同出演的一部具有真人秀特征的谈话类节目，融和法庭辩驳元素，通过舞美、灯光、镜头等诸多表现手法，给更多普通民众的情感提供不一样的诉求平台。而这个平台有着比法庭更大的互动性和更广泛的教育性。</desc>
   </programme>
-  <programme start="20261226225500 +0800" stop="20261226232700 +0800" channel="JiangxiSatelliteTV.cn">
+  <programme start="20261226225300 +0800" stop="20261226232500 +0800" channel="JiangxiSatelliteTV.cn">
     <title lang="zh">新闻夜航</title>
     <desc lang="zh">《新闻夜航》是江西卫视新闻栏目的一档晚间新闻栏目，是江西电视台具有10年历史的老栏目，它的前身是《今晚报道》，2003年5月1日更名为《新闻夜航》，以社会新闻为主体，栏目定位是关注大众话题，追踪新闻事件，传播政策资讯，贴近百姓生活，在江西电视台的自办栏目中收视率名列前茅。《新闻夜航》是宗旨是“关注百姓生活，新闻与您同行”，每晚（周四除外）22:40播出，栏目新闻热线：0791-88313333。2007年，《新闻夜航》在全国35个中心城市省级卫视台同时段收视率排名第4位，在江西省内同类新闻中排名第一，在南昌市网的平均收视率达到3.96%，在江西省市场份额达到20.9%。2008年，栏目收视率持续走高，月平均收视率维持在4.5——5.5之间。栏目连续6年获得江西广播电视优秀栏目奖，2007年度获得中国广播电视奖优秀栏目提名奖（二等奖）。《新闻夜航》栏目注重公众参与，建立了与社区点对点的密切联系。一方面，栏目的意图能够及时地反映到社区，增加公民参与的积极性，另一方面，公民的反馈通过社区也能够及时传递到节目里。使得节目体现社会变化，情节生动，特别好看。《新闻夜航》节目关注本土的寻常百姓，体现共性化的东西，体现人文关怀，吸引了全国观众的喜爱，在“大众电视排行榜”中，《新闻夜航》名列前茅（最好的名次第三名）。人物故事是《新闻夜航》的一大特色，也是我们的长项。栏目关注的主体是社会底层的公民，反映日常生活中的真善美，人物形象生动，故事曲折感人。《新闻夜航》勇于自我挑战，在收视率不断走高的情景下，大胆改变栏目整体包装，使整体形象更加时尚，整体感强。同时，对栏目的节目结构进行调整，使《新闻夜航》的品牌子栏目“夜航话题”更加贴切当天的新闻内容，得到观众和专家的认可。《新闻夜航》结合宣传主题，新闻策划常规化，机制上有保障，目标十分明确：结合大的宣传背景，从身边的小事切入，有故事有情节，还要讲道理。策划、组织、实施了一系列热点报道，像关于和谐社会的构建、十七大宣传、百姓和谐生活、抗击冰雪灾害、抗震救灾报道、奥运宣传等热点，因为报道的切入点非常小，非常贴切，故事生动，观众看得非常入眼，宣传效果很好。《新闻夜航》栏目历经10年，报道内容贴近普通百姓，叙述语言朴实流畅，报道角度细小贴切，现场报道、人物故事、夜航话题都特色鲜明；栏目整体编排流畅，质量稳定，培养了一大批固定的观众。女主播秦婧获得2008中国播音主持“金话筒奖”电视播音作品奖。</desc>
   </programme>
-  <programme start="20261226232700 +0800" stop="20261227005400 +0800" channel="JiangxiSatelliteTV.cn">
+  <programme start="20261226232500 +0800" stop="20261227000900 +0800" channel="JiangxiSatelliteTV.cn">
     <title lang="zh">狂飙(14)</title>
     <desc lang="zh">《狂飙》电视剧是由爱奇艺、留白影视出品，由中央政法宣传教育局，中央政委政法综治信息中心指导，徐纪周执导，张译、张颂文、李一桐、张志坚领衔主演，韩童生特邀主演，吴健、郝平友情出演，高叶、贾冰、李健主演。该剧是一部黑恶势力崛起的编年史，细数黑恶毒瘤非法生长的升级路，一部扫黑除恶坚决斗争的回忆录，横跨20年的群像叙事全景式展现时代变迁下的黑白较量与复杂人性。</desc>
   </programme>
@@ -64601,48 +64602,130 @@
   <programme start="20261226233000 +0800" stop="20261227003500 +0800" channel="TVBPlus.hk">
     <title lang="zh">賽後你點睇[粵][馬會]</title>
   </programme>
+  <programme start="20261220000000 +0800" stop="20261220003000 +0800" channel="ViuTV.hk">
+    <title lang="zh">調教你男友 第11集</title>
+    <desc lang="zh">六位男士跟阿祖學做半日農夫。辛勞過後，得到兩位美女嘉賓（Yoshi &amp; Shirley）送來另一半親手做的愛心飯盒。六位男士收到飯盒後，感到真甜蜜還是真地獄？一個簡簡單單的飯盒，滿藏著對另一半的了解和心思。</desc>
+  </programme>
+  <programme start="20261220003000 +0800" stop="20261220010000 +0800" channel="ViuTV.hk">
+    <title lang="zh">ERROR死腳膠千萬巨蛋自作夢 第12集</title>
+    <desc lang="zh">保錡為兄弟帶來最驚險的綠色行程，結局出人意表。 購物決戰再次一觸即發，某人精神創傷即將巨大。</desc>
+  </programme>
+  <programme start="20261220010000 +0800" stop="20261220013000 +0800" channel="ViuTV.hk">
+    <title lang="zh">回憶守護隊 第13集</title>
+    <desc lang="zh">每年全球的服裝廢棄量龐大，為了活用充滿回憶的衣物，有人把霉爛牛仔褲翻新再造，有人開古著店收集舊物，有人把和服翻新改造成日常衣著，Sica將會親身演繹這些不一樣的古著。</desc>
+  </programme>
+  <programme start="20261220013000 +0800" stop="20261220020000 +0800" channel="ViuTV.hk">
+    <title lang="zh">MM730 - 困獸鬥 第34集</title>
+    <desc lang="zh">每個人都總會有一個於日常生活沒甚麼用、但又引以為傲的「無用紀錄」。今集困獸鬥精選出五項「無用紀錄」予眾主持挑戰。面對多項挑戰，眾人迎難而上，到底誰能成為打破最多紀錄的人呢？</desc>
+  </programme>
+  <programme start="20261220020000 +0800" stop="20261220023000 +0800" channel="ViuTV.hk">
+    <title lang="zh">台灣乜都拜 第15集</title>
+    <desc lang="zh">今集節目組到台北拜訪一位象棋高手，並非在棋盤上對戰，而是利用象棋占卜，更找來了在香港也有用象棋占卜的潘老師，即場為嘉賓進行算命。而另外也到訪了一間位於台北的威明堂，主祀的神明是兔兒神，到底祂又是何方神聖？</desc>
+  </programme>
+  <programme start="20261220023000 +0800" stop="20261220030000 +0800" channel="ViuTV.hk">
+    <title lang="zh">玩埋我嗰份 第1集</title>
+    <desc lang="zh">以前想去旅行可以話飛就飛，但係疫情令無數個旅行大計無限期擱置，再係咁落去，隨時有成千上萬人患上「旅行抑鬱」⋯好彩而家有個全新職業——「代遊」，無論想去邊想探邊個，喺香港、日本同台灣，都有代遊專員實現旅行願望！率先享受代遊服務嘅居日香港模特兒Hillary，除咗有林慧美代佢去飲一種獨有嘅香港氈酒，同挑戰本地茶記光速餐之外，仲有盤菜瑩子幫佢去探一個溫柔嘅居酒屋老闆！</desc>
+  </programme>
+  <programme start="20261220030000 +0800" stop="20261220033000 +0800" channel="ViuTV.hk">
+    <title lang="zh">雙線運動人生 第70集</title>
+    <desc lang="zh">Ivan，香港將棋棋手，正職為樂器教師及演奏者。他在音符與棋盤之間自如切換，既能於舞台演繹細膩樂章，亦在棋盤上運籌帷幄。積極參與本地對局與推廣活動，以推動日本傳統將棋文化在香港扎根。</desc>
+  </programme>
+  <programme start="20261220033000 +0800" stop="20261220040000 +0800" channel="ViuTV.hk">
+    <title lang="zh">文藝誌 第89集</title>
+    <desc lang="zh">宇宙與海洋結合，究竟會創作出怎樣的作品？今集一起與兩位藝術家了解更多創作理念。</desc>
+  </programme>
+  <programme start="20261220040000 +0800" stop="20261220043000 +0800" channel="ViuTV.hk">
+    <title lang="zh">平行教室 第25集</title>
+    <desc lang="zh">專注於設計領域教育工作者 -Leo，透過課程引導學生觀察生活、發掘問題，並運用創意解決方案，強調設計不僅是美學，更是改善社會的工具。</desc>
+  </programme>
+  <programme start="20261220043000 +0800" stop="20261220050000 +0800" channel="ViuTV.hk">
+    <title lang="zh">環保發現號 第87集</title>
+    <desc lang="zh">學生們之間如何互相監督，讓環保成為生活的一部分？今集聽聽他們的分享。</desc>
+  </programme>
+  <programme start="20261220050000 +0800" stop="20261220053000 +0800" channel="ViuTV.hk">
+    <title lang="zh">嘥料 第14集</title>
+    <desc lang="zh">匈牙利曼加利察豬，又叫做綿羊豬，鬈毛豬，它擁有大理石紋油花，世界上唯一嘅攣毛，有匈牙利國寶嘅稱號。話說 Winwin 有天見到 Christian 爸爸努力幫他們的背影，令她非常會感動，並想起朱自清的文章 [背影]。所以她用鬈毛豬肉弄了一道「豬治青」，即是豬肉串燒青蘋果，串起來加些調味料，送進焗爐，完成。嘉倩跟 George 合作的「韓式沖繩米漢堡」，即是調了韓式醬料的巨型壽司飯加鬈毛豬扒。這麼簡單的煮法 ，這集沒理由會嘥料。</desc>
+  </programme>
+  <programme start="20261220053000 +0800" stop="20261220060000 +0800" channel="ViuTV.hk">
+    <title lang="zh">One Day 約會實況 第13集</title>
+    <desc lang="zh">有紋身的女生總會讓人有種酷酷的距離感，但這集的女嘉賓雖然滿身皆是有型好看的紋身，性格卻怕怕羞羞，惹人憐愛！就連神隊友193也要求節目組換走Marco，由他頂上出席約會日！誰料Marco與女神竟刷出前所未有的化學作用！心動指數超高！究竟他們經歷了怎樣的驚天動地？</desc>
+  </programme>
+  <programme start="20261220060000 +0800" stop="20261220080000 +0800" channel="ViuTV.hk">
+    <title lang="zh">早晨新聞</title>
+  </programme>
+  <programme start="20261220080000 +0800" stop="20261220083000 +0800" channel="ViuTV.hk">
+    <title lang="zh">中女唔易做 第3集</title>
+    <desc lang="zh">小儀和學而都開展新一天的工作。小儀需跟隨農夫卿姐到農墟擺檔賣菜，作為資深唱片騎師，小儀能否靠三吋不爛之舌俘虜一眾農墟客人？資深電器無能者學而被派到電腦部工作，自稱電器殺手的她更連番被製作組安排的測試員考起，目前累積了一天銷售經驗的她需在無人幫忙的情況下自行執生！</desc>
+  </programme>
+  <programme start="20261220083000 +0800" stop="20261220090000 +0800" channel="ViuTV.hk">
+    <title lang="zh">銀色下半場 第9集</title>
+    <desc lang="zh">香港小童群益會的資深社工楊沛群(Queenie)，自小勤奮好學，數十年來不斷進修，與時並進。文武（舞）雙全的她，退休後繼續傳承經驗，服務社區。今集主持將跟她學太極，細聽她如何掌握自己的人生節奏。</desc>
+  </programme>
+  <programme start="20261220090000 +0800" stop="20261220093000 +0800" channel="ViuTV.hk">
+    <title lang="zh">雙線運動人生 第71集</title>
+    <desc lang="zh">《雙線運動人生》聚焦香港兼職運動員的故事。每集邀請一位從事普通職業、卻在閒暇投身運動的嘉賓，分享他們如何在繁忙的香港生活中平衡工作與熱情。他們用汗水與毅力詮釋「雙重身份」的精彩。節目呈現他們的起點、低谷與突破，探討時間管理、經濟壓力等挑戰，以及對夢想的執著。從日常訓練的堅持，到比賽中的難忘瞬間，觀眾將看到他們如何在快節奏的城市中為自己爭取一席之地。</desc>
+  </programme>
+  <programme start="20261220093000 +0800" stop="20261220100000 +0800" channel="ViuTV.hk">
+    <title lang="zh">哈囉 小梅子 5 第5集</title>
+    <desc lang="zh">故事背景為1978至1980年，敘述小梅子一家人，以及身邊的朋友同學的溫馨趣味故事。</desc>
+  </programme>
+  <programme start="20261220100000 +0800" stop="20261220103000 +0800" channel="ViuTV.hk">
+    <title lang="zh">哈囉 小梅子 5 第6集</title>
+    <desc lang="zh">故事背景為1978至1980年，敘述小梅子一家人，以及身邊的朋友同學的溫馨趣味故事。</desc>
+  </programme>
+  <programme start="20261220103000 +0800" stop="20261220110000 +0800" channel="ViuTV.hk">
+    <title lang="zh">豆釘遊學團 第6集</title>
+    <desc lang="zh">屋企嘅動植物病咗就去寵物醫院或者花店就有人幫你哋搞掂，咁野生嘅動植物又點算呢？今日朱薰、Alice、Sean、Trixie 同泰泰就會跟 Maria 學做野生動植物護理員，教佢哋點樣照顧唔同嘅動植物，畀佢哋知道人類、動物、植物、環境係環環相扣，而我哋要學識好好愛護唔同嘅生物！</desc>
+  </programme>
+  <programme start="20261220110000 +0800" stop="20261220113000 +0800" channel="ViuTV.hk">
+    <title lang="zh">Bandai 呈獻: 幪面超人 MY-TH 第14集</title>
+  </programme>
+  <programme start="20261220113000 +0800" stop="20261220120000 +0800" channel="ViuTV.hk">
+    <title lang="zh">聲畫合拍 9 第19集</title>
+    <desc lang="zh">《關你鬼事》講述在陰間擔任「投胎訓練班」教練的賢sir，從來只招收想投胎成為貓、 狗或石頭等生物的學生，卻意外遇上執著要投胎做人的男孩俊洋⋯⋯ 今集請來導演、監製、編劇和歌手上來分享拍攝故事。</desc>
+  </programme>
   <programme start="20261220120000 +0800" stop="20261220123000 +0800" channel="ViuTV.hk">
     <title lang="zh">午間新聞</title>
   </programme>
   <programme start="20261220123000 +0800" stop="20261220130000 +0800" channel="ViuTV.hk">
-    <title lang="zh">日本仲可以咁玩 第3集 -流行御宅音樂</title>
+    <title lang="zh">日本仲可以咁玩 第3集</title>
     <desc lang="zh">日本的流行御宅音樂，又稱為「御宅音樂」或「動漫音樂」，是一種受御宅族（熱衷於動漫、漫畫、遊戲文化的人）喜愛的音樂類型。這種音樂通常與動漫、漫畫和遊戲相關，包括動漫主題曲、角色歌、遊戲原聲帶等。御宅音樂的特點是旋律輕快、歌詞充滿對角色和故事情節的追捧，以及對御宅文化的熱愛表達。御宅音樂的影響力在日本極大，也吸引了許多國際粉絲。主持阿慈同Giann 會由粉絲角度到御宅音樂的偶像去理解這個文化。</desc>
   </programme>
   <programme start="20261220130000 +0800" stop="20261220140000 +0800" channel="ViuTV.hk">
-    <title lang="zh">公司逼我打籃球 第2集 -球衣號碼爭奪戰</title>
+    <title lang="zh">公司逼我打籃球 第2集</title>
     <desc lang="zh">球隊正式成立!訓練亦正式開始，但第一次訓練就有人缺席?!問題還多於一個，製作組決定安排號碼爭奪戰解決球衣號碼相撞問題，而且為球隊加入兩位強力外援，解決人數不足問題，還邀請了神秘嘉賓為球隊公佈隊名和球衣，但神秘嘉賓卻差點將球隊結束?!體能訓練又是否能夠順利進行?</desc>
   </programme>
   <programme start="20261220140000 +0800" stop="20261220143000 +0800" channel="ViuTV.hk">
-    <title lang="zh">大力情人 第14集 -衝破界限誰能阻 (I)</title>
+    <title lang="zh">大力情人 第14集</title>
     <desc lang="zh">來到終局一戰，大力情人要挑戰忍者障礙賽，這場比賽除了考驗身體協調靈活性，更關鍵的是一對情侶的步伐是否一致。第一圈沒有人可順利完成，有人開始灰心，也有人越戰越勇！</desc>
   </programme>
   <programme start="20261220143000 +0800" stop="20261220153000 +0800" channel="ViuTV.hk">
     <title lang="zh">瀛知有密 第15集</title>
   </programme>
   <programme start="20261220153000 +0800" stop="20261220160000 +0800" channel="ViuTV.hk">
-    <title lang="zh">夜粥先生幾多點 第2集 -的士高派對</title>
+    <title lang="zh">夜粥先生幾多點 第2集</title>
     <desc lang="zh">香港夜生活多姿多彩，MIRROR 四子會到DJ JayMe的私竇，學習打碟技巧。DJ Jayme日間是一名婦科醫生，晚上則是一名DJ；而Pete則是時下熱門廣東歌Disco的主理人，他們將和四子進行小遊戲及DJ教學，晚上四子將到訪Disco帶來驚喜演出。</desc>
   </programme>
   <programme start="20261220160000 +0800" stop="20261220163000 +0800" channel="ViuTV.hk">
-    <title lang="zh">放浪美利堅 第5集 -奧林匹克國家公園 (II)</title>
+    <title lang="zh">放浪美利堅 第5集</title>
     <desc lang="zh">奧林匹克國家公園的溫帶雨林入面，藏著「美國最寧靜的一平方吋」，跟住網上幾年沒有更新的幾句指示，Chris 可以成功找到這神秘的角落嗎？在雨林步行途中，他又遇到什麼「最大」的動物，令他興奮不已？離開奧林匹克半島，Chris 繼續南下去到大城市洛杉磯，住進整個美國行程唯一一間酒店，在荷里活區遊走一下，準備第二朝出發再去野外！</desc>
   </programme>
   <programme start="20261220163000 +0800" stop="20261220170000 +0800" channel="ViuTV.hk">
-    <title lang="zh">救援小英雄珀利 5 第6集 -克利尼的新鄰居 / 你是誰的爺爺</title>
+    <title lang="zh">救援小英雄珀利 5 第6集</title>
   </programme>
   <programme start="20261220170000 +0800" stop="20261220173000 +0800" channel="ViuTV.hk">
     <title lang="zh">機甲猛鬥2 第10集</title>
   </programme>
   <programme start="20261220173000 +0800" stop="20261220180000 +0800" channel="ViuTV.hk">
-    <title lang="zh">放學玩啲咩 第41集 -中國古典舞</title>
-    <desc lang="zh">經常在電影以及慶典當中會見到中國古典舞的表演，原來是融合了古代的京劇、太極、壁畫、詩詞元素而成。而現在的同學仔又是甚麼原因會去學習這種中國古典舞呢？</desc>
+    <title lang="zh">放學玩啲咩 第41集</title>
+    <desc lang="zh">放學玩啲咩？顧名思義就是指放學後進行的各種學習與體驗，例如運動、藝術、才藝發展或個人興趣探索，朋友仔放學後希望到外面更專業的場地、跟更資深的導師學習，接觸校園裡沒有的器材與課程，真正專注磨練自己的興趣與專長，吸收更多元的知識、技能與人生經驗。其實香港好多同學都身懷絕技、他們之所以出色，正是因為願意利用放學後的時間，在外堅持練習、不斷進步，把興趣變成自己的優勢。</desc>
   </programme>
   <programme start="20261220180000 +0800" stop="20261220183000 +0800" channel="ViuTV.hk">
     <title lang="zh">6點新聞報道 (手語新聞)</title>
   </programme>
   <programme start="20261220183000 +0800" stop="20261220190000 +0800" channel="ViuTV.hk">
-    <title lang="zh">大鳴大放 第1038集 -嘉賓：張國鈞 (律政司副司長) / 題目：內企出海與體育仲裁</title>
-    <desc lang="zh">律政司日前發布第二版《支援「出海」香港法律專業服務提供者名冊》，為內地企業提供詳盡法律服務資訊。律政司副司長張國鈞接受《大鳴大放》專訪時表示，過去一年統籌法律、金融、會計等專業服務幫助內地企業出海反應非常好，故因應市場需求更新了名冊。他指這個名冊更新後比上一年更加豐富，有三點特色。第一是服務提供者由七十多位增加到一百一十多位；第二點是每一個法律服務提供者，可容許在名册内列出五項服務；第三點是名冊內法律服務提供者若本身是大灣區律師，更新的名册會特別標誌著，令到企業可以知道哪些是大灣區律師，可以跨法域幫助他們：「這次出海名冊裡面，你就會看到我們的服務提供者提供一個一站式全鏈條的法律服務。」另外，最近亞洲體育律師協會在香港成立了總部和秘書處，張國鈞表示正研究由明年開始每一年都在香港辦一個國際體育法律專家的高峰會，匯聚世界各地的專家在香港。他續指，香港成立亞洲國際體育仲裁中心，將會和亞洲體育律師協會一起在香港合作，相信未來幾年很快在香港建立一個有關體育爭議解決的一個體系，令香港真的可以成為一個調解之都、仲裁中心。</desc>
+    <title lang="zh">大鳴大放 第1038集</title>
+    <desc lang="zh">《大鳴大放》是一個30分鐘的時事討論節目，識英雄重英雄，請來各界重磅名人，拋出論點，言無不盡，深入討論時事，跨越維港神州，宏觀全世界。</desc>
   </programme>
   <programme start="20261220190000 +0800" stop="20261220193000 +0800" channel="ViuTV.hk">
     <title lang="zh">7點新聞報道</title>
@@ -97240,9 +97323,13 @@
     <title lang="zh">心理访谈</title>
     <desc lang="zh">这一栏目将以个案出现的心理压力、心理危机、心理困境为切入点，探讨出现问题的原因和如何应对的方法；栏目以心理视角解读个案故事和社会事件，从心理科学的角度以通俗的方式在大家有相似经历或能产生共鸣的故事中帮助人们认知自己的情绪、心理和行为并能够给予适当的方法和建议，以体现栏目的贴近服务性和实用性。一、午夜访谈 心灵对话 《心理访谈》是全国第一档以现场个案访谈为电视表现形式的心理栏目，每期20分钟，每天11：15在社会与法频道（CCTV12）播出，次日下午14：45和晚上23：25重播。节目气氛温馨、动情，谈话现场平等、互动，节目调性积极、向上，且有深切的人文关怀气息。二、 贴近生活 服务大众《心理访谈》把自己定位为服务类节目，和以往不同的是，节目把关注的视角从生活服务上升到心灵服务。每期节目都有具体的当事人到场，他们把生活中经常遇到的一些难题，如夫妻关系，亲子教育，人际交往等等向主持人倾诉，专家则从心理学、社会学等各学科的不同角度，帮助人们认知、梳理、管理自己的情绪、心理和行为，并给出有大众借鉴意义的建议，以帮助公众提高生活质量，促进家庭和谐。三、全新栏目 全新理念社会转型、竞争加剧、工作变动、人口流动……，个人的亚健康情绪及亚健康心理的积累，往往会影响人们的生活质量和事业发展。因此，关注心理健康、引导人们树立正确的价值观是整个社会的共识。《心理访谈》栏目，为人们提供了一个敞开心扉、打开心结的平台，作为中央电视台第一档心理健康类栏目，我们愿意为广大电视观众提供科学、客观的引导和帮助。</desc>
   </programme>
-  <programme start="20261220101500 +0800" stop="20261220111100 +0800" channel="CCTVWomensFashion.cn">
+  <programme start="20261220101500 +0800" stop="20261220104500 +0800" channel="CCTVWomensFashion.cn">
     <title lang="zh">衣锦天下丝路季(5)</title>
     <desc lang="zh">《衣锦天下·丝路季》由中央广播电视总台文艺节目中心与中国丝绸博物馆合作共同打造， 聚焦丝绸之路璀璨文明，以服饰文化为载体，通过深度探访与跨国交流，生动展现丝路沿线风土人情，彰显中华服饰美学独特魅力与时代价值。2025年《衣锦天下·丝路季》由美学之旅发起人尼格买提集结吴昕、游天翼、嵇嘉禾、张含韵、沈梦辰、唐九洲、白冰组成“衣锦团”，开启一段丝路“寻美”之旅。他们自驾从中国新疆出发，从热浪蒸腾的吐鲁番到烟火繁盛的乌鲁木齐，跨越天山一路向西，途经哈萨克斯坦的阿拉木图，最终抵达阿斯塔纳。</desc>
+  </programme>
+  <programme start="20261220104500 +0800" stop="20261220111100 +0800" channel="CCTVWomensFashion.cn">
+    <title lang="zh">回家吃饭</title>
+    <desc lang="zh">CCTV2的《回家吃饭》，将于大年初一到初七晚17：55,也就是晚饭时间，与众人分享各方美食。届时，央视财经主持人小丫约央视七大男闺蜜，展示他们的拿手绝活。在央视春晚上，和朱军、李思思一块儿包饺子的撒贝宁，不仅将在节目中尽显鬼马整蛊本色，还倾情推出拿手的武汉热干面；小丫面对小撒毫不示弱，精心制作爽口的四川小面。他们在做面的过程中，讲的是各自的家乡话。</desc>
   </programme>
   <programme start="20261220111100 +0800" stop="20261220120100 +0800" channel="CCTVWomensFashion.cn">
     <title lang="zh">绽放吧!妈妈(31)</title>
@@ -103097,15 +103184,18 @@
     <title lang="zh">传承中国</title>
     <desc lang="zh">华录出版传媒有限公司自主开发的《传承中国•世界遗产3D纪录片系列》自立项以来，已经保持了连续三年获得该政府奖项的良好记录。2012年及2013年获奖的作品分别是已经拍摄完成的四部3D作品《传承中国•泰山》，《传承中国•孔府、孔庙、孔林》，《传承中国•峨眉山》，《传承中国•乐山大佛》。</desc>
   </programme>
-  <programme start="20261220110000 +0800" stop="20261220111500 +0800" channel="CGTN.cn">
+  <programme start="20261220110000 +0800" stop="20261220111200 +0800" channel="CGTN.cn">
     <title lang="zh">今日世界</title>
     <desc lang="zh">The World Today is the core rolling news service of CGTN. Regular updates from Beijing and Washington D.C. keep viewers up-to-date with all the world’s top stories as they happen. The World Today delivers breaking news, live event, in-depth reporting, expert analysis and sustained coverage.</desc>
   </programme>
-  <programme start="20261220111500 +0800" stop="20261220113000 +0800" channel="CGTN.cn">
-    <title lang="zh">环球体育</title>
-    <desc lang="zh">《体育报道》是由CCTV-NEWS频道播出的一档国内外体育赛事的节目。节目内容丰富详实。The most up-to-date sports coverage from around the world, with a focus on China. Theprogram specializes in providing news on Chinese athletes, leagues, as well as the mostprominent foreign competitors playing in the world&apos;s most populous nation.</desc>
+  <programme start="20261220111200 +0800" stop="20261220111500 +0800" channel="CGTN.cn">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。 天气预报播出时间 全部时间》 10-28周三 10-29周四 10-30周五 10-31周六 11-01周日 11-02周一 11-03周二 00:10 石家庄电视台城市服务频道 天气预报 00:13 新余电视台新闻综合频道</desc>
   </programme>
-  <programme start="20261220113000 +0800" stop="20261220120000 +0800" channel="CGTN.cn">
+  <programme start="20261220111500 +0800" stop="20261220113100 +0800" channel="CGTN.cn">
+    <title lang="zh">体育报道</title>
+  </programme>
+  <programme start="20261220113100 +0800" stop="20261220120000 +0800" channel="CGTN.cn">
     <title lang="zh">高端访谈</title>
     <desc lang="zh">《高端访谈》是中央广播电视总台推出的人物访谈节目，由邹韵、王冠、李曈曈、何岩柯担任记者。节目定位关注国际焦点、洞察世界风云，专访各国元首、政府首脑和国际组织负责人，就全球热点话题发问，就焦点问题追问，就世界之变、时代之变、历史之变与国际政要展开对话，在百年未有之大变局加速演变的过程中响亮发出中国声音。</desc>
   </programme>
@@ -117174,7 +117264,7 @@
     <title lang="zh">意甲联赛第12轮:拉齐奥-莱切</title>
     <desc lang="zh">意大利足球甲级联赛（Lega Serie A，简称“意甲”）是意大利最高等级的职业足球联赛，由意大利足球协会（Federazione Italiana Giuoco Calcio，FIGC）所管理。意甲参赛球队于2004-05球季开始由18队增加至20队，以双循环方式比赛，联赛榜最后3名将会降级到乙级联赛（Serie B）。其位置由乙</desc>
   </programme>
-  <programme start="20261226235000 +0800" stop="20261227111000 +0800" channel="魅力足球.cn">
+  <programme start="20261226235000 +0800" stop="20261227115000 +0800" channel="魅力足球.cn">
     <title lang="zh">意甲联赛第13轮:罗马-蒙扎</title>
     <desc lang="zh">公元前52年，罗马共和国建国四百年后，罗马成为世界上最富有、拥有一百万个人口的国际大城市，也成为一个不断扩张帝国的中心。建立在共享权力和激烈的个人竞争原则上的共和国，从不允许任何一个人独掌国家控制权。但是现在，这些国家的基本原则正在分崩离析，被腐败和浪费一点点蚕食。统治阶层挥霍无度，旧式斯巴达严明的纪律和团结的价值观急速沦丧。阶级矛盾...</desc>
   </programme>
@@ -131678,13 +131768,9 @@
     <title lang="zh">镖人:风起大漠</title>
     <desc lang="zh">大漠之上，镖人、官府、胡商多方势力盘根错节、暗潮涌动。“天字第二号逃犯”刀马接下特殊押镖任务，和同伴一起从西域护镖远赴长安。不料，他们的护送对象竟是“天字第一号逃犯”知世郎……天下熙熙皆为利来，各方势力闻风入局，抢镖厮杀接连上演……</desc>
   </programme>
-  <programme start="20261220080600 +0800" stop="20261220094200 +0800" channel="CHCFansMovieChannel.cn">
+  <programme start="20261220080600 +0800" stop="20261220094400 +0800" channel="CHCFansMovieChannel.cn">
     <title lang="zh">长征一家人</title>
     <desc lang="zh">根据真实故事改编：主人公一家老小共11人参加红军踏上长征之路，历经浴血前行、失散、牺牲。最终只有15岁的姑姑一人胜利到达陕北。这一家人亲情、战友情、家国情，折射出无数先辈在一次次伟大征程中铸就的灿烂篇章。</desc>
-  </programme>
-  <programme start="20261220094200 +0800" stop="20261220094400 +0800" channel="CHCFansMovieChannel.cn">
-    <title lang="zh">2024影迷频道形象片</title>
-    <desc lang="zh">拍摄旨在“塑造和提升中国繁荣发展、民主进步、文明开放、和平和谐的国家形象”的宣传片</desc>
   </programme>
   <programme start="20261220094400 +0800" stop="20261220114600 +0800" channel="CHCFansMovieChannel.cn">
     <title lang="zh">最长的旅程</title>
@@ -134273,12 +134359,136 @@
     <title lang="zh">華麗轉身 #14 [粵]</title>
     <desc lang="zh">迪迪哄芳凝說出當年與舜郎的故事。尚恆提議芳凝邀爵士擔任演唱會的音樂總監，迪迪也游說她與爵士修補關係。芳凝發現迪迪偷拍，迪迪自揭舜郎與她的關係，把舜郎鬱鬱而終歸咎於芳凝。迪迪被逼相睇欲找尚恆幫忙被拒。</desc>
   </programme>
+  <programme start="20261220000000 +0800" stop="20261220003000 +0800" channel="nowNews.hk">
+    <title lang="zh">Now深宵新聞</title>
+    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
+  </programme>
+  <programme start="20261220003000 +0800" stop="20261220010000 +0800" channel="nowNews.hk">
+    <title lang="zh">Now深宵新聞</title>
+    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
+  </programme>
+  <programme start="20261220010000 +0800" stop="20261220013000 +0800" channel="nowNews.hk">
+    <title lang="zh">Now深宵新聞</title>
+    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
+  </programme>
+  <programme start="20261220013000 +0800" stop="20261220020000 +0800" channel="nowNews.hk">
+    <title lang="zh">Now深宵新聞</title>
+    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
+  </programme>
+  <programme start="20261220020000 +0800" stop="20261220023000 +0800" channel="nowNews.hk">
+    <title lang="zh">Now深宵新聞</title>
+    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
+  </programme>
+  <programme start="20261220023000 +0800" stop="20261220030000 +0800" channel="nowNews.hk">
+    <title lang="zh">Now深宵新聞</title>
+    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
+  </programme>
+  <programme start="20261220030000 +0800" stop="20261220033000 +0800" channel="nowNews.hk">
+    <title lang="zh">Now深宵新聞</title>
+    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
+  </programme>
+  <programme start="20261220033000 +0800" stop="20261220040000 +0800" channel="nowNews.hk">
+    <title lang="zh">Now深宵新聞</title>
+    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
+  </programme>
+  <programme start="20261220040000 +0800" stop="20261220043000 +0800" channel="nowNews.hk">
+    <title lang="zh">Now深宵新聞</title>
+    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
+  </programme>
+  <programme start="20261220043000 +0800" stop="20261220050000 +0800" channel="nowNews.hk">
+    <title lang="zh">Now深宵新聞</title>
+    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
+  </programme>
+  <programme start="20261220050000 +0800" stop="20261220053000 +0800" channel="nowNews.hk">
+    <title lang="zh">Now深宵新聞</title>
+    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
+  </programme>
+  <programme start="20261220053000 +0800" stop="20261220060000 +0800" channel="nowNews.hk">
+    <title lang="zh">Now深宵新聞</title>
+    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
+  </programme>
+  <programme start="20261220060000 +0800" stop="20261220063000 +0800" channel="nowNews.hk">
+    <title lang="zh">Now早晨</title>
+    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
+  </programme>
+  <programme start="20261220063000 +0800" stop="20261220065400 +0800" channel="nowNews.hk">
+    <title lang="zh">Now早晨</title>
+    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
+  </programme>
+  <programme start="20261220065400 +0800" stop="20261220070000 +0800" channel="nowNews.hk">
+    <title lang="zh">杏林在線</title>
+    <desc lang="zh">「杏林在線」精選醫學專題, 邀請醫生討論及分析各類型醫學報告。</desc>
+  </programme>
+  <programme start="20261220070000 +0800" stop="20261220073000 +0800" channel="nowNews.hk">
+    <title lang="zh">Now早晨</title>
+    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
+  </programme>
+  <programme start="20261220073000 +0800" stop="20261220075400 +0800" channel="nowNews.hk">
+    <title lang="zh">Now早晨</title>
+    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
+  </programme>
+  <programme start="20261220075400 +0800" stop="20261220080000 +0800" channel="nowNews.hk">
+    <title lang="zh">杏林在線</title>
+    <desc lang="zh">「杏林在線」精選醫學專題, 邀請醫生討論及分析各類型醫學報告。</desc>
+  </programme>
+  <programme start="20261220080000 +0800" stop="20261220083000 +0800" channel="nowNews.hk">
+    <title lang="zh">Now早晨</title>
+    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
+  </programme>
+  <programme start="20261220083000 +0800" stop="20261220085400 +0800" channel="nowNews.hk">
+    <title lang="zh">Now早晨</title>
+    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
+  </programme>
+  <programme start="20261220085400 +0800" stop="20261220090000 +0800" channel="nowNews.hk">
+    <title lang="zh">杏林在線</title>
+    <desc lang="zh">「杏林在線」精選醫學專題, 邀請醫生討論及分析各類型醫學報告。</desc>
+  </programme>
+  <programme start="20261220090000 +0800" stop="20261220092400 +0800" channel="nowNews.hk">
+    <title lang="zh">Now新聞報道[直播]</title>
+    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
+  </programme>
+  <programme start="20261220092400 +0800" stop="20261220093000 +0800" channel="nowNews.hk">
+    <title lang="zh">時事資訊站</title>
+    <desc lang="zh">民生無小事, 《時事資訊站》由衣食住行出發, 為你精選時事動態, 緊貼社會步伐, 資訊一站掌握。</desc>
+  </programme>
+  <programme start="20261220093000 +0800" stop="20261220100000 +0800" channel="nowNews.hk">
+    <title lang="zh">Now新聞報道</title>
+    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
+  </programme>
+  <programme start="20261220100000 +0800" stop="20261220101600 +0800" channel="nowNews.hk">
+    <title lang="zh">Now新聞報道[直播]</title>
+    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
+  </programme>
+  <programme start="20261220101600 +0800" stop="20261220102400 +0800" channel="nowNews.hk">
+    <title lang="zh">杏林在線</title>
+    <desc lang="zh">「杏林在線」精選醫學專題, 邀請醫生討論及分析各類型醫學報告。</desc>
+  </programme>
+  <programme start="20261220102400 +0800" stop="20261220103000 +0800" channel="nowNews.hk">
+    <title lang="zh">時事資訊站</title>
+    <desc lang="zh">民生無小事, 《時事資訊站》由衣食住行出發, 為你精選時事動態, 緊貼社會步伐, 資訊一站掌握。</desc>
+  </programme>
+  <programme start="20261220103000 +0800" stop="20261220104600 +0800" channel="nowNews.hk">
+    <title lang="zh">Now新聞報道</title>
+    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
+  </programme>
+  <programme start="20261220104600 +0800" stop="20261220110000 +0800" channel="nowNews.hk">
+    <title lang="zh">杏林在線</title>
+    <desc lang="zh">「杏林在線」精選醫學專題, 邀請醫生討論及分析各類型醫學報告。</desc>
+  </programme>
+  <programme start="20261220110000 +0800" stop="20261220113000 +0800" channel="nowNews.hk">
+    <title lang="zh">Now新聞報道[直播]</title>
+    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
+  </programme>
+  <programme start="20261220113000 +0800" stop="20261220120000 +0800" channel="nowNews.hk">
+    <title lang="zh">Now新聞報道</title>
+    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
+  </programme>
   <programme start="20261220120000 +0800" stop="20261220122400 +0800" channel="nowNews.hk">
     <title lang="zh">Now午間新聞[直播]</title>
     <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
   </programme>
   <programme start="20261220122400 +0800" stop="20261220123000 +0800" channel="nowNews.hk">
-    <title lang="zh">THEi高科院 呈獻: 創科著陸-實戰方程式 -學以致用 智見未來</title>
+    <title lang="zh">THEi高科院 呈獻: 創科著陸-實戰方程式</title>
     <desc lang="zh">電動車普及化, 移動機械人可隨時上門充電；吞嚥困難長者, 照護食色香味俱全。北部都會區機遇處處, 產、學、研緊密聯繫, 培育應用科學人才, 香港高等教育科技學院(THEi)呈獻, 節目【創科著陸】應對社會需求, 譜寫實戰方程式。</desc>
   </programme>
   <programme start="20261220123000 +0800" stop="20261220124600 +0800" channel="nowNews.hk">
@@ -134286,7 +134496,7 @@
     <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
   </programme>
   <programme start="20261220124600 +0800" stop="20261220130000 +0800" channel="nowNews.hk">
-    <title lang="zh">杏林在線 -20261218</title>
+    <title lang="zh">杏林在線</title>
     <desc lang="zh">「杏林在線」精選醫學專題, 邀請醫生討論及分析各類型醫學報告。</desc>
   </programme>
   <programme start="20261220130000 +0800" stop="20261220132100 +0800" channel="nowNews.hk">
@@ -134302,7 +134512,7 @@
     <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
   </programme>
   <programme start="20261220141600 +0800" stop="20261220143000 +0800" channel="nowNews.hk">
-    <title lang="zh">杏林在線 -20261214</title>
+    <title lang="zh">杏林在線</title>
     <desc lang="zh">「杏林在線」精選醫學專題, 邀請醫生討論及分析各類型醫學報告。</desc>
   </programme>
   <programme start="20261220143000 +0800" stop="20261220144600 +0800" channel="nowNews.hk">
@@ -134310,7 +134520,7 @@
     <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
   </programme>
   <programme start="20261220144600 +0800" stop="20261220150000 +0800" channel="nowNews.hk">
-    <title lang="zh">杏林在線 -20261218</title>
+    <title lang="zh">杏林在線</title>
     <desc lang="zh">「杏林在線」精選醫學專題, 邀請醫生討論及分析各類型醫學報告。</desc>
   </programme>
   <programme start="20261220150000 +0800" stop="20261220152100 +0800" channel="nowNews.hk">
@@ -134330,7 +134540,7 @@
     <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
   </programme>
   <programme start="20261220154600 +0800" stop="20261220160000 +0800" channel="nowNews.hk">
-    <title lang="zh">杏林在線 -20261218</title>
+    <title lang="zh">杏林在線</title>
     <desc lang="zh">「杏林在線」精選醫學專題, 邀請醫生討論及分析各類型醫學報告。</desc>
   </programme>
   <programme start="20261220160000 +0800" stop="20261220161600 +0800" channel="nowNews.hk">
@@ -134338,7 +134548,7 @@
     <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
   </programme>
   <programme start="20261220161600 +0800" stop="20261220162400 +0800" channel="nowNews.hk">
-    <title lang="zh">杏林在線 -20261214</title>
+    <title lang="zh">杏林在線</title>
     <desc lang="zh">「杏林在線」精選醫學專題, 邀請醫生討論及分析各類型醫學報告。</desc>
   </programme>
   <programme start="20261220162400 +0800" stop="20261220163000 +0800" channel="nowNews.hk">
@@ -134350,7 +134560,7 @@
     <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
   </programme>
   <programme start="20261220164600 +0800" stop="20261220170000 +0800" channel="nowNews.hk">
-    <title lang="zh">杏林在線 -20261218</title>
+    <title lang="zh">杏林在線</title>
     <desc lang="zh">「杏林在線」精選醫學專題, 邀請醫生討論及分析各類型醫學報告。</desc>
   </programme>
   <programme start="20261220170000 +0800" stop="20261220172400 +0800" channel="nowNews.hk">
@@ -137704,6 +137914,30 @@
   <programme start="20261226223500 +0800" stop="20261227000500 +0800" channel="PopC.hk">
     <title lang="zh">幻術先生</title>
     <desc lang="zh">民國初年,水派幻術師裴靜之為搶奪法寶大開殺戒,最終被火派幻術師空空封印,之後空空帶著一孤兒卓非凡離開。二十年後,裴解開封印想再次奪寶,將空空殺害。空空死前將自己撫養的卓託付給落霞飛學習火術。卓發誓要為..</desc>
+  </programme>
+  <programme start="20261220000000 +0800" stop="20261220003000 +0800" channel="nowDirect.hk">
+    <title lang="zh">杏林在線</title>
+  </programme>
+  <programme start="20261220003000 +0800" stop="20261220010000 +0800" channel="nowDirect.hk">
+    <title lang="zh">一周睇樓團</title>
+  </programme>
+  <programme start="20261220010000 +0800" stop="20261220030000 +0800" channel="nowDirect.hk">
+    <title lang="zh">隨時直播各類時事新聞及記者會</title>
+  </programme>
+  <programme start="20261220030000 +0800" stop="20261220033000 +0800" channel="nowDirect.hk">
+    <title lang="zh">大鳴大放 第1集</title>
+  </programme>
+  <programme start="20261220033000 +0800" stop="20261220040000 +0800" channel="nowDirect.hk">
+    <title lang="zh">杏林在線</title>
+  </programme>
+  <programme start="20261220040000 +0800" stop="20261220043000 +0800" channel="nowDirect.hk">
+    <title lang="zh">一周睇樓團</title>
+  </programme>
+  <programme start="20261220043000 +0800" stop="20261220073000 +0800" channel="nowDirect.hk">
+    <title lang="zh">隨時直播各類時事新聞及記者會</title>
+  </programme>
+  <programme start="20261220073000 +0800" stop="20261220103000 +0800" channel="nowDirect.hk">
+    <title lang="zh">隨時直播各類時事新聞及記者會</title>
   </programme>
   <programme start="20261220103000 +0800" stop="20261220133000 +0800" channel="nowDirect.hk">
     <title lang="zh">隨時直播各類時事新聞及記者會</title>
@@ -187996,6 +188230,30 @@
   <programme start="20261226220000 +0800" stop="20261227000000 +0800" channel="AXN.tw">
     <title lang="zh">台北追緝令</title>
     <desc lang="zh">路克·伊凡斯在片中飾演美國緝毒局探員，來到台北緝捕販毒集團首腦關，意外與15年前情人喬伊重新墜入愛河，展開一場與關的冒險飛車追逐戰。</desc>
+  </programme>
+  <programme start="20261220012500 +0800" stop="20261220032000 +0800" channel="Cinemax.tw">
+    <title lang="zh">幽靈刺客</title>
+    <desc lang="zh">擁有不死之身、人類的靈魂及英雄的胸懷，衛斯理史奈普擔綱演出本片主角：吸血鬼獵人刀鋒戰士。</desc>
+  </programme>
+  <programme start="20261220032000 +0800" stop="20261220044500 +0800" channel="Cinemax.tw">
+    <title lang="zh">保衛奇俠：第二部</title>
+    <desc lang="zh">曾經的英雄跟時間賽跑，得趕緊揭發恐引爆全球核戰的陰謀。</desc>
+  </programme>
+  <programme start="20261220044500 +0800" stop="20261220061500 +0800" channel="Cinemax.tw">
+    <title lang="zh">美國家庭真人show</title>
+    <desc lang="zh">在實境節目還沒大行其道以前的70年代早期，勞德一家人因電視而崛起成為家喻戶曉的明星。</desc>
+  </programme>
+  <programme start="20261220061500 +0800" stop="20261220082000 +0800" channel="Cinemax.tw">
+    <title lang="zh">棒壇雙雄</title>
+    <desc lang="zh">1961年夏天，兩名棒球選手兼摯友爭相挑戰打敗1927年貝比魯斯創下得全壘打紀錄。</desc>
+  </programme>
+  <programme start="20261220082000 +0800" stop="20261220095000 +0800" channel="Cinemax.tw">
+    <title lang="zh">隱名編劇家</title>
+    <desc lang="zh">在好萊塢的黃金年代，頂尖編劇家艾沙考夫曼與銀幕偶像克利佛拜恩原本是一對好朋友。但是1950年代一個名為「HUAC」的組織，在參議員麥卡錫的領導下，展開所謂「政治迫害」的行動，好萊塢開始瀰漫著白色恐怖，人人自危…</desc>
+  </programme>
+  <programme start="20261220095000 +0800" stop="20261220113000 +0800" channel="Cinemax.tw">
+    <title lang="zh">哭泣的漢子</title>
+    <desc lang="zh">曾為牛仔競技明星而如今已過氣的養馬人，接受前老闆委託去墨西哥幫他接回年幼的兒子。</desc>
   </programme>
   <programme start="20261220113000 +0800" stop="20261220133000 +0800" channel="Cinemax.tw">
     <title lang="zh">奪寶奇兵之水晶骷髏國</title>
