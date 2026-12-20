@@ -12,7 +12,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 208
+    "programmeCount": 237
   },
   {
     "id": "CCTV2.cn",
@@ -25,7 +25,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 273
+    "programmeCount": 274
   },
   {
     "id": "CCTV3.cn",
@@ -38,7 +38,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 136
+    "programmeCount": 155
   },
   {
     "id": "CCTV4Asia.cn",
@@ -68,7 +68,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 153
+    "programmeCount": 176
   },
   {
     "id": "CCTV5Plus.cn",
@@ -81,7 +81,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 122
+    "programmeCount": 142
   },
   {
     "id": "CCTV6.cn",
@@ -107,7 +107,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 217
+    "programmeCount": 246
   },
   {
     "id": "CCTV8.cn",
@@ -120,7 +120,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 274
+    "programmeCount": 281
   },
   {
     "id": "CCTV9.cn",
@@ -146,7 +146,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 237
+    "programmeCount": 229
   },
   {
     "id": "CCTV11.cn",
@@ -159,7 +159,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 123
+    "programmeCount": 121
   },
   {
     "id": "CCTV12.cn",
@@ -173,7 +173,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 186
+    "programmeCount": 216
   },
   {
     "id": "CCTV13.cn",
@@ -186,7 +186,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 198
+    "programmeCount": 241
   },
   {
     "id": "CCTV14.cn",
@@ -199,7 +199,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 102
+    "programmeCount": 114
   },
   {
     "id": "CCTV15.cn",
@@ -212,7 +212,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 112
+    "programmeCount": 110
   },
   {
     "id": "CCTV16.cn",
@@ -225,7 +225,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 157
+    "programmeCount": 185
   },
   {
     "id": "CCTV17.cn",
@@ -278,7 +278,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 246
+    "programmeCount": 284
   },
   {
     "id": "CCTV4America.cn",
@@ -293,7 +293,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 248
+    "programmeCount": 291
   },
   {
     "id": "HunanTV.cn",
@@ -660,7 +660,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 196
+    "programmeCount": 197
   },
   {
     "id": "YanbianSatelliteTV.cn",
@@ -764,8 +764,8 @@
       "湖南经视综合"
     ],
     "logo": "",
-    "hasEpg": true,
-    "programmeCount": 1
+    "hasEpg": false,
+    "programmeCount": 0
   },
   {
     "id": "HunanEntertainmentChannel.cn",
@@ -775,8 +775,8 @@
       "湖南娱乐频道"
     ],
     "logo": "",
-    "hasEpg": true,
-    "programmeCount": 1
+    "hasEpg": false,
+    "programmeCount": 0
   },
   {
     "id": "HunanDramaChannel.cn",
@@ -786,8 +786,8 @@
       "湖南电视剧频道"
     ],
     "logo": "",
-    "hasEpg": true,
-    "programmeCount": 1
+    "hasEpg": false,
+    "programmeCount": 0
   },
   {
     "id": "HunanCityChannel.cn",
@@ -864,8 +864,8 @@
       "江苏城市频道"
     ],
     "logo": "",
-    "hasEpg": true,
-    "programmeCount": 1
+    "hasEpg": false,
+    "programmeCount": 0
   },
   {
     "id": "JiangsuVarietyChannel.cn",
@@ -875,8 +875,8 @@
       "江苏综艺频道"
     ],
     "logo": "",
-    "hasEpg": true,
-    "programmeCount": 1
+    "hasEpg": false,
+    "programmeCount": 0
   },
   {
     "id": "JiangsuMovieChannel.cn",
@@ -886,8 +886,8 @@
       "江苏影视剧频道"
     ],
     "logo": "",
-    "hasEpg": true,
-    "programmeCount": 1
+    "hasEpg": false,
+    "programmeCount": 0
   },
   {
     "id": "JiangsuPublicNewsChannel.cn",
@@ -897,8 +897,8 @@
       "江苏公共·新闻"
     ],
     "logo": "",
-    "hasEpg": true,
-    "programmeCount": 1
+    "hasEpg": false,
+    "programmeCount": 0
   },
   {
     "id": "Jade.hk",
@@ -972,7 +972,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 243
+    "programmeCount": 235
   },
   {
     "id": "ViuTVsix.hk",
@@ -1057,7 +1057,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 296
+    "programmeCount": 297
   },
   {
     "id": "PhoenixChineseChannel.hk",
@@ -1358,7 +1358,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 188
+    "programmeCount": 228
   },
   {
     "id": "CCTVTheFirstTheater.cn",
@@ -1369,7 +1369,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 109
+    "programmeCount": 132
   },
   {
     "id": "CNDFilmDiscoveryChannel.cn",
@@ -1391,7 +1391,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 105
+    "programmeCount": 137
   },
   {
     "id": "CCTVStormMusic.cn",
@@ -1402,7 +1402,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 122
+    "programmeCount": 145
   },
   {
     "id": "CCTVStormFootball.cn",
@@ -1413,7 +1413,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 180
+    "programmeCount": 216
   },
   {
     "id": "CCTVBilliards.cn",
@@ -1424,7 +1424,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 123
+    "programmeCount": 142
   },
   {
     "id": "CCTVGolfTennis.cn",
@@ -1435,7 +1435,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 78
+    "programmeCount": 94
   },
   {
     "id": "CCTVNostalgiaTheater.cn",
@@ -1446,7 +1446,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 95
+    "programmeCount": 119
   },
   {
     "id": "CNDFilmOldStoryChannel.cn",
@@ -1468,7 +1468,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 120
+    "programmeCount": 143
   },
   {
     "id": "CCTVWorldGeography.cn",
@@ -1479,7 +1479,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 226
+    "programmeCount": 272
   },
   {
     "id": "CCTVHealth.cn",
@@ -1490,7 +1490,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 217
+    "programmeCount": 256
   },
   {
     "id": "CCTVTVGuide.cn",
@@ -1501,7 +1501,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 628
+    "programmeCount": 754
   },
   {
     "id": "CGTN.cn",
@@ -1519,7 +1519,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 261
+    "programmeCount": 248
   },
   {
     "id": "CGTNDocumentary.cn",
@@ -1579,7 +1579,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 129
+    "programmeCount": 258
   },
   {
     "id": "哈哈炫动.cn",
@@ -1608,7 +1608,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 84
+    "programmeCount": 98
   },
   {
     "id": "求索纪录.cn",
@@ -1654,8 +1654,8 @@
       "五星体育频道"
     ],
     "logo": "https://www.tvsou.com/media/f/3758760354d6/zm48-24",
-    "hasEpg": true,
-    "programmeCount": 1
+    "hasEpg": false,
+    "programmeCount": 0
   },
   {
     "id": "魅力足球.cn",
@@ -1727,7 +1727,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 39
+    "programmeCount": 71
   },
   {
     "id": "金色学堂.cn",
@@ -1806,7 +1806,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 340
+    "programmeCount": 333
   },
   {
     "id": "nowBusinessNewsChannel.hk",
@@ -1838,7 +1838,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 92
+    "programmeCount": 88
   },
   {
     "id": "ROCKAction.sg",
@@ -2609,7 +2609,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 92
+    "programmeCount": 89
   },
   {
     "id": "DAZN1.uk",
@@ -2785,7 +2785,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 70
+    "programmeCount": 140
   },
   {
     "id": "DaAi2.tw",
@@ -2980,8 +2980,8 @@
     "group": "local",
     "aliases": [],
     "logo": "",
-    "hasEpg": true,
-    "programmeCount": 1
+    "hasEpg": false,
+    "programmeCount": 0
   },
   {
     "id": "GoldenEagleDocumentary.cn",
@@ -2990,7 +2990,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 43
+    "programmeCount": 86
   },
   {
     "id": "快乐垂钓.cn",
@@ -3008,7 +3008,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 30
+    "programmeCount": 52
   },
   {
     "id": "GuangdongNewsChannel.cn",
@@ -3025,8 +3025,8 @@
     "group": "local",
     "aliases": [],
     "logo": "",
-    "hasEpg": true,
-    "programmeCount": 1
+    "hasEpg": false,
+    "programmeCount": 0
   },
   {
     "id": "广州新闻.cn",
@@ -3111,7 +3111,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 15
+    "programmeCount": 29
   },
   {
     "id": "HBO电影.tw",
