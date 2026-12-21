@@ -753,7 +753,7 @@
     ],
     "logo": "http://oss.cztv.com/ucc/20200123/ad3c07c7910e475a8631e4cff5a9431c.png",
     "hasEpg": true,
-    "programmeCount": 72
+    "programmeCount": 147
   },
   {
     "id": "HunanEconomyChannel.cn",
@@ -821,7 +821,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 88
+    "programmeCount": 207
   },
   {
     "id": "ZhejiangMinshengLeisure.cn",
@@ -832,7 +832,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 112
+    "programmeCount": 224
   },
   {
     "id": "ZhejiangFilmEntertainmentChannel.cn",
@@ -854,7 +854,7 @@
     ],
     "logo": "http://oss.cztv.com/ucc/20200123/312d8aea2f2a4f678b084d2bd8dbcb05.png",
     "hasEpg": true,
-    "programmeCount": 161
+    "programmeCount": 353
   },
   {
     "id": "JiangsuCityChannel.cn",
@@ -911,7 +911,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 307
+    "programmeCount": 306
   },
   {
     "id": "Pearl.hk",
@@ -936,7 +936,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 339
+    "programmeCount": 376
   },
   {
     "id": "GoldenJade.hk",
@@ -960,7 +960,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 249
+    "programmeCount": 248
   },
   {
     "id": "ViuTV.hk",
@@ -972,7 +972,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 227
+    "programmeCount": 244
   },
   {
     "id": "ViuTVsix.hk",
@@ -984,7 +984,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 234
+    "programmeCount": 235
   },
   {
     "id": "RTHKTV31.hk",
@@ -1510,7 +1510,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 320
+    "programmeCount": 323
   },
   {
     "id": "CGTNFrench.cn",
@@ -1794,7 +1794,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 205
+    "programmeCount": 226
   },
   {
     "id": "nowNews.hk",
@@ -1806,7 +1806,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 336
+    "programmeCount": 357
   },
   {
     "id": "nowBusinessNewsChannel.hk",
@@ -1827,7 +1827,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 107
+    "programmeCount": 120
   },
   {
     "id": "nowDirect.hk",
@@ -1838,7 +1838,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 86
+    "programmeCount": 94
   },
   {
     "id": "ROCKAction.sg",
@@ -1849,7 +1849,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 85
+    "programmeCount": 95
   },
   {
     "id": "Thrill.hk",
@@ -1858,7 +1858,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 103
+    "programmeCount": 115
   },
   {
     "id": "ChineseOperaChannel.hk",
@@ -1869,7 +1869,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 724
+    "programmeCount": 790
   },
   {
     "id": "黄金华剧台.hk",
@@ -1880,7 +1880,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 174
+    "programmeCount": 196
   },
   {
     "id": "MeiAhMovieChannel.hk",
@@ -1891,7 +1891,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 103
+    "programmeCount": 104
   },
   {
     "id": "ZooMoo.sg",
@@ -1900,7 +1900,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 783
+    "programmeCount": 848
   },
   {
     "id": "TVBSEntertainmentChannel.tw",
@@ -2408,7 +2408,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 91
+    "programmeCount": 102
   },
   {
     "id": "Catchplay电影.tw",
@@ -2609,7 +2609,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 85
+    "programmeCount": 91
   },
   {
     "id": "DAZN1.uk",
@@ -2917,7 +2917,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 136
+    "programmeCount": 138
   },
   {
     "id": "爱尔达体育Ⅲ.tw",
@@ -2950,7 +2950,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 92
+    "programmeCount": 94
   },
   {
     "id": "爱尔达娱乐.tw",
