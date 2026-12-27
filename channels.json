@@ -526,7 +526,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 255
+    "programmeCount": 254
   },
   {
     "id": "FujianSatelliteTV.cn",
@@ -753,7 +753,7 @@
     ],
     "logo": "http://oss.cztv.com/ucc/20200123/ad3c07c7910e475a8631e4cff5a9431c.png",
     "hasEpg": true,
-    "programmeCount": 72
+    "programmeCount": 144
   },
   {
     "id": "HunanEconomyChannel.cn",
@@ -821,7 +821,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 24
+    "programmeCount": 141
   },
   {
     "id": "ZhejiangMinshengLeisure.cn",
@@ -832,7 +832,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 112
+    "programmeCount": 224
   },
   {
     "id": "ZhejiangFilmEntertainmentChannel.cn",
@@ -854,7 +854,7 @@
     ],
     "logo": "http://oss.cztv.com/ucc/20200123/312d8aea2f2a4f678b084d2bd8dbcb05.png",
     "hasEpg": true,
-    "programmeCount": 171
+    "programmeCount": 347
   },
   {
     "id": "JiangsuCityChannel.cn",
@@ -972,7 +972,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 217
+    "programmeCount": 235
   },
   {
     "id": "ViuTVsix.hk",
@@ -1468,7 +1468,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 167
+    "programmeCount": 168
   },
   {
     "id": "CCTVWorldGeography.cn",
@@ -1479,7 +1479,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 301
+    "programmeCount": 318
   },
   {
     "id": "CCTVHealth.cn",
@@ -1709,7 +1709,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 335
+    "programmeCount": 332
   },
   {
     "id": "ChannelLaw.cn",
@@ -1772,7 +1772,7 @@
     "aliases": [],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 106
+    "programmeCount": 105
   },
   {
     "id": "EntertainmentNews.hk",
@@ -1806,7 +1806,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 349
+    "programmeCount": 371
   },
   {
     "id": "nowBusinessNewsChannel.hk",
@@ -1838,7 +1838,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 79
+    "programmeCount": 87
   },
   {
     "id": "ROCKAction.sg",
@@ -2243,7 +2243,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 109
+    "programmeCount": 108
   },
   {
     "id": "台视综合.tw",
@@ -2609,7 +2609,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 87
+    "programmeCount": 83
   },
   {
     "id": "DAZN1.uk",
@@ -2862,7 +2862,7 @@
     ],
     "logo": "",
     "hasEpg": true,
-    "programmeCount": 125
+    "programmeCount": 124
   },
   {
     "id": "HBO强档巨献.tw",
