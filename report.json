@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T05:23:26.742Z",
+  "generatedAt": "2027-01-02T13:16:20.543Z",
   "days": 7,
   "dayList": [
     "20270102",
@@ -15,8 +15,8 @@
   "channelsEmpty": 9,
   "channelsFull": 239,
   "channelsPartial": 40,
-  "programmesTotal": 59693,
-  "programmesWithDesc": 34816,
+  "programmesTotal": 60189,
+  "programmesWithDesc": 34852,
   "descCoverage": 58,
   "dateRange": [
     "20270102",
@@ -27,11 +27,11 @@
     "tvmao": 24,
     "cztv": 3,
     "webncode": 15,
-    "mod": 22,
     "litv": 12,
+    "mod": 22,
     "fengshows": 1,
-    "nowplayer": 4,
     "tdm": 6,
+    "nowplayer": 4,
     "tvsou": 2,
     "elta": 4
   },
@@ -3458,7 +3458,7 @@
       "before": 1,
       "after": 7,
       "sources": [
-        "tvmao:CCTV-CCTVAMERICAS+244"
+        "tvmao:CCTV-CCTVAMERICAS+243"
       ]
     },
     {
@@ -3466,7 +3466,7 @@
       "before": 1,
       "after": 7,
       "sources": [
-        "tvmao:CCTV-CCTVEUROPE+241"
+        "tvmao:CCTV-CCTVEUROPE+240"
       ]
     },
     {
@@ -3478,11 +3478,11 @@
       ]
     },
     {
-      "id": "KangbaSatelliteTV.cn",
-      "before": 2,
-      "after": 7,
+      "id": "ZhejiangEconomicChannel.cn",
+      "before": 1,
+      "after": 2,
       "sources": [
-        "tvmao:KAMBA-TV+220"
+        "cztv:103+116"
       ]
     },
     {
@@ -3494,11 +3494,27 @@
       ]
     },
     {
+      "id": "HaixiaSatelliteTV.cn",
+      "before": 2,
+      "after": 7,
+      "sources": [
+        "tvmao:HXTV+195"
+      ]
+    },
+    {
       "id": "HuangheSatelliteTV.cn",
       "before": 2,
       "after": 7,
       "sources": [
         "tvmao:HHWS+100"
+      ]
+    },
+    {
+      "id": "KangbaSatelliteTV.cn",
+      "before": 2,
+      "after": 7,
+      "sources": [
+        "tvmao:KAMBA-TV+220"
       ]
     },
     {
@@ -3518,19 +3534,19 @@
       ]
     },
     {
-      "id": "HaixiaSatelliteTV.cn",
-      "before": 2,
-      "after": 7,
-      "sources": [
-        "tvmao:HXTV+195"
-      ]
-    },
-    {
       "id": "CCTVStormTheater.cn",
       "before": 1,
       "after": 7,
       "sources": [
         "tvmao:CCTVPAYFEE-CCTVPAYFEE4+125"
+      ]
+    },
+    {
+      "id": "ViuTV.hk",
+      "before": 6,
+      "after": 7,
+      "sources": [
+        "epgpw:565569+28"
       ]
     },
     {
@@ -3542,19 +3558,19 @@
       ]
     },
     {
-      "id": "CCTVTVGuide.cn",
-      "before": 1,
-      "after": 7,
-      "sources": [
-        "tvmao:CCTVPAYFEE-CCTVPAYFEE6+745"
-      ]
-    },
-    {
       "id": "CCTVHealth.cn",
       "before": 1,
       "after": 7,
       "sources": [
         "tvmao:SITV13+261"
+      ]
+    },
+    {
+      "id": "CCTVTVGuide.cn",
+      "before": 1,
+      "after": 7,
+      "sources": [
+        "tvmao:CCTVPAYFEE-CCTVPAYFEE6+745"
       ]
     },
     {
@@ -3570,15 +3586,7 @@
       "before": 1,
       "after": 7,
       "sources": [
-        "tvmao:BTV10+351"
-      ]
-    },
-    {
-      "id": "GameChannel.cn",
-      "before": 1,
-      "after": 7,
-      "sources": [
-        "tvmao:SITV-GAME+239"
+        "tvmao:BTV10+354"
       ]
     },
     {
@@ -3598,19 +3606,19 @@
       ]
     },
     {
+      "id": "GameChannel.cn",
+      "before": 1,
+      "after": 7,
+      "sources": [
+        "tvmao:SITV-GAME+239"
+      ]
+    },
+    {
       "id": "乐游.cn",
       "before": 1,
       "after": 7,
       "sources": [
         "tvmao:SITV-DOCUMENTARY+381"
-      ]
-    },
-    {
-      "id": "CNDFilmDiscoveryChannel.cn",
-      "before": 0,
-      "after": 7,
-      "sources": [
-        "tvmao:CCTVPAYFEE-CCTVFXZL+359"
       ]
     },
     {
@@ -3622,11 +3630,27 @@
       ]
     },
     {
+      "id": "CNDFilmDiscoveryChannel.cn",
+      "before": 0,
+      "after": 7,
+      "sources": [
+        "tvmao:CCTVPAYFEE-CCTVFXZL+359"
+      ]
+    },
+    {
       "id": "CHCHomeTheater.cn",
       "before": 1,
       "after": 7,
       "sources": [
         "tvmao:CHC-CHC2+148"
+      ]
+    },
+    {
+      "id": "nowDirect.hk",
+      "before": 6,
+      "after": 7,
+      "sources": [
+        "epgpw:410343+8"
       ]
     },
     {
@@ -3652,18 +3676,34 @@
       "sources": [
         "mod:207+9"
       ]
+    },
+    {
+      "id": "nowNews.hk",
+      "before": 6,
+      "after": 7,
+      "sources": [
+        "epgpw:410344+53"
+      ]
+    },
+    {
+      "id": "Cinemax.tw",
+      "before": 6,
+      "after": 7,
+      "sources": [
+        "epgpw:410281+10"
+      ]
     }
   ],
   "descStats": {
-    "realCoverage": 58.3,
-    "realCount": 34816,
-    "totalCount": 59693,
+    "realCoverage": 57.9,
+    "realCount": 34852,
+    "totalCount": 60189,
     "echoCount": 475,
     "titles": 919,
-    "filled": 18382,
+    "filled": 18372,
     "z51": {
-      "channels": 151,
-      "filled": 14514,
+      "channels": 152,
+      "filled": 14502,
       "packs": [
         {
           "key": "e1",
@@ -3865,10 +3905,10 @@
           "id": "CCTV4Europe.cn",
           "name": "CCTV4EUO",
           "status": "ok",
-          "mine": 68,
+          "mine": 64,
           "key": "e1:22",
-          "inter": 34,
-          "rate": 0.5
+          "inter": 26,
+          "rate": 0.40625
         },
         {
           "id": "CCTV4America.cn",
@@ -4234,7 +4274,7 @@
           "id": "ZhejiangInternationalChannel.cn",
           "name": "浙江国际",
           "status": "none",
-          "mine": 26
+          "mine": 45
         },
         {
           "id": "HunanEconomyChannel.cn",
@@ -4267,19 +4307,19 @@
           "id": "ZhejiangEconomicChannel.cn",
           "name": "浙江经视",
           "status": "none",
-          "mine": 1
+          "mine": 57
         },
         {
           "id": "ZhejiangMinshengLeisure.cn",
           "name": "浙江民生休闲",
           "status": "none",
-          "mine": 70
+          "mine": 74
         },
         {
           "id": "ZhejiangChildrensChannel.cn",
           "name": "浙江少儿",
           "status": "none",
-          "mine": 52
+          "mine": 76
         },
         {
           "id": "JiangsuCityChannel.cn",
@@ -4363,10 +4403,10 @@
           "id": "ViuTV.hk",
           "name": "ViuTV",
           "status": "weak",
-          "mine": 162,
+          "mine": 175,
           "key": "e2:187",
-          "inter": 5,
-          "rate": 0.030864197530864196
+          "inter": 7,
+          "rate": 0.04
         },
         {
           "id": "ViuTVsix.hk",
@@ -4777,10 +4817,10 @@
           "id": "BRTVKakuChildrensChannel.cn",
           "name": "卡酷动画",
           "status": "ok",
-          "mine": 28,
+          "mine": 30,
           "key": "e1:67",
           "inter": 17,
-          "rate": 0.6071428571428571
+          "rate": 0.5666666666666667
         },
         {
           "id": "GoldenEagleCartoon.cn",
@@ -4948,10 +4988,10 @@
           "id": "CHCAction.cn",
           "name": "CHC动作电影",
           "status": "ok",
-          "mine": 92,
+          "mine": 91,
           "key": "e1:1643",
-          "inter": 29,
-          "rate": 0.31521739130434784
+          "inter": 28,
+          "rate": 0.3076923076923077
         },
         {
           "id": "CHCHomeTheater.cn",
@@ -4987,10 +5027,10 @@
           "id": "nowNews.hk",
           "name": "now财经台",
           "status": "ok",
-          "mine": 60,
+          "mine": 63,
           "key": "e2:164",
           "inter": 12,
-          "rate": 0.2
+          "rate": 0.19047619047619047
         },
         {
           "id": "nowBusinessNewsChannel.hk",
@@ -5581,10 +5621,10 @@
           "id": "Cinemax.tw",
           "name": "CINEMAX",
           "status": "ok",
-          "mine": 52,
+          "mine": 56,
           "key": "e2:1511",
-          "inter": 19,
-          "rate": 0.36538461538461536
+          "inter": 23,
+          "rate": 0.4107142857142857
         },
         {
           "id": "DAZN1.uk",
@@ -6118,15 +6158,15 @@
           "rate": 0.3211009174311927
         },
         "CCTV4Europe.cn": {
-          "filled": 211,
+          "filled": 202,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:22(CCTV4EUO)",
-          "inter": 34,
-          "rate": 0.5
+          "inter": 26,
+          "rate": 0.40625
         },
         "CCTV4America.cn": {
-          "filled": 224,
+          "filled": 223,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:23(CCTV4AME)",
@@ -6550,7 +6590,7 @@
           "rate": 0.4
         },
         "CGTN.cn": {
-          "filled": 194,
+          "filled": 192,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:20(CGTN)",
@@ -6590,12 +6630,12 @@
           "rate": 0.4230769230769231
         },
         "BRTVKakuChildrensChannel.cn": {
-          "filled": 324,
+          "filled": 325,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:67(卡酷动画)",
           "inter": 17,
-          "rate": 0.6071428571428571
+          "rate": 0.5666666666666667
         },
         "GoldenEagleCartoon.cn": {
           "filled": 116,
@@ -6662,7 +6702,7 @@
           "rate": 0.7272727272727273
         },
         "CityTheaterChannel.cn": {
-          "filled": 141,
+          "filled": 138,
           "before": 0,
           "stage": "channel",
           "source": "e1:1282(都市剧场)",
@@ -6690,8 +6730,8 @@
           "before": 0,
           "stage": "channel+global",
           "source": "e1:1643(CHC动作电影)",
-          "inter": 29,
-          "rate": 0.31521739130434784
+          "inter": 28,
+          "rate": 0.3076923076923077
         },
         "CHCHomeTheater.cn": {
           "filled": 91,
@@ -6702,7 +6742,7 @@
           "rate": 0.23943661971830985
         },
         "CHCFansMovieChannel.cn": {
-          "filled": 42,
+          "filled": 41,
           "before": 0,
           "stage": "channel+global",
           "source": "e1:1969(CHC影迷电影)",
@@ -6726,7 +6766,7 @@
           "rate": 0.6923076923076923
         },
         "GlobalNews.tw": {
-          "filled": 153,
+          "filled": 151,
           "before": 0,
           "stage": "channel",
           "source": "e2:1591(寰宇新闻)",
@@ -6848,7 +6888,7 @@
           "source": "全局索引"
         },
         "ZhejiangInternationalChannel.cn": {
-          "filled": 3,
+          "filled": 7,
           "before": 0,
           "stage": "global",
           "source": "全局索引"
@@ -6861,6 +6901,12 @@
         },
         "TVBNewsChannel.hk": {
           "filled": 12,
+          "before": 0,
+          "stage": "global",
+          "source": "全局索引"
+        },
+        "ViuTV.hk": {
+          "filled": 1,
           "before": 0,
           "stage": "global",
           "source": "全局索引"
@@ -7106,8 +7152,8 @@
           "source": "e1:20"
         }
       },
-      "coverageBefore": 27.5,
-      "coverageAfter": 51.9
+      "coverageBefore": 27.4,
+      "coverageAfter": 51.5
     },
     "tvmao": {
       "titles": 919,
@@ -7117,11 +7163,11 @@
       "channels": 255,
       "aligned": 85,
       "globalTitles": 4001,
-      "filled": 1870,
-      "filledByChannel": 1665,
+      "filled": 1872,
+      "filledByChannel": 1667,
       "filledByGlobal": 205,
       "skippedCrossRegion": 26,
-      "promoRemoved": 712,
+      "promoRemoved": 1098,
       "dates": [
         {
           "ymd": "20270102"
@@ -7258,13 +7304,13 @@
           "id": "CCTV4Europe.cn",
           "name": "CCTV-4 欧洲",
           "status": "none",
-          "mine": 132
+          "mine": 128
         },
         {
           "id": "CCTV4America.cn",
           "name": "CCTV-4 美洲",
           "status": "none",
-          "mine": 119
+          "mine": 117
         },
         {
           "id": "HunanTV.cn",
@@ -7510,7 +7556,7 @@
           "id": "ZhejiangInternationalChannel.cn",
           "name": "浙江国际",
           "status": "none",
-          "mine": 28
+          "mine": 51
         },
         {
           "id": "HunanEconomyChannel.cn",
@@ -7534,19 +7580,19 @@
           "id": "ZhejiangEconomicChannel.cn",
           "name": "浙江经视",
           "status": "none",
-          "mine": 1
+          "mine": 67
         },
         {
           "id": "ZhejiangMinshengLeisure.cn",
           "name": "浙江民生休闲",
           "status": "none",
-          "mine": 77
+          "mine": 92
         },
         {
           "id": "ZhejiangChildrensChannel.cn",
           "name": "浙江少儿",
           "status": "none",
-          "mine": 72
+          "mine": 119
         },
         {
           "id": "JiangsuCityChannel.cn",
@@ -7614,7 +7660,7 @@
           "id": "ViuTV.hk",
           "name": "ViuTV",
           "status": "none",
-          "mine": 162
+          "mine": 175
         },
         {
           "id": "ViuTVsix.hk",
@@ -7986,7 +8032,7 @@
           "id": "BRTVKakuChildrensChannel.cn",
           "name": "卡酷少儿",
           "status": "none",
-          "mine": 36
+          "mine": 38
         },
         {
           "id": "GoldenEagleCartoon.cn",
@@ -8106,7 +8152,7 @@
           "id": "CHCAction.cn",
           "name": "CHC动作电影",
           "status": "none",
-          "mine": 93
+          "mine": 92
         },
         {
           "id": "CHCHomeTheater.cn",
@@ -8136,7 +8182,7 @@
           "id": "nowNews.hk",
           "name": "NOW新闻",
           "status": "none",
-          "mine": 39
+          "mine": 42
         },
         {
           "id": "nowBusinessNewsChannel.hk",
@@ -8715,8 +8761,8 @@
           "mine": 1440,
           "nameEq": true,
           "channelId": "2219",
-          "inter": 326,
-          "rate": 0.2263888888888889
+          "inter": 594,
+          "rate": 0.4125
         },
         {
           "id": "DreamWorks梦工厂动画.tw",
@@ -8764,11 +8810,11 @@
           "id": "Cinemax.tw",
           "name": "CINEMAX HD",
           "status": "ok",
-          "mine": 53,
+          "mine": 57,
           "nameEq": true,
           "channelId": "70",
-          "inter": 5,
-          "rate": 0.09433962264150944
+          "inter": 6,
+          "rate": 0.10526315789473684
         },
         {
           "id": "DAZN1.uk",
@@ -9278,7 +9324,7 @@
           "id": "GlobalNews.tw",
           "name": "寰宇新闻",
           "channelId": "307",
-          "filled": 15
+          "filled": 17
         },
         {
           "id": "mnews.tw",
@@ -9566,13 +9612,13 @@
           "id": "CCTV4Europe.cn",
           "name": "CCTV-4 欧洲",
           "status": "none",
-          "mine": 132
+          "mine": 128
         },
         {
           "id": "CCTV4America.cn",
           "name": "CCTV-4 美洲",
           "status": "none",
-          "mine": 119
+          "mine": 117
         },
         {
           "id": "HunanTV.cn",
@@ -9818,7 +9864,7 @@
           "id": "ZhejiangInternationalChannel.cn",
           "name": "浙江国际",
           "status": "none",
-          "mine": 28
+          "mine": 51
         },
         {
           "id": "HunanEconomyChannel.cn",
@@ -9842,19 +9888,19 @@
           "id": "ZhejiangEconomicChannel.cn",
           "name": "浙江经视",
           "status": "none",
-          "mine": 1
+          "mine": 67
         },
         {
           "id": "ZhejiangMinshengLeisure.cn",
           "name": "浙江民生休闲",
           "status": "none",
-          "mine": 77
+          "mine": 92
         },
         {
           "id": "ZhejiangChildrensChannel.cn",
           "name": "浙江少儿",
           "status": "none",
-          "mine": 72
+          "mine": 119
         },
         {
           "id": "JiangsuCityChannel.cn",
@@ -9914,7 +9960,7 @@
           "id": "ViuTV.hk",
           "name": "ViuTV",
           "status": "none",
-          "mine": 162
+          "mine": 175
         },
         {
           "id": "ViuTVsix.hk",
@@ -10279,7 +10325,7 @@
           "id": "BRTVKakuChildrensChannel.cn",
           "name": "卡酷少儿",
           "status": "none",
-          "mine": 36
+          "mine": 38
         },
         {
           "id": "GoldenEagleCartoon.cn",
@@ -10399,12 +10445,12 @@
           "id": "CHCAction.cn",
           "name": "龍華經典台",
           "status": "name-mismatch",
-          "mine": 93,
+          "mine": 92,
           "nameEq": false,
           "related": false,
           "channelId": "litv-xinchuang21",
           "inter": 2,
-          "rate": 0.021505376344086023
+          "rate": 0.021739130434782608
         },
         {
           "id": "CHCHomeTheater.cn",
@@ -10439,7 +10485,7 @@
           "id": "nowNews.hk",
           "name": "NOW新闻",
           "status": "none",
-          "mine": 39
+          "mine": 42
         },
         {
           "id": "nowBusinessNewsChannel.hk",
@@ -10901,7 +10947,7 @@
           "channelId": "litv-xinchuang21",
           "inter": 38,
           "rate": 0.6229508196721312,
-          "descCount": 43
+          "descCount": 42
         },
         {
           "id": "龙华偶像.tw",
@@ -10961,9 +11007,9 @@
           "mine": 91,
           "nameEq": true,
           "channelId": "4gtv-4gtv061",
-          "inter": 32,
-          "rate": 0.3516483516483517,
-          "descCount": 17
+          "inter": 31,
+          "rate": 0.34065934065934067,
+          "descCount": 16
         },
         {
           "id": "龙华电影.tw",
@@ -10974,7 +11020,7 @@
           "channelId": "litv-xinchuang03",
           "inter": 41,
           "rate": 0.6119402985074627,
-          "descCount": 51
+          "descCount": 50
         },
         {
           "id": "龙华洋片.tw",
@@ -11005,9 +11051,9 @@
           "mine": 81,
           "nameEq": true,
           "channelId": "4gtv-4gtv055",
-          "inter": 24,
-          "rate": 0.2962962962962963,
-          "descCount": 26
+          "inter": 23,
+          "rate": 0.2839506172839506,
+          "descCount": 25
         },
         {
           "id": "靖天戏剧.tw",
@@ -11088,7 +11134,7 @@
           "id": "Cinemax.tw",
           "name": "Cinemax",
           "status": "none",
-          "mine": 53
+          "mine": 57
         },
         {
           "id": "DAZN1.uk",
@@ -12338,21 +12384,21 @@
         "CCTV4欧洲"
       ],
       "logo": "",
-      "count": 286,
+      "count": 285,
       "days": 7,
       "perDay": {
         "20270102": 45,
-        "20270103": 38,
+        "20270103": 37,
         "20270104": 38,
         "20270105": 38,
         "20270106": 42,
         "20270107": 42,
         "20270108": 43
       },
-      "withDesc": 211,
-      "descRate": 74,
+      "withDesc": 202,
+      "descRate": 71,
       "withCategory": 0,
-      "uniqTitles": 132,
+      "uniqTitles": 128,
       "first": "20270102000000 +0800",
       "last": "20270109000000 +0800",
       "usedSource": "epgpw:539832(CCTV4欧洲)",
@@ -12387,21 +12433,21 @@
         "CCTV4美洲"
       ],
       "logo": "",
-      "count": 288,
+      "count": 287,
       "days": 7,
       "perDay": {
         "20270102": 44,
-        "20270103": 43,
+        "20270103": 42,
         "20270104": 40,
         "20270105": 37,
         "20270106": 39,
         "20270107": 42,
         "20270108": 43
       },
-      "withDesc": 224,
+      "withDesc": 223,
       "descRate": 78,
       "withCategory": 0,
-      "uniqTitles": 119,
+      "uniqTitles": 117,
       "first": "20270102000000 +0800",
       "last": "20270109000000 +0800",
       "usedSource": "epgpw:539751(CCTV4美洲)",
@@ -13952,23 +13998,23 @@
         "浙江国际频道"
       ],
       "logo": "http://oss.cztv.com/ucc/20200123/ad3c07c7910e475a8631e4cff5a9431c.png",
-      "count": 81,
-      "days": 1,
+      "count": 153,
+      "days": 2,
       "perDay": {
         "20270102": 81,
-        "20270103": 0,
+        "20270103": 72,
         "20270104": 0,
         "20270105": 0,
         "20270106": 0,
         "20270107": 0,
         "20270108": 0
       },
-      "withDesc": 3,
-      "descRate": 4,
+      "withDesc": 7,
+      "descRate": 5,
       "withCategory": 0,
-      "uniqTitles": 28,
+      "uniqTitles": 52,
       "first": "20270102000000 +0800",
-      "last": "20270103000000 +0800",
+      "last": "20270104000000 +0800",
       "usedSource": "cztv:110(浙江国际)",
       "matchConfidence": "exact",
       "matchedSourceName": "浙江国际",
@@ -14144,11 +14190,11 @@
         "浙江经济频道"
       ],
       "logo": "",
-      "count": 24,
-      "days": 1,
+      "count": 140,
+      "days": 2,
       "perDay": {
         "20270102": 24,
-        "20270103": 0,
+        "20270103": 116,
         "20270104": 0,
         "20270105": 0,
         "20270106": 0,
@@ -14158,9 +14204,9 @@
       "withDesc": 0,
       "descRate": 0,
       "withCategory": 0,
-      "uniqTitles": 1,
+      "uniqTitles": 69,
       "first": "20270102000000 +0800",
-      "last": "20270103000000 +0800",
+      "last": "20270104000000 +0800",
       "usedSource": "epgpw:539780(浙江经视)",
       "matchConfidence": "exact",
       "matchedSourceName": "浙江经视",
@@ -14178,11 +14224,11 @@
         "浙江民生"
       ],
       "logo": "",
-      "count": 111,
-      "days": 1,
+      "count": 222,
+      "days": 2,
       "perDay": {
         "20270102": 111,
-        "20270103": 0,
+        "20270103": 111,
         "20270104": 0,
         "20270105": 0,
         "20270106": 0,
@@ -14192,9 +14238,9 @@
       "withDesc": 0,
       "descRate": 0,
       "withCategory": 0,
-      "uniqTitles": 84,
+      "uniqTitles": 150,
       "first": "20270102000000 +0800",
-      "last": "20270103000000 +0800",
+      "last": "20270104000000 +0800",
       "usedSource": "cztv:106(浙江民生休闲)",
       "matchConfidence": "override",
       "matchedSourceName": "浙江民生",
@@ -14243,11 +14289,11 @@
         "浙江少儿频道"
       ],
       "logo": "http://oss.cztv.com/ucc/20200123/312d8aea2f2a4f678b084d2bd8dbcb05.png",
-      "count": 156,
-      "days": 1,
+      "count": 307,
+      "days": 2,
       "perDay": {
         "20270102": 156,
-        "20270103": 0,
+        "20270103": 151,
         "20270104": 0,
         "20270105": 0,
         "20270106": 0,
@@ -14257,9 +14303,9 @@
       "withDesc": 0,
       "descRate": 0,
       "withCategory": 0,
-      "uniqTitles": 72,
+      "uniqTitles": 119,
       "first": "20270102000000 +0800",
-      "last": "20270103000043 +0800",
+      "last": "20270104000000 +0800",
       "usedSource": "cztv:108(浙江少儿频道)",
       "matchConfidence": "exact",
       "matchedSourceName": "浙江少儿频道",
@@ -14573,10 +14619,10 @@
         "ViuTV99"
       ],
       "logo": "",
-      "count": 240,
+      "count": 253,
       "days": 7,
       "perDay": {
-        "20270102": 18,
+        "20270102": 31,
         "20270103": 41,
         "20270104": 37,
         "20270105": 36,
@@ -14584,11 +14630,11 @@
         "20270107": 36,
         "20270108": 36
       },
-      "withDesc": 175,
-      "descRate": 73,
+      "withDesc": 186,
+      "descRate": 74,
       "withCategory": 0,
-      "uniqTitles": 162,
-      "first": "20270102123000 +0800",
+      "uniqTitles": 175,
+      "first": "20270102000000 +0800",
       "last": "20270109003000 +0800",
       "usedSource": "nowplayer:099(ViuTV)",
       "matchConfidence": "exact",
@@ -14625,7 +14671,7 @@
       "withCategory": 0,
       "uniqTitles": 121,
       "first": "20270102001000 +0800",
-      "last": "20270109000000 +0800",
+      "last": "20270109002500 +0800",
       "usedSource": "webncode:viutv_96(ViuTVsix)",
       "matchConfidence": "exact",
       "matchedSourceName": "ViuTVsix",
@@ -16129,10 +16175,10 @@
       "group": "cctv",
       "aliases": [],
       "logo": "",
-      "count": 356,
+      "count": 354,
       "days": 7,
       "perDay": {
-        "20270102": 49,
+        "20270102": 47,
         "20270103": 43,
         "20270104": 55,
         "20270105": 54,
@@ -16140,7 +16186,7 @@
         "20270107": 55,
         "20270108": 58
       },
-      "withDesc": 194,
+      "withDesc": 192,
       "descRate": 54,
       "withCategory": 0,
       "uniqTitles": 39,
@@ -16313,7 +16359,7 @@
       "group": "pay",
       "aliases": [],
       "logo": "",
-      "count": 416,
+      "count": 419,
       "days": 7,
       "perDay": {
         "20270102": 65,
@@ -16322,12 +16368,12 @@
         "20270105": 54,
         "20270106": 54,
         "20270107": 60,
-        "20270108": 61
+        "20270108": 64
       },
-      "withDesc": 324,
+      "withDesc": 325,
       "descRate": 78,
       "withCategory": 0,
-      "uniqTitles": 294,
+      "uniqTitles": 296,
       "first": "20270102000400 +0800",
       "last": "20270109000400 +0800",
       "usedSource": "epgpw:539885(卡酷少儿)",
@@ -16632,7 +16678,7 @@
       "withCategory": 0,
       "uniqTitles": 46,
       "first": "20270102011500 +0800",
-      "last": "20270109111000 +0800",
+      "last": "20270109115000 +0800",
       "usedSource": "epgpw:544272(魅力足球)",
       "matchConfidence": "exact",
       "matchedSourceName": "魅力足球",
@@ -16771,10 +16817,10 @@
       "group": "pay",
       "aliases": [],
       "logo": "",
-      "count": 289,
+      "count": 286,
       "days": 7,
       "perDay": {
-        "20270102": 47,
+        "20270102": 44,
         "20270103": 45,
         "20270104": 39,
         "20270105": 31,
@@ -16782,8 +16828,8 @@
         "20270107": 40,
         "20270108": 42
       },
-      "withDesc": 210,
-      "descRate": 73,
+      "withDesc": 207,
+      "descRate": 72,
       "withCategory": 0,
       "uniqTitles": 122,
       "first": "20270102000400 +0800",
@@ -16924,10 +16970,10 @@
       "group": "pay",
       "aliases": [],
       "logo": "",
-      "count": 187,
+      "count": 186,
       "days": 7,
       "perDay": {
-        "20270102": 28,
+        "20270102": 27,
         "20270103": 24,
         "20270104": 27,
         "20270105": 27,
@@ -16938,7 +16984,7 @@
       "withDesc": 106,
       "descRate": 57,
       "withCategory": 0,
-      "uniqTitles": 93,
+      "uniqTitles": 92,
       "first": "20270102011400 +0800",
       "last": "20270109011400 +0800",
       "usedSource": "tvmao:CHC-CHC1(CHC动作电影)",
@@ -16987,10 +17033,10 @@
       "group": "pay",
       "aliases": [],
       "logo": "",
-      "count": 97,
+      "count": 96,
       "days": 7,
       "perDay": {
-        "20270102": 16,
+        "20270102": 15,
         "20270103": 15,
         "20270104": 14,
         "20270105": 13,
@@ -16998,7 +17044,7 @@
         "20270107": 13,
         "20270108": 11
       },
-      "withDesc": 42,
+      "withDesc": 41,
       "descRate": 43,
       "withCategory": 0,
       "uniqTitles": 72,
@@ -17085,10 +17131,10 @@
         "Now新聞"
       ],
       "logo": "",
-      "count": 364,
+      "count": 395,
       "days": 7,
       "perDay": {
-        "20270102": 29,
+        "20270102": 60,
         "20270103": 62,
         "20270104": 60,
         "20270105": 54,
@@ -17096,11 +17142,11 @@
         "20270107": 53,
         "20270108": 53
       },
-      "withDesc": 362,
+      "withDesc": 393,
       "descRate": 99,
       "withCategory": 0,
-      "uniqTitles": 60,
-      "first": "20270102130000 +0800",
+      "uniqTitles": 63,
+      "first": "20270102000000 +0800",
       "last": "20270109000000 +0800",
       "usedSource": "nowplayer:332(Now新聞台)",
       "matchConfidence": "exact",
@@ -17185,10 +17231,10 @@
         "now直播"
       ],
       "logo": "",
-      "count": 83,
+      "count": 87,
       "days": 7,
       "perDay": {
-        "20270102": 8,
+        "20270102": 12,
         "20270103": 19,
         "20270104": 17,
         "20270105": 10,
@@ -17200,7 +17246,7 @@
       "descRate": 0,
       "withCategory": 0,
       "uniqTitles": 8,
-      "first": "20270102120000 +0800",
+      "first": "20270102000000 +0800",
       "last": "20270109000000 +0800",
       "usedSource": "nowplayer:331(Now直播台)",
       "matchConfidence": "exact",
@@ -18336,10 +18382,10 @@
         "民視綜藝台"
       ],
       "logo": "",
-      "count": 101,
+      "count": 100,
       "days": 6,
       "perDay": {
-        "20270102": 13,
+        "20270102": 12,
         "20270103": 19,
         "20270104": 18,
         "20270105": 17,
@@ -18351,7 +18397,7 @@
       "descRate": 0,
       "withCategory": 0,
       "uniqTitles": 16,
-      "first": "20270102074800 +0800",
+      "first": "20270102092100 +0800",
       "last": "20270107234100 +0800",
       "usedSource": "litv:4gtv-4gtv004(民視綜藝台)",
       "matchConfidence": "exact",
@@ -19558,10 +19604,10 @@
         "CINEMAX"
       ],
       "logo": "",
-      "count": 90,
+      "count": 95,
       "days": 7,
       "perDay": {
-        "20270102": 8,
+        "20270102": 13,
         "20270103": 13,
         "20270104": 14,
         "20270105": 13,
@@ -19569,11 +19615,11 @@
         "20270107": 14,
         "20270108": 14
       },
-      "withDesc": 90,
+      "withDesc": 95,
       "descRate": 100,
       "withCategory": 0,
-      "uniqTitles": 53,
-      "first": "20270102112500 +0800",
+      "uniqTitles": 57,
+      "first": "20270102015000 +0800",
       "last": "20270109013000 +0800",
       "usedSource": "nowplayer:113(CINEMAX)",
       "matchConfidence": "exact",
